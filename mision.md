@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `28 Nov 2026 — 01:00 (Rollo automático — Semana 5)`
+### Última actualización: `29 Nov 2026 — 01:00 (Rollo automático — Semana 5 cierre)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
@@ -19,48 +19,47 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Sábado 28/11
+## 🔥 HOY — Domingo 29/11
 
-> 🎯 Malla: Sáb 28 por confirmar. Cierre semana 5.
-> ⚠️ Arrastre Vie 27: solo EPS Sura ✅ cerrada — resto no hecho.
+> 🎯 Malla: Dom 29 — cierre semana 5 (23–29 Nov).
+> ⚠️ Arrastre Sáb 28: nada cerrado (solo EPS Sura ya cerrada 27/11) — todo no hecho.
 
 ### 🧱 DATACENTER
-- [ ] B1+B2 — CLI intermedio (arrastre — [>] no hecho Vie 27, arrastra Mié 25/Mar 24)
-- [ ] Playbooks FABRICATO (74 racks · 637 eq · 10.049 cables) — playbook x rol (arrastre — [>] no hecho Vie 27, arrastra Mié 25/Mar 24)
-- [ ] Runbooks otros equipos (XE9680, switches, etc.) (arrastre — [>] no hecho Vie 27, programado Jue 26)
-- [ ] Cierre arrastres B1/B2 + FABRICATO + otros equipos (según avance Vie 27)
+- [ ] B1+B2 — CLI intermedio (arrastre — [>] no hecho Sáb 28, arrastra Vie 27/Mié 25/Mar 24)
+- [ ] Playbooks FABRICATO (74 racks · 637 eq · 10.049 cables) — playbook x rol (arrastre — [>] no hecho Sáb 28, arrastra Vie 27/Mié 25/Mar 24)
+- [ ] Runbooks otros equipos (XE9680, switches, etc.) (arrastre — [>] no hecho Sáb 28, programado Jue 26)
+- [ ] Cierre arrastres B1/B2 + FABRICATO + otros equipos (según avance)
 
 ### 📢 META ADS
-- [ ] Definir nicho o descartar — decisión final (arrastre — [>] no hecha Vie 27, arrastra Lun 23 · regla 2 semanas)
+- [ ] Nicho: cierre o descarte definitivo (arrastre — [>] no hecha Sáb 28, arrastra Lun 23 · regla 2 semanas)
 
 ### 🔬 PROTOTIPO X
-- [ ] Decidir sensor HC-SR04 vs LD2410 + lista compra → prototipar o pausar (arrastre — [>] no hecho Vie 27, arrastra Mar 24)
+- [ ] Prototipar o pausar (arrastre — [>] no decidido Sáb 28, arrastra Mar 24)
 
 ### 🏠 HOGAR / ADMIN
-- [ ] 💰 Ingresos — distribuir $1.050.000 **(⚠️ vencida fecha fija 25/11 — [>] no hecha Vie 27, arrastra Mié 25)**
-- [x] 📄 EPS Sura a Francy — vía WhatsApp, cierre definitivo ✅ cerrada 27/11
+- [ ] 💰 Ingresos — distribuir $1.050.000 **(⚠️ vencida fecha fija 25/11 — [>] no hecha Sáb 28, arrastra Mié 25)**
 
 ### 🌱 HÁBITOS
-- [ ] 📚 Lectura diaria 28/11 ([>] no hecha Vie 27)
-- [ ] 💊 Creatina — retomar compra + reinicio racha ([>] no hecha Vie 27)
+- [ ] 📚 Lectura diaria 29/11 ([>] no hecha Sáb 28)
+- [ ] 💊 Creatina — retomar compra + reinicio racha ([>] no retomada Sáb 28)
 
 ---
 
-## 📅 MAÑANA — Domingo 29/11
+## 📅 MAÑANA — Lunes 30/11
 
-> 🎯 Malla: Dom 29 — cierre semana 5 (23–29 Nov).
+> 🎯 Apertura semana 6 (30 Nov–6 Dic). Definir prioridades Lun.
 
 ### 🧱 DATACENTER
-- [ ] Cierre arrastres B1/B2 + FABRICATO + otros equipos (según avance Sáb 28)
+- [ ] Definir prioridades semana 6 (arrastres B1/B2 + FABRICATO + otros equipos según cierre Dom 29)
 
 ### 📢 META ADS
-- [ ] Nicho: cierre o descarte definitivo (si arrastra del Sáb 28)
+- [ ] Nicho: cierre o descarte definitivo (si arrastra del Dom 29)
 
 ### 🔬 PROTOTIPO X
-- [ ] Prototipar o pausar (según decisión Sáb 28)
+- [ ] Prototipar o pausar (según decisión Dom 29)
 
 ### 🏠 HOGAR / ADMIN
-- [ ] 💰 Ingresos — cierre definitivo si arrastra del 28
+- [ ] 💰 Ingresos — cierre definitivo si arrastra del 29
 
 ### 🌱 HÁBITOS
 - [ ] 📚 Lectura diaria
@@ -73,32 +72,32 @@ source: "Mr. Jair — iOS / Telegram"
 ### 🧱 DATACENTER
 | # | Prioridad | Día | Estado |
 |---|-----------|-----|--------|
-| 1 | B1+B2 — cerrar arrastres: SOP/MOP ✅ + DCIM ✅ + Fierros/RMA ✅ + CLI ⏳ | Lun 23 | 🟡 3/4 cerradas 24/11 (falta CLI — [>] no hecho Vie 27) |
+| 1 | B1+B2 — cerrar arrastres: SOP/MOP ✅ + DCIM ✅ + Fierros/RMA ✅ + CLI ⏳ | Lun 23 | 🟡 3/4 cerradas 24/11 (falta CLI — [>] no hecho Sáb 28) |
 | 2 | Runbooks R660 ×9 (disco, PSU, fan, memoria, CPU, boot/PERC, expansión, board, POST) | Mar 25 | ✅ cerrados 25/11 madrugada |
-| 3 | Runbooks otros equipos (XE9680, switches) | Jue 26 | ⏳ pendiente ([>] no hecho Vie 27) |
-| 4 | Playbooks FABRICATO (74 racks · 637 eq) | — | ⏳ pendiente ([>] no hecho Vie 27) |
+| 3 | Runbooks otros equipos (XE9680, switches) | Jue 26 | ⏳ pendiente ([>] no hecho Sáb 28) |
+| 4 | Playbooks FABRICATO (74 racks · 637 eq) | — | ⏳ pendiente ([>] no hecho Sáb 28) |
 
 ### 📢 META ADS
 | # | Prioridad | Día | Estado |
 |---|-----------|-----|--------|
-| 1 | Definir nicho (1 bloque, cierre o se reprograma) | Mar 24 | ⏳ pendiente ([>] no hecha Vie 27 — decisión Sáb 28) |
+| 1 | Definir nicho (1 bloque, cierre o se reprograma) | Mar 24 | ⏳ pendiente ([>] no hecha Sáb 28 — decisión Dom 29) |
 
 ### 🔬 PROTOTIPO X
 | # | Prioridad | Día | Estado |
 |---|-----------|-----|--------|
-| 1 | Decidir sensor HC-SR04 vs LD2410 + lista compra | Mié 25 | ⏳ pendiente ([>] no decidido Vie 27, arrastra Mar 24) |
+| 1 | Decidir sensor HC-SR04 vs LD2410 + lista compra | Mié 25 | ⏳ pendiente ([>] no decidido Sáb 28, arrastra Mar 24) |
 
 ### 🏠 HOGAR / ADMIN
 | # | Prioridad | Día | Estado |
 |---|-----------|-----|--------|
 | 1 | 📄 EPS Sura a Francy — cierre definitivo (rápida ≤30 min) | Lun 23 | ✅ cerrada 27/11 |
-| 2 | 💰 Ingresos — distribuir $1.050.000 **(fecha fija)** | Mié 25 | ⚠️ vencida 25/11 ([>] no hecha Vie 27) |
+| 2 | 💰 Ingresos — distribuir $1.050.000 **(fecha fija)** | Mié 25 | ⚠️ vencida 25/11 ([>] no hecha Sáb 28) |
 
 ### 🌱 HÁBITOS
 | # | Prioridad | Día | Estado |
 |---|-----------|-----|--------|
-| 1 | 💊 Creatina — retomar (compra + reinicio racha) | Mié 25 | ⏳ pendiente ([>] no hecha Vie 27 — retoma Sáb 28) |
-| 2 | 📚 Lectura diaria ×5 + revisión semanal semana 4 | Lun–Vie | ⏳ pendiente ([>] no hecha Vie 27) |
+| 1 | 💊 Creatina — retomar (compra + reinicio racha) | Mié 25 | ⏳ pendiente ([>] no retomada Sáb 28 — retoma Dom 29) |
+| 2 | 📚 Lectura diaria ×5 + revisión semanal semana 4 | Lun–Vie | ⏳ pendiente ([>] no hecha Sáb 28) |
 
 > 💡 Patrón: EPS Sura y nicho arrastran 2 semanas — regla nueva: lo que arrastre 2 semanas se hace en bloque Lun o se descarta. Prototipo X se reactiva solo si fierros/RMA cierran Lun 23.
 
@@ -177,8 +176,8 @@ source: "Mr. Jair — iOS / Telegram"
 
 | Hábito | Frecuencia | Último registro |
 |--------|------------|-----------------|
-| 📚 Lectura diaria | Diario | 21/11 ✅ *(23–28/11 [>] no hechas, retoma 28/11)* |
-| 💊 Creatina 3-5g | Diario (noche) | ⏸️ pausada 8–25/11 *([>] no retomada 26–27/11, retoma 28/11)* |
+| 📚 Lectura diaria | Diario | 21/11 ✅ *(23–29/11 [>] no hechas, retoma 29/11)* |
+| 💊 Creatina 3-5g | Diario (noche) | ⏸️ pausada 8–25/11 *([>] no retomada 26–28/11, retoma 29/11)* |
 | 🏋️ Gym | ⏸️ pausado | Pausado desde Sep — reevaluación **pendiente desde 1/11** |
 | 🔬 Prototipo X | ⏸️ pausado | Pausado — prioridad DC |
 
