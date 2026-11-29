@@ -1,5 +1,17 @@
 # 💰 GASTOS Y FIJOS
 
+## 📅 Registro de Gastos — Noviembre 2026
+
+| Fecha | Concepto | Categoría | Monto (COP) |
+|-------|----------|-----------|-------------|
+| 28/11 | Cable | Hogar/Servicios | $40,000 |
+| 28/11 | Cena | Alimentación | $15,000 |
+| 28/11 | Merienda | Alimentación | $12,000 |
+
+**Total 28/11:** $67,000
+
+---
+
 ## 📅 Registro de Gastos — Julio 2026
 
 | Fecha | Concepto | Categoría | Monto (COP) |
