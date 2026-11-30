@@ -67,10 +67,9 @@
 | 26/11 | carnes           | mercado          | $100.000  |
 | 26/11 | combustibles     | combustibles     | $50.000   |
 | 26/11 | pollo            | variables        | $10.000   |
-| 27/11 | Pago deuda madre | Deuda            | $150.000  |
+| 26/11 | Pago deuda madre | Deuda            | $150.000  |
 | 27/11 | Pago moto        | Deuda            | $300.000  |
 | 27/11 | Postre           | Variables / ocio | $10.000   |
-|       |                  |                  |           |
 | 27/11 | Pago Don Iván    | Deuda            | $180.000  |
 | 27/11 | Impresión 3D     | Variables        | $20.000   |
 | 28/11 | Cable            | Servicios        | $40.000   |
