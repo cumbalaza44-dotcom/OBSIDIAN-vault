@@ -72,6 +72,7 @@
 | 27/11 | Postre           | Variables / ocio | $10.000   |
 | 27/11 | Pago Don Iván    | Deuda            | $180.000  |
 | 27/11 | Impresión 3D     | Variables        | $20.000   |
+| 28/11 | comida calle     | va               |           |
 | 28/11 | Cable            | Servicios        | $40.000   |
 | 28/11 | Cena             | Alimentación     | $15.000   |
 | 28/11 | Merienda         | Alimentación     | $12.000   |
