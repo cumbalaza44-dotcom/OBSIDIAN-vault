@@ -80,17 +80,18 @@
 | 29/11 | Ducha eléctrica | Variables | $80.000 |
 | 29/11 | Telefonía | Móvil | $20.000 |
 | 25–29/11 | Impuesto 4x1000 | Servicios/banco | $1.500 |
+| 30/11 | Comida calle | Variables | $9.000 |
 
 **Por categoría:**
 - Deuda: $450.000 (madre $150k + moto $300k)
-- Variables: $413.000 (Don Iván $180k + ducha $80k + cable $40k + resto $113k)
+- Variables: $422.000 (Don Iván $180k + ducha $80k + cable $40k + resto $122k)
 - Alimentación: $100.000 (carnes)
 - Combustible: $50.000
 - Móvil: $20.000
 - Servicios/banco: $1.500
 
-**Total gastado Nov: $1.034.500**
-**En cuenta: $2.265.500** ✅
+**Total gastado Nov: $1.043.500**
+**En cuenta: $2.256.500** ✅
 
 ## 📅 Dic 2026
 
