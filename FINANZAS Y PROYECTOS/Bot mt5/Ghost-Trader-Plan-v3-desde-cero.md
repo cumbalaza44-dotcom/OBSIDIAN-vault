@@ -134,7 +134,19 @@ ghost-trader/
 
 ### Nuevo (v3) construido hoy
 - `src/data/deriv_connector.py`: conector **Options API v1** (REST + WS público/cuenta, OTP, `req_id`, ping 30 s, backoff, resubscribe automático).
+- `src/data/data_engine.py`: ticks → velas OHLC cerradas + indicadores; `CandleBuffer` thread-safe.
+- `src/trading/risk_engine.py`: `BinaryRiskEngine` + `RiskApproval`; stake = equity × riesgo, topes, límite diario, horario, cooldown, persistencia.
+- `src/trading/binary_broker.py`: broker paper con liquidación por expiry (stake al abrir, payout al ganar, empate pierde).
+- `src/trading/deriv_broker.py`: broker **demo/real** sobre API v1 (`proposal` → `buy` → `proposal_open_contract`); exige `RiskApproval`.
+- `src/backtest/binary_backtester.py`: backtest binario con payout/expiry, Sharpe/Sortino diario, PF, DD, expectancy.
+- `src/live/demo_loop.py`: bucle vela cerrada → señal → riesgo → compra → expiry; **dry-run por defecto**.
 - `scripts/phase1_smoke.py`: **FASE 1 verde** → 500 velas R_100 en 0.29 s, 5 ticks por push, EMA/RSI/ATR válidos.
+- `scripts/check_account.py`: PAT → cuentas → OTP → WS autenticado → saldo (+ `--probe` de payout).
+- `scripts/live_demo.py`: ejecución demo con salvaguardas (real exige `--allow-real` + `--confirm`).
+- `src/env_loader.py`: lectura de `.env` sin dependencias; `.env.example` con todas las variables v3.
+- `train.py`: usa el conector v1 y soporta `--horizon` alineado al contrato.
+- `backtest_binary.py`: CLI v3 con `--risk demo|plan`, `--oos N` (train/test separados) y `--no-model`.
+- `tests/`: **60 unittests OK** (conector, data engine, riesgo, broker paper, broker live, bucle demo, backtester, features).
 
 ### API v1 verificada (no asumida)
 
@@ -164,17 +176,69 @@ ghost-trader/
 4. **Backtest no representativo.** Usa TP/SL y no payout/expiry reales. Debe reescribirse sobre la mecánica binaria y usar el payout real de `proposal`.
 5. **Polars vs pandas.** El plan pide Polars; el código funciona con pandas. Para 500–5000 velas no hay ganancia medible. Recomendación: mantener pandas en v3 y migrar solo si el volumen lo exige.
 
-## 🧭 Decisiones abiertas (bloquean Fase 2/3)
+## 🧭 Decisiones cerradas (28/11)
 
-- [ ] **Estructura:** ¿reescribir en la estructura plana del plan o evolucionar `src/` reutilizando datos/ML/backtest? → Recomendado: evolucionar `src/`.
-- [ ] **Contrato v3:** ¿CALL/PUT binario (coherente con RISE/FALL y $2) o MULTUP/MULTDOWN (TP/SL nativo)? → Recomendado: CALL/PUT.
-- [ ] **Auth inicial:** ¿PAT (desktop, simple) u OAuth2 PKCE? → Recomendado: PAT ahora, OAuth después.
-- [ ] **Duración base:** ¿5 ticks, 1 min o 5 min? Afecta label, backtest y frecuencia.
+- [x] **Estructura:** evolucionar `src/` reutilizando datos/ML/backtest (no reescribir plano).
+- [x] **Contrato v3:** CALL/PUT binario (RISE/FALL). MULTUP/MULTDOWN se evalúa en Fase 4.
+- [x] **Auth inicial:** PAT con header `Deriv-App-ID`; OAuth2 PKCE después.
+- [x] **Duración base:** 1 minuto (alinea vela de 1m, label ML y expiry).
+- [x] **Datos:** mantener pandas (500–10 000 velas; Polars no aporta aún).
+- [x] **Riesgo binario:** stake = equity × riesgo; sin TP/SL de precio; liquidación por expiry.
+
+## 📊 Resultados de backtest (28/11, datos reales R_100 1m)
+
+| Prueba | Config | Trades | Aciertos | Retorno | PF | Max DD | Sharpe diario |
+|---|---|---|---|---|---|---|---|
+| Reglas, 10 000 velas | demo 0.5% | 669 | 52.17% | +5.82% | 1.035 | 12.23% | 5.205 |
+| Reglas, 10 000 velas | plan 2% | 135 | 47.41% | −20.13% | — | — | halt |
+| Reglas, últimas 5 000 | demo 0.5% | 216 | 51.85% | +1.16% | 1.022 | 11.72% | 4.296 |
+| ML in-sample, 10 000 | demo 0.5% | 17 | 94.12% | +7.37% | 15.07 | 0.50% | 14.6 |
+| **ML OOS (15k train / 5k test)** | demo 0.5% | 5 | 20.00% | −1.52% | 0.238 | 1.52% | −9.55 |
+
+**Lectura honesta:**
+- El resultado ML in-sample (94% aciertos) es **sobreajuste**, no edge. El OOS con
+  ROC AUC holdout **0.510** no supera el break-even (51.18%) y casi no dispara señales.
+- La estrategia de reglas sí tiene un edge pequeño pero real: **+0.67%** sobre
+  break-even en 5 000 velas, con PF 1.02 y DD 11.7%. Es frágil: no alcanza para
+  considerar el sistema listo.
+- **Conclusión:** antes de demo real hay que encontrar/validar una señal con edge
+  estable (walk-forward, otros símbolos/velas, filtros de régimen). El pipeline ya
+  está; falta la ventaja estadística.
+
+## ⚠️ Riesgo: incoherencia del plan y decisión
+
+El plan pide **2% por trade** y **−2% diario**. En binarios el stake ES la pérdida,
+así que **una sola pérdida detiene el día** (y el backtest con ese preset terminó
+en −20.13% y halt). Decisión:
+
+- **Preset operativo demo/evaluación:** `BinaryRiskConfig.preset_demo_200()` →
+  **0.5%/trade**, mismo −2% diario ⇒ ~4 pérdidas/día, viable para 200 trades.
+- **Preset `plan` (2%/−2%)** queda como referencia literal, no para operar.
+- Para real micro, el límite real no es el % sino el **stake mínimo 0.35 USD**.
+
+## 🚧 Bloqueo Fase 4: capital vs stake mínimo
+
+- Capital previsto: **2 USD**. Stake mínimo Deriv: **0.35 USD** ⇒ 17.5% del capital
+  por operación, incompatible con 2% (0.04 USD) y con cualquier gestión sana.
+- Para respetar 2% con stake ≥ 0.35 se necesitan **≥ 17.5 USD**; para 0.5%,
+  **≥ 70 USD**. Con 2 USD no hay forma matemática de operar binarios con riesgo
+  controlado.
+- Opciones: (a) subir capital real a ≥ 20–70 USD; (b) quedarse en demo hasta
+  validar edge; (c) evaluar MULTUP/MULTDOWN con stake mínimo distinto. **No se
+  pasa a real con 2 USD.**
 
 ## ⏭️ Siguiente acción
 
 1. [x] FASE 1: conector público + 500 velas R_100
-2. [ ] Cerrar decisiones abiertas (estructura, contrato, auth, duración)
-3. [ ] `data_engine.py`: ticks → velas en vivo + indicadores, con buffer y tests
-4. [ ] Conectar cuenta demo vía PAT + OTP y leer `balance` / `portfolio`
-5. [ ] Reescribir `risk_engine.py` y `backtester.py` con mecánica binaria real (stake, payout, expiry)
+2. [x] Cerrar decisiones (estructura, contrato, auth, duración, datos, riesgo)
+3. [x] `data_engine.py` + tests
+4. [x] Risk Engine binario + broker paper + backtester por expiry + tests
+5. [x] `check_account.py` + `.env.example` (listo para PAT real)
+6. [x] Broker live (`proposal`/`buy`/`proposal_open_contract`) + bucle demo dry-run
+7. [ ] **Usuario:** crear PAT, poner `DERIV_TOKEN`/`DERIV_APP_ID` y correr
+   `python scripts/check_account.py --probe`
+8. [ ] Correr `scripts/live_demo.py` (dry-run) y luego `--confirm` en demo
+9. [ ] Encontrar señal con edge estable: walk-forward, barrido de umbral,
+   otros símbolos (R_25/R_50/R_75) y velas; documentar cada prueba
+10. [ ] Telegram vía OpenClaw (señal, apertura, resultado, halt)
+11. [ ] Decidir capital Fase 4 (≥ 20 USD mínimo; 70 USD para 0.5%)
