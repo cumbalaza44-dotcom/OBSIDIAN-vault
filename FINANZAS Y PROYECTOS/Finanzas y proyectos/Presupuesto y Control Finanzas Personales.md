@@ -59,27 +59,27 @@
 
 ## 📅 Nov 2026 (parcial 26–30)
 
-| Fecha | Concepto         | Categoría        | Monto     |
-| ----- | ---------------- | ---------------- | --------- |
-| 25/11 | spotify          | variables        | $19.000   |
-| 25/11 | comida calle     | variables        | $8000     |
-| 26/11 | gaseaosa         | variables        | $4000<br> |
-| 26/11 | carnes           | mercado          | $100.000  |
-| 26/11 | combustibles     | combustibles     | $50.000   |
-| 26/11 | pollo            | variables        | $10.000   |
-| 26/11 | Pago deuda madre | Deuda            | $150.000  |
-| 27/11 | Pago moto        | Deuda            | $300.000  |
-| 27/11 | Postre           | Variables / ocio | $10.000   |
-| 27/11 | Pago Don Iván    | Deuda            | $180.000  |
-| 27/11 | Impresión 3D     | Variables        | $20.000   |
-| 28/11 | comida calle     | variables        | $5.000    |
-| 28/11 | Cable            | Servicios        | $40.000   |
-| 28/11 | Cena             | Alimentación     | $15.000   |
-| 28/11 | Merienda         | Alimentación     | $12.000   |
-| 29/11 | Almuerzo         | Alimentación     | $10.000   |
-| 29/11 | Ducha eléctrica  | Buffer hogar     | $80.000   |
-| 29/11 | Telefonía        | Móvil            | $20.000   |
-| 25–29/11 | Impuesto 4x1000 | Servicios/banco | $1.500 |
+| Fecha    | Concepto         | Categoría        | Monto     |
+| -------- | ---------------- | ---------------- | --------- |
+| 25/11    | spotify          | variables        | $19.000   |
+| 25/11    | comida calle     | variables        | $8000     |
+| 26/11    | gaseaosa         | variables        | $4000<br> |
+| 26/11    | carnes           | mercado          | $100.000  |
+| 26/11    | combustibles     | combustibles     | $50.000   |
+| 26/11    | pollo            | variables        | $10.000   |
+| 26/11    | Pago deuda madre | Deuda            | $150.000  |
+| 27/11    | Pago moto        | Deuda            | $300.000  |
+| 27/11    | Postre           | Variables / ocio | $10.000   |
+| 27/11    | Pago Don Iván    | Deuda            | $180.000  |
+| 27/11    | Impresión 3D     | Variables        | $20.000   |
+| 28/11    | comida calle     | variables        | $5.000    |
+| 28/11    | Cable            | Servicios        | $40.000   |
+| 28/11    | comida calle     | Alimentación     | $15.000   |
+| 28/11    | comida calle     | Alimentación     | $12.000   |
+| 29/11    | Almuerzo         | Alimentación     | $10.000   |
+| 29/11    | Ducha eléctrica  | variables        | $80.000   |
+| 29/11    | Telefonía        | Móvil            | $20.000   |
+| 25–29/11 | Impuesto 4x1000  | Servicios/banco  | $1.500    |
 
 **Gastado fijos Nov:** $878.500 / $1.925.000 (Deuda $630k · Alimentación $137k · Servicios $41.500 · Combustible $50k · Móvil $20k)
 **Gastado libre Nov:** $156.000 / $1.375.000 (Variables: $76.000 / $250.000 · Buffer: $80.000 / $125.000)
