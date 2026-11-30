@@ -104,22 +104,6 @@
 
 > Deuda pagada $630k (cuota $450k + excedente $180k → a Ocio). Variables se convierte en Ocio. Se crea Variables hogar.
 
-<<<<<<< HEAD
-| Bolsillo                     | Separado       | Gastado                           | Disponible   |
-| ---------------------------- | -------------- | --------------------------------- | ------------ |
-| Arriendo                     | $550.000       | $0                                | $550.000     |
-| Servicios                    | $130.000       | $40.000 (cable) + $1.500 (4x1000) | $88.500      |
-| Alimentación                 | $300.000       | $137.000                          | $163.000     |
-| Variables                    | $20.000        | $76.000 ⚠️                        | **−$56.000** |
-| Gym                          | $130.000       | $0                                | $130.000     |
-| Combustible                  | $60.000        | $0 (+$60k ya gastados fuera)      | $60.000      |
-| Hetzner+OpenRouter           | $60.000        | $0                                | $60.000      |
-| Barbería                     | $50.000        | $0                                | $50.000      |
-| Telefonía                    | $20.000        | $20.000                           | $0           |
-| Deuda                        | $0 (pagada)    | $630.000                          | $0           |
-| **Total bolsillos**          | **$1.320.000** | —                                 | —            |
-| Por fuera (colchón/semillas) | $945.500       | —                                 | $945.500     |
-=======
 | Bolsillo | Separado | Gastado | Disponible |
 |----------|----------|---------|------------|
 | Arriendo | $550.000 | $0 | $550.000 |
@@ -135,7 +119,6 @@
 | Deuda | $0 (pagada $630k) | $630.000 | $0 |
 | **Total bolsillos** | **$1.580.000** | — | — |
 | Por fuera (colchón/semillas) | $685.500 | — | $685.500 |
->>>>>>> 23078ad (presupuesto: excedente deuda 180k a ocio + variables hogar)
 
 **Cuadre:** $1.580.000 + $685.500 = **$2.265.500** ✅
 
