@@ -104,21 +104,21 @@
 
 > Deuda pagada $630k (cuota $450k + excedente $180k → a Ocio). Variables se convierte en Ocio. Se crea Variables hogar.
 
-| Bolsillo | Separado | Gastado | Disponible |
-|----------|----------|---------|------------|
-| Arriendo | $550.000 | $0 | $550.000 |
-| Servicios | $130.000 | $41.500 (cable + 4x1000) | $88.500 |
-| Alimentación | $300.000 | $137.000 | $163.000 |
-| 🎉 Ocio (ex-variables + $180k deuda) | $200.000 | $76.000 | $124.000 |
-| 🏠 Variables hogar | $80.000 | $80.000 (ducha) | $0 |
-| Gym | $130.000 | $0 | $130.000 |
-| Combustible | $60.000 | $0 (+$50k ya gastados) | $60.000 |
-| Hetzner+OpenRouter | $60.000 | $0 | $60.000 |
-| Barbería | $50.000 | $0 | $50.000 |
-| Telefonía | $20.000 | $20.000 | $0 |
-| Deuda | $0 (pagada $630k) | $630.000 | $0 |
-| **Total bolsillos** | **$1.580.000** | — | — |
-| Por fuera (colchón/semillas) | $685.500 | — | $685.500 |
+| Bolsillo                             | Separado          | Gastado        | Disponible |
+| ------------------------------------ | ----------------- | -------------- | ---------- |
+| Arriendo                             | $550.000          | $0             | $550.000   |
+| Servicios                            | $130.000          | 0              | $130.000   |
+| Alimentación                         | $300.000          | $0             | $0         |
+| 🎉 Ocio (ex-variables + $180k deuda) | $200.000          | $76.000        | $124.000   |
+| varaibles                            | $80.000           |                | $0         |
+| Gym                                  | $130.000          | $0             | $130.000   |
+| Combustible                          | $60.000           | 60k ya gastado | $60.000    |
+| Hetzner+OpenRouter                   | $60.000           | $0             | $60.000    |
+| Barbería                             | $50.000           | $0             | $50.000    |
+| Telefonía                            | $20.000           | $20.000        | $0         |
+| Deuda                                | $0 (pagada $630k) | $630.000       | $0         |
+| **Total bolsillos**                  | **$1.580.000**    | —              | —          |
+| Por fuera (colchón/semillas)         | $685.500          | —              | $685.500   |
 
 **Cuadre:** $1.580.000 + $685.500 = **$2.265.500** ✅
 
