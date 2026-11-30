@@ -61,6 +61,7 @@
 
 | Fecha | Concepto         | Categoría        | Monto     |
 | ----- | ---------------- | ---------------- | --------- |
+| 25/11 | spotify          | variables        | 19.000    |
 | 26/11 | gaseaosa         | variables        | $4000<br> |
 | 26/11 | carnes           | mercado          | $100.000  |
 | 26/11 | combustibles     | combustibles     | $50.000   |
