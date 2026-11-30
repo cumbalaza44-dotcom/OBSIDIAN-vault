@@ -80,8 +80,9 @@
 | 29/11 | Ducha eléctrica  | Buffer hogar     | $80.000   |
 | 29/11 | Telefonía        | Móvil            | $20.000   |
 
-**Gastado fijos Nov:** $727.000 / $1.925.000
-**Gastado libre Nov:** $120.000 / $1.375.000 (Variables: $40.000 / $250.000 · Buffer: $80.000 / $125.000)
+**Gastado fijos Nov:** $877.000 / $1.925.000 (Deuda $630k · Alimentación $137k · Servicios $40k · Combustible $50k · Móvil $20k)
+**Gastado libre Nov:** $156.000 / $1.375.000 (Variables: $76.000 / $250.000 · Buffer: $80.000 / $125.000)
+**Total gastado Nov:** $1.033.000
 **Pendiente:** — (Don Iván pagado 27/11)
 
 ## 📅 Dic 2026
