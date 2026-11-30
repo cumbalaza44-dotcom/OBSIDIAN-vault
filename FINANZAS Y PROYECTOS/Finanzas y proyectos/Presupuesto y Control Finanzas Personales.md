@@ -79,10 +79,12 @@
 | 29/11 | Almuerzo         | Alimentación     | $10.000   |
 | 29/11 | Ducha eléctrica  | Buffer hogar     | $80.000   |
 | 29/11 | Telefonía        | Móvil            | $20.000   |
+| 25–29/11 | Impuesto 4x1000 | Servicios/banco | $1.500 |
 
-**Gastado fijos Nov:** $877.000 / $1.925.000 (Deuda $630k · Alimentación $137k · Servicios $40k · Combustible $50k · Móvil $20k)
+**Gastado fijos Nov:** $878.500 / $1.925.000 (Deuda $630k · Alimentación $137k · Servicios $41.500 · Combustible $50k · Móvil $20k)
 **Gastado libre Nov:** $156.000 / $1.375.000 (Variables: $76.000 / $250.000 · Buffer: $80.000 / $125.000)
-**Total gastado Nov:** $1.033.000
+**Total gastado Nov:** $1.034.500
+**En cuenta:** $2.265.500 ✅ cuadra
 **Pendiente:** — (Don Iván pagado 27/11)
 
 ## 📅 Dic 2026
