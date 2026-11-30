@@ -62,6 +62,8 @@
 | Fecha | Concepto         | Categoría        | Monto     |
 | ----- | ---------------- | ---------------- | --------- |
 | 26/11 | gaseaosa         | variables        | $4000<br> |
+|       |                  |                  |           |
+|       |                  |                  |           |
 | 27/11 | Pago deuda madre | Deuda            | $150.000  |
 | 27/11 | Pago moto        | Deuda            | $300.000  |
 | 27/11 | Postre           | Variables / ocio | $10.000   |
