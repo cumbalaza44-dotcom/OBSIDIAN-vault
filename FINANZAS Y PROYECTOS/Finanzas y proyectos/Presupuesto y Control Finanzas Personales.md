@@ -63,7 +63,8 @@
 | ----- | ---------------- | ---------------- | --------- |
 | 26/11 | gaseaosa         | variables        | $4000<br> |
 | 26/11 | carnes           | mercado          | $100.000  |
-| 26/11 | combustibles     | combustibles     |           |
+| 26/11 | combustibles     | combustibles     | $50.000   |
+| 26/11 |                  |                  |           |
 | 27/11 | Pago deuda madre | Deuda            | $150.000  |
 | 27/11 | Pago moto        | Deuda            | $300.000  |
 | 27/11 | Postre           | Variables / ocio | $10.000   |
