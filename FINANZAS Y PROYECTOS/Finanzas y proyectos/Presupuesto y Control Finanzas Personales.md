@@ -64,7 +64,7 @@
 | 25/11    | spotify          | variables       | $19.000   |
 | 25/11    | comida calle     | variables       | $8000     |
 | 26/11    | gaseaosa         | variables       | $4000<br> |
-| 26/11    | carnes           | mercado         | $100.000  |
+| 26/11    | carnes           | alimentacion    | $100.000  |
 | 26/11    | combustibles     | combustibles    | $50.000   |
 | 26/11    | pollo            | variables       | $10.000   |
 | 26/11    | Pago deuda madre | Deuda           | $150.000  |
@@ -104,23 +104,8 @@
 
 > Deuda pagada $630k (cuota $450k + excedente $180k → a Ocio). Variables se convierte en Ocio. Se crea Variables hogar.
 
-| Bolsillo            | Separado          | Gastado        | Disponible |
-| ------------------- | ----------------- | -------------- | ---------- |
-| Arriendo            | $550.000          | $0             | $550.000   |
-| Servicios           | $130.000          | 0              | $130.000   |
-| Alimentación        | $300.000          | $0             | $0         |
-|                     | $200.000          | $76.000        | $124.000   |
-|                     | $80.000           |                | $0         |
-| Gym                 | $130.000          | $0             | $130.000   |
-| Combustible         | $60.000           | 60k ya gastado | $60.000    |
-| Hetzner+OpenRouter  | $60.000           | $0             | $60.000    |
-| Barbería            | $50.000           | $0             | $50.000    |
-| Telefonía           | $20.000           | $20.000        | $0         |
-| Deuda               | $0 (pagada $630k) | $630.000       | $0         |
-| **Total bolsillos** | **$1.580.000**    | —              | —          |
-| Por fuera variables | $685.500          | —              | $685.500   |
 
-**Cuadre:** $1.580.000 + $685.500 = **$2.265.500** ✅
+
 
 ## 🏦 Deuda — seguimiento
 
