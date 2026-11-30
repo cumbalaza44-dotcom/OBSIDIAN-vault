@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `29 Nov 2026 — 01:00 (Rollo automático — Semana 5 cierre)`
+### Última actualización: `30 Nov 2026 — 08:00 (Planificación Semanal — Semana 6 apertura)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
@@ -19,50 +19,59 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Domingo 29/11
+## 🔥 HOY — Lunes 30/11
 
-> 🎯 Malla: Dom 29 — cierre semana 5 (23–29 Nov).
-> ⚠️ Arrastre Sáb 28: nada cerrado (solo EPS Sura ya cerrada 27/11) — todo no hecho.
+> 🎯 Apertura semana 6 (30 Nov–6 Dic). Cierre de arrastres + fecha fija ingresos.
 
 ### 🧱 DATACENTER
-- [ ] B1+B2 — CLI intermedio (arrastre — [>] no hecho Sáb 28, arrastra Vie 27/Mié 25/Mar 24)
-- [ ] Playbooks FABRICATO (74 racks · 637 eq · 10.049 cables) — playbook x rol (arrastre — [>] no hecho Sáb 28, arrastra Vie 27/Mié 25/Mar 24)
-- [ ] Runbooks otros equipos (XE9680, switches, etc.) (arrastre — [>] no hecho Sáb 28, programado Jue 26)
-- [ ] Cierre arrastres B1/B2 + FABRICATO + otros equipos (según avance)
+- [ ] Definir prioridades semana 6 — arrastres B1/B2 + FABRICATO + otros equipos
+- [ ] B1+B2 — CLI intermedio (cierre arrastre semana 5)
 
 ### 📢 META ADS
-- [ ] Nicho: cierre o descarte definitivo (arrastre — [>] no hecha Sáb 28, arrastra Lun 23 · regla 2 semanas)
+- [ ] Nicho: cierre o descarte definitivo (regla 2 semanas — bloque Lun o se descarta)
 
 ### 🔬 PROTOTIPO X
-- [ ] Prototipar o pausar (arrastre — [>] no decidido Sáb 28, arrastra Mar 24)
+- [ ] Decidir sensor HC-SR04 vs LD2410 o pausar formalmente
 
 ### 🏠 HOGAR / ADMIN
-- [ ] 💰 Ingresos — distribuir $1.050.000 **(⚠️ vencida fecha fija 25/11 — [>] no hecha Sáb 28, arrastra Mié 25)**
+- [ ] 💰 Ingresos — distribuir $1.050.000 (cierre definitivo, vencida 25/11)
 
 ### 🌱 HÁBITOS
-- [ ] 📚 Lectura diaria 29/11 ([>] no hecha Sáb 28)
-- [ ] 💊 Creatina — retomar compra + reinicio racha ([>] no retomada Sáb 28)
+- [ ] 📚 Lectura diaria 30/11
+- [ ] 💊 Creatina — compra + reinicio racha
 
 ---
 
-## 📅 MAÑANA — Lunes 30/11
+## 📅 MAÑANA — Martes 1/12
 
-> 🎯 Apertura semana 6 (30 Nov–6 Dic). Definir prioridades Lun.
+> 🎯 Semana 6 día 2.
 
 ### 🧱 DATACENTER
-- [ ] Definir prioridades semana 6 (arrastres B1/B2 + FABRICATO + otros equipos según cierre Dom 29)
+- [ ] B1+B2 CLI intermedio (continuación si no cierra Lun)
+- [ ] Playbooks FABRICATO (bloque)
 
 ### 📢 META ADS
-- [ ] Nicho: cierre o descarte definitivo (si arrastra del Dom 29)
-
-### 🔬 PROTOTIPO X
-- [ ] Prototipar o pausar (según decisión Dom 29)
-
-### 🏠 HOGAR / ADMIN
-- [ ] 💰 Ingresos — cierre definitivo si arrastra del 29
+- [ ] Nicho: seguimiento solo si no cerró Lun
 
 ### 🌱 HÁBITOS
 - [ ] 📚 Lectura diaria
+
+---
+
+## 📋 PRIORIDADES SEMANA 6 (30 Nov–6 Dic) — CERRAR ARRASTRES + REGLA 2 SEMANAS
+> Semana 5 cerró 2/7 (R660 ✅, EPS Sura ✅; CLI ⏳, FABRICATO ⏳, otros equipos ⏳, nicho ⏳, prototipo ⏳, ingresos ⚠️ vencida, hábitos ⏳).
+
+| # | Prioridad | Día | Proyecto | Estado |
+|---|-----------|-----|----------|--------|
+| 1 | 💰 Ingresos — distribuir $1.050.000 (cierre definitivo, rápida) | Lun 30 | Hogar/Admin | ⏳ |
+| 2 | 🖥️ B1+B2 — CLI intermedio (cerrar arrastre) | Mar 1 | Datacenter | ⏳ |
+| 3 | 🧱 Playbooks FABRICATO (74 racks · 637 eq) | Mié 2 | Datacenter | ⏳ |
+| 4 | 🔧 Runbooks otros equipos (XE9680, switches) | Jue 3 | Datacenter | ⏳ |
+| 5 | 📢 Nicho Meta Ads — cierre o descarte (regla 2 semanas) | Mar 3 | Meta Ads | ⏳ |
+| 6 | 🔬 Prototipo X — decidir sensor o pausar formal | Mié 2 | Prototipo X | ⏳ |
+| 7 | 📚 Lectura ×5 + 💊 Creatina retoma | Lun–Vie | Hábitos | ⏳ |
+
+> 💡 Patrón: 3 semanas de arrastre en CLI/FABRICATO/nicho — semana 6 aplica regla: bloque Lun–Mar o descarte. Ingresos vencida 5 días — cierre Lun sin falta.
 
 ---
 
