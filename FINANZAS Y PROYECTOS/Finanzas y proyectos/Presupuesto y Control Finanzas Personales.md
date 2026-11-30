@@ -73,10 +73,10 @@
 | 27/11    | Pago Don Iván    | Deuda            | $180.000  |
 | 27/11    | Impresión 3D     | Variables        | $20.000   |
 | 28/11    | comida calle     | variables        | $5.000    |
-| 28/11    | Cable            | Servicios        | $40.000   |
-| 28/11    | comida calle     | Alimentación     | $15.000   |
-| 28/11    | comida calle     | Alimentación     | $12.000   |
-| 29/11    | Almuerzo         | Alimentación     | $10.000   |
+| 28/11    | Cable            | varibale         | $40.000   |
+| 28/11    | comida calle     | varaible         | $15.000   |
+| 28/11    | comida calle     | variable         | $12.000   |
+| 29/11    | comida calle     | variable         | $10.000   |
 | 29/11    | Ducha eléctrica  | variables        | $80.000   |
 | 29/11    | Telefonía        | Móvil            | $20.000   |
 | 25–29/11 | Impuesto 4x1000  | Servicios/banco  | $1.500    |
