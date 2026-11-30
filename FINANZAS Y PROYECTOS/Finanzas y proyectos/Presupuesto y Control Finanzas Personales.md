@@ -104,20 +104,20 @@
 
 > Deuda ya pagada ($630k) → bolsillo en $0. Los $450k de cuota van a "por fuera".
 
-| Bolsillo | Separado | Gastado | Disponible |
-|----------|----------|---------|------------|
-| Arriendo | $550.000 | $0 | $550.000 |
-| Servicios | $130.000 | $40.000 (cable) + $1.500 (4x1000) | $88.500 |
-| Alimentación | $300.000 | $137.000 | $163.000 |
-| Variables | $20.000 | $76.000 ⚠️ | **−$56.000** |
-| Gym | $130.000 | $0 | $130.000 |
-| Combustible | $60.000 | $0 (+$50k ya gastados fuera) | $60.000 |
-| Hetzner+OpenRouter | $60.000 | $0 | $60.000 |
-| Barbería | $50.000 | $0 | $50.000 |
-| Telefonía | $20.000 | $20.000 | $0 |
-| Deuda | $0 (pagada) | $630.000 | $0 |
-| **Total bolsillos** | **$1.320.000** | — | — |
-| Por fuera (colchón/semillas) | $945.500 | — | $945.500 |
+| Bolsillo                     | Separado       | Gastado                           | Disponible   |
+| ---------------------------- | -------------- | --------------------------------- | ------------ |
+| Arriendo                     | $550.000       | $0                                | $550.000     |
+| Servicios                    | $130.000       | $40.000 (cable) + $1.500 (4x1000) | $88.500      |
+| Alimentación                 | $300.000       | $137.000                          | $163.000     |
+| Variables                    | $20.000        | $76.000 ⚠️                        | **−$56.000** |
+| Gym                          | $130.000       | $0                                | $130.000     |
+| Combustible                  | $60.000        | $0 (+$60k ya gastados fuera)      | $60.000      |
+| Hetzner+OpenRouter           | $60.000        | $0                                | $60.000      |
+| Barbería                     | $50.000        | $0                                | $50.000      |
+| Telefonía                    | $20.000        | $20.000                           | $0           |
+| Deuda                        | $0 (pagada)    | $630.000                          | $0           |
+| **Total bolsillos**          | **$1.320.000** | —                                 | —            |
+| Por fuera (colchón/semillas) | $945.500       | —                                 | $945.500     |
 
 **Cuadre:** $1.320.000 + $945.500 = **$2.265.500** ✅
 
