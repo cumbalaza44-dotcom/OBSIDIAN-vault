@@ -59,27 +59,27 @@
 
 ## 📅 Nov 2026 (parcial 26–30)
 
-| Fecha    | Concepto         | Categoría        | Monto     |
-| -------- | ---------------- | ---------------- | --------- |
-| 25/11    | spotify          | variables        | $19.000   |
-| 25/11    | comida calle     | variables        | $8000     |
-| 26/11    | gaseaosa         | variables        | $4000<br> |
-| 26/11    | carnes           | mercado          | $100.000  |
-| 26/11    | combustibles     | combustibles     | $50.000   |
-| 26/11    | pollo            | variables        | $10.000   |
-| 26/11    | Pago deuda madre | Deuda            | $150.000  |
-| 27/11    | Pago moto        | Deuda            | $300.000  |
-| 27/11    | Postre           | Variables / ocio | $10.000   |
-| 27/11    | Pago Don Iván    | Deuda            | $180.000  |
-| 27/11    | Impresión 3D     | Variables        | $20.000   |
-| 28/11    | comida calle     | variables        | $5.000    |
-| 28/11    | Cable            | varibale         | $40.000   |
-| 28/11    | comida calle     | varaible         | $15.000   |
-| 28/11    | comida calle     | variable         | $12.000   |
-| 29/11    | comida calle     | variable         | $10.000   |
-| 29/11    | Ducha eléctrica  | variables        | $80.000   |
-| 29/11    | Telefonía        | Móvil            | $20.000   |
-| 25–29/11 | Impuesto 4x1000  | Servicios/banco  | $1.500    |
+| Fecha    | Concepto         | Categoría       | Monto     |
+| -------- | ---------------- | --------------- | --------- |
+| 25/11    | spotify          | variables       | $19.000   |
+| 25/11    | comida calle     | variables       | $8000     |
+| 26/11    | gaseaosa         | variables       | $4000<br> |
+| 26/11    | carnes           | mercado         | $100.000  |
+| 26/11    | combustibles     | combustibles    | $50.000   |
+| 26/11    | pollo            | variables       | $10.000   |
+| 26/11    | Pago deuda madre | Deuda           | $150.000  |
+| 27/11    | Pago moto        | Deuda           | $300.000  |
+| 27/11    | Postre           | Variables       | $10.000   |
+| 27/11    | Pago Don Iván    | variables       | $180.000  |
+| 27/11    | Impresión 3D     | Variables       | $20.000   |
+| 28/11    | comida calle     | variables       | $5.000    |
+| 28/11    | Cable            | varibale        | $40.000   |
+| 28/11    | comida calle     | varaible        | $15.000   |
+| 28/11    | comida calle     | variable        | $12.000   |
+| 29/11    | comida calle     | variable        | $10.000   |
+| 29/11    | Ducha eléctrica  | variables       | $80.000   |
+| 29/11    | Telefonía        | Móvil           | $20.000   |
+| 25–29/11 | Impuesto 4x1000  | Servicios/banco | $1.500    |
 
 **Gastado fijos Nov:** $878.500 / $1.925.000 (Deuda $630k · Alimentación $137k · Servicios $41.500 · Combustible $50k · Móvil $20k)
 **Gastado libre Nov:** $156.000 / $1.375.000 (Variables: $76.000 / $250.000 · Buffer: $80.000 / $125.000)
@@ -104,21 +104,21 @@
 
 > Deuda pagada $630k (cuota $450k + excedente $180k → a Ocio). Variables se convierte en Ocio. Se crea Variables hogar.
 
-| Bolsillo                             | Separado          | Gastado        | Disponible |
-| ------------------------------------ | ----------------- | -------------- | ---------- |
-| Arriendo                             | $550.000          | $0             | $550.000   |
-| Servicios                            | $130.000          | 0              | $130.000   |
-| Alimentación                         | $300.000          | $0             | $0         |
-| 🎉 Ocio (ex-variables + $180k deuda) | $200.000          | $76.000        | $124.000   |
-| varaibles                            | $80.000           |                | $0         |
-| Gym                                  | $130.000          | $0             | $130.000   |
-| Combustible                          | $60.000           | 60k ya gastado | $60.000    |
-| Hetzner+OpenRouter                   | $60.000           | $0             | $60.000    |
-| Barbería                             | $50.000           | $0             | $50.000    |
-| Telefonía                            | $20.000           | $20.000        | $0         |
-| Deuda                                | $0 (pagada $630k) | $630.000       | $0         |
-| **Total bolsillos**                  | **$1.580.000**    | —              | —          |
-| Por fuera (colchón/semillas)         | $685.500          | —              | $685.500   |
+| Bolsillo            | Separado          | Gastado        | Disponible |
+| ------------------- | ----------------- | -------------- | ---------- |
+| Arriendo            | $550.000          | $0             | $550.000   |
+| Servicios           | $130.000          | 0              | $130.000   |
+| Alimentación        | $300.000          | $0             | $0         |
+|                     | $200.000          | $76.000        | $124.000   |
+|                     | $80.000           |                | $0         |
+| Gym                 | $130.000          | $0             | $130.000   |
+| Combustible         | $60.000           | 60k ya gastado | $60.000    |
+| Hetzner+OpenRouter  | $60.000           | $0             | $60.000    |
+| Barbería            | $50.000           | $0             | $50.000    |
+| Telefonía           | $20.000           | $20.000        | $0         |
+| Deuda               | $0 (pagada $630k) | $630.000       | $0         |
+| **Total bolsillos** | **$1.580.000**    | —              | —          |
+| Por fuera variables | $685.500          | —              | $685.500   |
 
 **Cuadre:** $1.580.000 + $685.500 = **$2.265.500** ✅
 
