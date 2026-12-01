@@ -75,9 +75,10 @@ Deriv WS público (ticks/velas, sin auth)
 - [ ] Bitácora de conocimiento: cada iteración guarda qué se aprendió
 - [ ] Tests 80%+, CI básico
 
-### FASE 4 — Real micro (semana 4+)
+### FASE 4 — Real micro (semana 4+) — 🔴 bloqueada hasta edge + capital
 > Resuelve: consistencia con poco. Sistema maduro y estable.
-- [ ] Capital $2 USD, micro lots, mismos límites risk
+- [ ] **Fase 4a - Test técnico ($20):** 1-2 trades reales solo para validar ejecución (`--allow-real --confirm`). Stake $0.40 (2%). Objetivo: que el broker compre y liquide, NO rentabilidad.
+- [ ] **Fase 4b - Micro consistente ($70-100):** único capital válido para operar preset `demo_200` (0.5%/trade, -2% diario, ~4 pérdidas/día). Stake $0.35-0.50. Ahí sí 200 trades.
 - [ ] Monitoreo Telegram + log completo
 - [ ] Revisión semanal de bitácora: conocimiento acumulado → reglas más maduras
 - [ ] Modelo JEV (Buy/Sell/Hold 70-300ms) como señal extra — solo si FASE 3 verde
@@ -216,16 +217,21 @@ en −20.13% y halt). Decisión:
 - **Preset `plan` (2%/−2%)** queda como referencia literal, no para operar.
 - Para real micro, el límite real no es el % sino el **stake mínimo 0.35 USD**.
 
-## 🚧 Bloqueo Fase 4: capital vs stake mínimo
+## 🚧 Bloqueo Fase 4: capital vs stake mínimo (replanteado 01/12)
 
-- Capital previsto: **2 USD**. Stake mínimo Deriv: **0.35 USD** ⇒ 17.5% del capital
-  por operación, incompatible con 2% (0.04 USD) y con cualquier gestión sana.
-- Para respetar 2% con stake ≥ 0.35 se necesitan **≥ 17.5 USD**; para 0.5%,
-  **≥ 70 USD**. Con 2 USD no hay forma matemática de operar binarios con riesgo
-  controlado.
-- Opciones: (a) subir capital real a ≥ 20–70 USD; (b) quedarse en demo hasta
+- Stake mínimo Deriv: **0.35 USD**. Fórmula: `Capital_mínimo = 0.35 / riesgo`.
+- $2 USD es **imposible**: 17.5% por trade, sin gestión posible. Se descarta.
+- Decisión 01/12 (corregida con backtest balance 70 vs 100):
+  - **$20 → solo test técnico 4a** (valida compra/liquidación, 1-2 trades).
+  - **$70 → MUERTE confirmada:** con 0.5% el primer stake es 0.35 exacto, pero tras
+    UNA pérdida (equity 69.65) el siguiente stake es 0.348 < 0.35 → bloqueo
+    permanente. Backtest 5k velas: 1 operación y 3220 bloqueadas. $70 NO opera.
+  - **$80 = mínimo matemático con buffer DD 12%** (0.35/(0.005×0.88)). **$100 ideal**
+    (stake 0.50, sobrevive al DD 11% medido; 343 trades vs 1 con $70).
+  - Backtests desde ahora con `--balance 100`, no 70 ni 1000.
+- Opciones: (a) subir capital real a 70-100 USD; (b) quedarse en demo hasta
   validar edge; (c) evaluar MULTUP/MULTDOWN con stake mínimo distinto. **No se
-  pasa a real con 2 USD.**
+  pasa a real consistente con menos de $70.**
 
 ## ⏭️ Siguiente acción
 
@@ -241,4 +247,4 @@ en −20.13% y halt). Decisión:
 9. [ ] Encontrar señal con edge estable: walk-forward, barrido de umbral,
    otros símbolos (R_25/R_50/R_75) y velas; documentar cada prueba
 10. [ ] Telegram vía OpenClaw (señal, apertura, resultado, halt)
-11. [ ] Decidir capital Fase 4 (≥ 20 USD mínimo; 70 USD para 0.5%)
+11. [ ] Decidir capital Fase 4: **4a $20 test técnico / 4b $70-100 micro real** (ver § Bloqueo replanteado 01/12). Backtests con `--balance 70`.
