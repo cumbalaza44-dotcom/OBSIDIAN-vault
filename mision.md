@@ -29,6 +29,7 @@ source: "Mr. Jair — iOS / Telegram"
 - [ ] 🛢️ Cambio de aceite moto
 - [ ] 🏋️ Buscar gimnasio ($130k/mes)
 - [ ] 👟 Plantillas talla 41
+- [x] 🤖 Ghost Trader — sesión 1h construcción en progreso 1/12 ✅
 
 ### 🧱 DATACENTER
 - [ ] B1+B2 CLI intermedio (continuación si no cierra Lun) *(movido de ayer — [>] no hecho Lun 30)*
