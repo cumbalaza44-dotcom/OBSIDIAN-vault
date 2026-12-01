@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `30 Nov 2026 — 08:00 (Planificación Semanal — Semana 6 apertura)`
+### Última actualización: `1 Dic 2026 — 01:00 (Rollo automático — Semana 6 día 2)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
@@ -19,39 +19,40 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Lunes 30/11
+## 🔥 HOY — Martes 1/12
 
-> 🎯 Apertura semana 6 (30 Nov–6 Dic). Cierre de arrastres + fecha fija ingresos.
+> 🎯 Semana 6 día 2. Cierre arrastres Lun + bloques Mar.
 
 ### 🧱 DATACENTER
-- [ ] Definir prioridades semana 6 — arrastres B1/B2 + FABRICATO + otros equipos
-- [ ] B1+B2 — CLI intermedio (cierre arrastre semana 5)
+- [ ] B1+B2 CLI intermedio (continuación si no cierra Lun) *(movido de ayer — [>] no hecho Lun 30)*
+- [ ] Playbooks FABRICATO (bloque)
+- [ ] Definir prioridades semana 6 — arrastres B1/B2 + FABRICATO + otros equipos *(movido de ayer — [>] no hecho Lun 30)*
 
 ### 📢 META ADS
-- [ ] Nicho: cierre o descarte definitivo (regla 2 semanas — bloque Lun o se descarta)
+- [ ] Nicho: cierre o descarte definitivo (regla 2 semanas) *(movido de ayer — [>] no hecho Lun 30)*
 
 ### 🔬 PROTOTIPO X
-- [ ] Decidir sensor HC-SR04 vs LD2410 o pausar formalmente
+- [ ] Decidir sensor HC-SR04 vs LD2410 o pausar formalmente *(movido de ayer — [>] no hecho Lun 30)*
 
 ### 🏠 HOGAR / ADMIN
-- [ ] 💰 Ingresos — distribuir $1.050.000 (cierre definitivo, vencida 25/11)
+- [ ] 💰 Ingresos — distribuir $1.050.000 (cierre definitivo, vencida 25/11) *(movido de ayer — [>] no hecho Lun 30)*
 
 ### 🌱 HÁBITOS
-- [ ] 📚 Lectura diaria 30/11
-- [ ] 💊 Creatina — compra + reinicio racha
+- [ ] 📚 Lectura diaria 1/12
+- [ ] 💊 Creatina — compra + reinicio racha *(movido de ayer — [>] no hecho Lun 30)*
 
 ---
 
-## 📅 MAÑANA — Martes 1/12
+## 📅 MAÑANA — Miércoles 2/12
 
-> 🎯 Semana 6 día 2.
+> 🎯 Semana 6 día 3 — FABRICATO + prototipo.
 
 ### 🧱 DATACENTER
-- [ ] B1+B2 CLI intermedio (continuación si no cierra Lun)
-- [ ] Playbooks FABRICATO (bloque)
+- [ ] 🧱 Playbooks FABRICATO (74 racks · 637 eq) — continuación
+- [ ] 🔧 Runbooks otros equipos (XE9680, switches) — adelanto si hay bloque
 
-### 📢 META ADS
-- [ ] Nicho: seguimiento solo si no cerró Lun
+### 🔬 PROTOTIPO X
+- [ ] Sensor HC-SR04 vs LD2410 — seguimiento solo si no cerró Mar
 
 ### 🌱 HÁBITOS
 - [ ] 📚 Lectura diaria
@@ -185,8 +186,8 @@ source: "Mr. Jair — iOS / Telegram"
 
 | Hábito | Frecuencia | Último registro |
 |--------|------------|-----------------|
-| 📚 Lectura diaria | Diario | 21/11 ✅ *(23–29/11 [>] no hechas, retoma 29/11)* |
-| 💊 Creatina 3-5g | Diario (noche) | ⏸️ pausada 8–25/11 *([>] no retomada 26–28/11, retoma 29/11)* |
+| 📚 Lectura diaria | Diario | 21/11 ✅ *([>] no hechas 23–30/11, retoma 1/12)* |
+| 💊 Creatina 3-5g | Diario (noche) | ⏸️ pausada 8–25/11 *([>] no retomada 26–30/11, retoma 1/12)* |
 | 🏋️ Gym | ⏸️ pausado | Pausado desde Sep — reevaluación **pendiente desde 1/11** |
 | 🔬 Prototipo X | ⏸️ pausado | Pausado — prioridad DC |
 
