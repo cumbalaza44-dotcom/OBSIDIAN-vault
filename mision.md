@@ -21,7 +21,14 @@ source: "Mr. Jair — iOS / Telegram"
 
 ## 🔥 HOY — Martes 1/12
 
-> 🎯 Semana 6 día 2. Cierre arrastres Lun + bloques Mar.
+> 🎯 Semana 6 día 2. Cierre arrastres Lun + bloques Mar. Día de descanso — misiones secundarias activas.
+
+### ⭐ SECUNDARIAS (descanso 1/12)
+- [x] 🪖 Casco blanco — conseguido 1/12 tarde ✅
+- [ ] 💈 Barbería ($50k bolsillo)
+- [ ] 🛢️ Cambio de aceite moto
+- [ ] 🏋️ Buscar gimnasio ($130k/mes)
+- [ ] 👟 Plantillas talla 41
 
 ### 🧱 DATACENTER
 - [ ] B1+B2 CLI intermedio (continuación si no cierra Lun) *(movido de ayer — [>] no hecho Lun 30)*
