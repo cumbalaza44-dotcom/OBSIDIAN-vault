@@ -36,7 +36,7 @@ source: "Mr. Jair — iOS / Telegram"
 - [ ] Nicho: cierre o descarte definitivo (regla 2 semanas) *(movido de ayer — [>] no hecho Mar 1)*
 
 ### 🏠 HOGAR / ADMIN
-- [ ] 💰 Ingresos — distribuir $1.050.000 (cierre definitivo, vencida 25/11) *(movido de ayer — [>] no hecho Mar 1)*
+- [x] 💰 Ingresos — distribuir $1.050.000 (cierre definitivo, vencida 25/11) ✅ cerrado Mar 1/2
 - [ ] 💈 Barbería ($50k bolsillo) *(arrastre descanso 1/12 — [>] no hecho Mar 1)*
 - [ ] 🛢️ Cambio de aceite moto *(arrastre descanso 1/12 — [>] no hecho Mar 1)*
 - [ ] 🏋️ Buscar gimnasio ($130k/mes) *(arrastre descanso 1/12 — [>] no hecho Mar 1)*
