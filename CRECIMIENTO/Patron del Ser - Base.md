@@ -166,7 +166,7 @@ Regla del gap: entre disparador y respuesta hay ~1–3 s. El objetivo **no** es 
 - *Prueba:* la frase terminó en un movimiento, no en otra frase.
 
 **6. HACER-CÓMO fusionado — actuar-corrigiendo / GESTO ÚNICO (19/11)**
-- *Definición:* moverse y ajustarse en un solo movimiento sin pausa de evaluación quieta. Sonda → leer en la mano → ajustar sin soltar.
+- *Definición:* moverse y ajustarse en un solo movimiento sin pausa de evaluación quieta. Sonda → leer en la mano (modo curioso: ir un poco más allá, atento a los detalles, preguntar lo que otros no preguntan) → ajustar sin soltar.
 - *Regla:* *mano en la realidad, corrección en la mano.* Frase motor: *corrijo porque sigo, sigo porque corrijo.*
 - *Modo de falla:* soltar el contacto (cuerpo quieto juzgando, corrección que espera turno, método contemplado, ejecutor vs supervisor).
 - *Prueba:* gesto terminado o abortado con dato; revisión de cierre con datos completos (oficio), nunca pausa de juez en medio.
@@ -269,7 +269,7 @@ El patrón viejo pone a comprender ANTES de hacer y le da 80% del presupuesto �
 - **Verificable vs niebla:** "responderle el mensaje de anoche preguntándole por su examen" sí; "hablarle" no. Dueño = hilo + objeto + efecto.
 
 ### Fusión 2 — HACER + CÓMO = actuar-corrigiendo (GESTO ÚNICO)
-- **Gesto:** entrar tocando (sonda barata) → leer en la mano (sensor, no juez) → ajustar sin soltar.
+- **Gesto:** entrar tocando (sonda barata) → leer en la mano (sensor curioso, no juez: atención a detalles, ir un poco más allá, preguntar) → ajustar sin soltar.
 - **Regla:** *mano en la realidad, corrección en la mano.* **Frase motor:** *corrijo porque sigo, sigo porque corrijo.*
 - **Única pausa quieta legítima:** la de cierre, con gesto terminado y datos completos. Todo lo demás en medio = juez, se expulsa volviendo al contacto.
 - **Guardas:** sin QUÉ nombrado no hay gesto (rápido a ningún lado no sirve); dato grave del sensor → re-sondear, no juzgar.
