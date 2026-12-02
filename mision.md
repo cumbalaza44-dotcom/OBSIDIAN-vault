@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `1 Dic 2026 — 01:00 (Rollo automático — Semana 6 día 2)`
+### Última actualización: `2 Dic 2026 — 01:00 (Rollo automático — Semana 6 día 3)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
@@ -19,51 +19,49 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Martes 1/12
+## 🔥 HOY — Miércoles 2/12
 
-> 🎯 Semana 6 día 2. Cierre arrastres Lun + bloques Mar. Día de descanso — misiones secundarias activas.
-
-### ⭐ SECUNDARIAS (descanso 1/12)
-- [x] 🪖 Casco blanco — conseguido 1/12 tarde ✅
-- [ ] 💈 Barbería ($50k bolsillo)
-- [ ] 🛢️ Cambio de aceite moto
-- [ ] 🏋️ Buscar gimnasio ($130k/mes)
-- [ ] 👟 Plantillas talla 41
-- [x] 🤖 Ghost Trader — sesión 1h construcción en progreso 1/12 ✅
-
-### 🧱 DATACENTER
-- [ ] B1+B2 CLI intermedio (continuación si no cierra Lun) *(movido de ayer — [>] no hecho Lun 30)*
-- [ ] Playbooks FABRICATO (bloque)
-- [ ] Definir prioridades semana 6 — arrastres B1/B2 + FABRICATO + otros equipos *(movido de ayer — [>] no hecho Lun 30)*
-
-### 📢 META ADS
-- [ ] Nicho: cierre o descarte definitivo (regla 2 semanas) *(movido de ayer — [>] no hecho Lun 30)*
-
-### 🔬 PROTOTIPO X
-- [ ] Decidir sensor HC-SR04 vs LD2410 o pausar formalmente *(movido de ayer — [>] no hecho Lun 30)*
-
-### 🏠 HOGAR / ADMIN
-- [ ] 💰 Ingresos — distribuir $1.050.000 (cierre definitivo, vencida 25/11) *(movido de ayer — [>] no hecho Lun 30)*
-
-### 🌱 HÁBITOS
-- [ ] 📚 Lectura diaria 1/12
-- [ ] 💊 Creatina — compra + reinicio racha *(movido de ayer — [>] no hecho Lun 30)*
-
----
-
-## 📅 MAÑANA — Miércoles 2/12
-
-> 🎯 Semana 6 día 3 — FABRICATO + prototipo.
+> 🎯 Semana 6 día 3 — FABRICATO + prototipo. Cierre arrastres Mar.
 
 ### 🧱 DATACENTER
 - [ ] 🧱 Playbooks FABRICATO (74 racks · 637 eq) — continuación
 - [ ] 🔧 Runbooks otros equipos (XE9680, switches) — adelanto si hay bloque
+- [ ] B1+B2 CLI intermedio (cerrar arrastre) *(movido de ayer — [>] no hecho Mar 1)*
+- [ ] Definir prioridades semana 6 — arrastres B1/B2 + FABRICATO + otros equipos *(movido de ayer — [>] no hecho Mar 1)*
 
 ### 🔬 PROTOTIPO X
-- [ ] Sensor HC-SR04 vs LD2410 — seguimiento solo si no cerró Mar
+- [ ] Sensor HC-SR04 vs LD2410 — seguimiento solo si no cerró Mar *(movido de ayer — [>] no hecho Mar 1)*
+
+### 📢 META ADS
+- [ ] Nicho: cierre o descarte definitivo (regla 2 semanas) *(movido de ayer — [>] no hecho Mar 1)*
+
+### 🏠 HOGAR / ADMIN
+- [ ] 💰 Ingresos — distribuir $1.050.000 (cierre definitivo, vencida 25/11) *(movido de ayer — [>] no hecho Mar 1)*
+- [ ] 💈 Barbería ($50k bolsillo) *(arrastre descanso 1/12 — [>] no hecho Mar 1)*
+- [ ] 🛢️ Cambio de aceite moto *(arrastre descanso 1/12 — [>] no hecho Mar 1)*
+- [ ] 🏋️ Buscar gimnasio ($130k/mes) *(arrastre descanso 1/12 — [>] no hecho Mar 1)*
+- [ ] 👟 Plantillas talla 41 *(arrastre descanso 1/12 — [>] no hecho Mar 1)*
+
+### 🌱 HÁBITOS
+- [ ] 📚 Lectura diaria 2/12 *([>] no hecha Mar 1)*
+- [ ] 💊 Creatina — compra + reinicio racha *([>] no retomada Mar 1)*
+
+---
+
+## 📅 MAÑANA — Jueves 3/12
+
+> 🎯 Semana 6 día 4 — Runbooks otros equipos + cierre nicho.
+
+### 🧱 DATACENTER
+- [ ] 🔧 Runbooks otros equipos (XE9680, switches) — bloque principal
+- [ ] 🧱 Playbooks FABRICATO — seguimiento solo si no cerró Mié
+
+### 📢 META ADS
+- [ ] Nicho Meta Ads — cierre o descarte definitivo (regla 2 semanas)
 
 ### 🌱 HÁBITOS
 - [ ] 📚 Lectura diaria
+- [ ] 💊 Creatina — seguimiento racha
 
 ---
 
@@ -194,8 +192,8 @@ source: "Mr. Jair — iOS / Telegram"
 
 | Hábito | Frecuencia | Último registro |
 |--------|------------|-----------------|
-| 📚 Lectura diaria | Diario | 21/11 ✅ *([>] no hechas 23–30/11, retoma 1/12)* |
-| 💊 Creatina 3-5g | Diario (noche) | ⏸️ pausada 8–25/11 *([>] no retomada 26–30/11, retoma 1/12)* |
+| 📚 Lectura diaria | Diario | 21/11 ✅ *([>] no hechas 23–30/11, 1/12 — retoma 2/12)* |
+| 💊 Creatina 3-5g | Diario (noche) | ⏸️ pausada 8–25/11 *([>] no retomada 26–30/11, 1/12 — retoma 2/12)* |
 | 🏋️ Gym | ⏸️ pausado | Pausado desde Sep — reevaluación **pendiente desde 1/11** |
 | 🔬 Prototipo X | ⏸️ pausado | Pausado — prioridad DC |
 
