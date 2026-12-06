@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `4 Dic 2026 — 01:00 (Rollo automático — Semana 6 día 5)`
+### Última actualización: `6 Dic 2026 — 01:00 (Rollo automático — Semana 6 día 7)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
@@ -19,46 +19,47 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Viernes 4/12
+## 🔥 HOY — Domingo 6/12
 
-> 🎯 Semana 6 día 5 — FABRICATO seguimiento + prototipo decidir + cierre semanal.
+> 🎯 Semana 6 día 7 — CIERRE SEMANAL semana 6 + arrastres Vie 4 y Sáb 5.
 
 ### 🧱 DATACENTER
-- [ ] 🧱 Playbooks FABRICATO — seguimiento solo si no cerró Jue *([>] no cerrado Jue 3)*
-- [ ] 🔧 Runbooks otros equipos — seguimiento solo si no cerró Jue *([>] no cerrado Jue 3)*
-- [ ] B1+B2 CLI intermedio (cerrar arrastre) *([>] no hecho Jue 3)*
-- [ ] Definir prioridades semana 6 — arrastres B1/B2 + FABRICATO + otros equipos *([>] no hecho Jue 3)*
+- [ ] 🧱 Playbooks FABRICATO — cierre o estado final semana 6 *(arrastrado desde Vie 4)*
+- [ ] 🔧 Runbooks otros equipos — cierre o estado final semana 6 *(arrastrado desde Vie 4)*
+- [ ] B1+B2 CLI intermedio (cerrar arrastre) *(arrastrado desde Vie 4)*
+- [ ] Cierre semanal semana 6 — balance arrastres (CLI, FABRICATO, otros equipos) *(arrastrado desde Sáb 5)*
 
 ### 🔬 PROTOTIPO X
-- [ ] Decidir sensor HC-SR04 vs LD2410 o pausa formal *([>] no decidido Jue 3)*
+- [ ] Decidir sensor HC-SR04 vs LD2410 o pausa formal *(arrastrado desde Vie 4)*
 
 ### 📢 META ADS
-- [ ] Nicho: cierre o descarte definitivo (regla 2 semanas) *([>] no hecho Jue 3)*
+- [ ] Nicho: cierre o descarte definitivo (regla 2 semanas) *(arrastrado desde Vie 4)*
 
 ### 🏠 HOGAR / ADMIN
-- [ ] 💈 Barbería ($50k bolsillo) *([>] no hecha Jue 3)*
-- [ ] 🛢️ Cambio de aceite moto *([>] no hecho Jue 3)*
-- [ ] 🏋️ Buscar gimnasio ($130k/mes) *([>] no hecho Jue 3)*
-- [ ] 👟 Plantillas talla 41 *([>] no hechas Jue 3)*
+- [ ] 💈 Barbería ($50k bolsillo) *(arrastrado desde Vie 4)*
+- [ ] 🛢️ Cambio de aceite moto *(arrastrado desde Vie 4)*
+- [ ] 🏋️ Buscar gimnasio ($130k/mes) *(arrastrado desde Vie 4)*
+- [ ] 👟 Plantillas talla 41 *(arrastrado desde Vie 4)*
 
 ### 🌱 HÁBITOS
-- [ ] 📚 Lectura diaria 4/12 *([>] no hecha Jue 3)*
-- [ ] 💊 Creatina — seguimiento racha *([>] no retomada Jue 3)*
+- [ ] 📚 Lectura diaria 6/12
+- [ ] 💊 Creatina — seguimiento racha
 
 ---
 
-## 📅 MAÑANA — Sábado 5/12
+## 📅 MAÑANA — Lunes 7/12
 
-> 🎯 Semana 6 día 6 — Cierre semanal + arrastres que queden del Vie.
+> 🎯 Semana 7 día 1 — Planificación semanal + bloque Lun (regla 2 semanas: arrastres o descarte).
 
 ### 🧱 DATACENTER
-- [ ] Cierre semanal semana 6 — balance arrastres (CLI, FABRICATO, otros equipos)
+- [ ] Planificación semana 7 — prioridades desde cierre Dom 6
+- [ ] Bloque Lun: CLI / FABRICATO / otros equipos — cerrar o descartar (regla 2 semanas)
 
 ### 🔬 PROTOTIPO X
-- [ ] Decidir sensor o pausa formal — seguimiento solo si no cerró Vie
+- [ ] Decidir sensor o pausa formal — seguimiento solo si no cerró Dom 6
 
 ### 📢 META ADS
-- [ ] Nicho: cierre o descarte — seguimiento solo si no cerró Vie
+- [ ] Nicho: cierre o descarte — seguimiento solo si no cerró Dom 6
 
 ### 🌱 HÁBITOS
 - [ ] 📚 Lectura diaria
@@ -193,8 +194,8 @@ source: "Mr. Jair — iOS / Telegram"
 
 | Hábito | Frecuencia | Último registro |
 |--------|------------|-----------------|
-| 📚 Lectura diaria | Diario | 21/11 ✅ *([>] no hechas 23–30/11, 1–3/12 — retoma 4/12)* |
-| 💊 Creatina 3-5g | Diario (noche) | ⏸️ pausada 8–25/11 *([>] no retomada 26–30/11, 1–3/12 — retoma 4/12)* |
+| 📚 Lectura diaria | Diario | 21/11 ✅ *([>] no hechas 23–30/11, 1–5/12 — retoma 6/12)* |
+| 💊 Creatina 3-5g | Diario (noche) | ⏸️ pausada 8–25/11 *([>] no retomada 26–30/11, 1–5/12 — retoma 6/12)* |
 | 🏋️ Gym | ⏸️ pausado | Pausado desde Sep — reevaluación **pendiente desde 1/11** |
 | 🔬 Prototipo X | ⏸️ pausado | Pausado — prioridad DC |
 
