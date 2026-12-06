@@ -47,10 +47,10 @@
 
 | Categoria    | monto     | gasto   | disponible |
 | ------------ | --------- | ------- | ---------- |
-| semillas     | 660.000   | 0       |            |
-| colchon      | 1.925.000 | 0       |            |
+| semillas     | 660.000   | 0       | 285.000    |
+| colchon      | 1.925.000 | 0       | 285.000    |
 | variables    | 200.000   | 659.900 | 0          |
-| buffer hogar | 65.000    | 0       |            |
+| buffer hogar | 65.000    | 0       | 65.000     |
 | formacion    | 50.000    | 0       | 50.000     |
 
 
