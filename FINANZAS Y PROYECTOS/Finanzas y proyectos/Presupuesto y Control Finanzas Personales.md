@@ -45,13 +45,13 @@
 ### bolsillos de Crecimiento (41,7%)
 
 
-| Categoria    | monto | gasto | disponible |
-| ------------ | ----- | ----- | ---------- |
-| semillas     |       |       |            |
-| colchon      |       |       |            |
-| variables    |       |       |            |
-| buffer hogar |       |       |            |
-| formacion    |       |       |            |
+| Categoria    | monto   | gasto | disponible |
+| ------------ | ------- | ----- | ---------- |
+| semillas     | 660.000 |       |            |
+| colchon      | 400.000 |       |            |
+| variables    |         |       |            |
+| buffer hogar |         |       |            |
+| formacion    |         |       |            |
 
 
 ---
