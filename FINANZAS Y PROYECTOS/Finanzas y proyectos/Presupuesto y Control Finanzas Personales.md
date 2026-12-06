@@ -129,6 +129,7 @@
 - Gasto real: $3.300.000 − $1.707.000 = **$1.593.000**
 - Gasto registrado: **$1.603.400**
 - **Diferencia: +$10.400 a favor registrado** ✅ — prácticamente cuadra (dif. 0,6%, probable redondeo o 4x1000)
+- Verificado 6/12 09:20: saldo real en cuenta confirmado $1.707.000 ✅
 - Bolsillos: ignorados para este ejercicio (orden Mr. Jair)
 
 ---
