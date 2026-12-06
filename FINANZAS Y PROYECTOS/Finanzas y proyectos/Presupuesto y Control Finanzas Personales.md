@@ -103,6 +103,17 @@
 **Gastado fijos Dic:** $0 / $1.925.000
 **Colchón:** $0 / $400.000 | **Semillas:** $0 / $600.000 | **Variables:** $165.000 / $250.000 🟡 | **Buffer:** $0 / $125.000
 
+**Total Dic (parcial 6/12): $165.000**
+
+## 🧮 TOTAL GENERAL REGISTRADO (6/12/2026 08:00)
+
+- Nov 2026: $1.043.500
+- Dic 2026 (parcial): $165.000
+- Jul 2026 (archivo GASTOS Y FIJOS): $60.000
+- **Gran total: $1.268.500**
+
+> Para cruce con dinero real: reporte saldo actual en cuenta + efectivo para ajustar.
+
 ---
 
 ---
