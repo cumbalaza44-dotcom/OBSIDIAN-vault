@@ -50,7 +50,7 @@
 | semillas     | 660.000 |         |            |
 | colchon      | 400.000 |         |            |
 | variables    | 200.000 | 659.900 | 0          |
-| buffer hogar | 65.000  |         |            |
+| buffer hogar | 65.000  | 0       |            |
 | formacion    | 50.000  | 0       | 50.000     |
 
 
