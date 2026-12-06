@@ -24,8 +24,9 @@
 
 ### 📌 BOLSILLOS Fijos mensuales — $1.925.000 (58,3%)
 
-| Categoría                                   | Monto          | Gasto    | Disponible |
+|                                             |                |          |            |
 | ------------------------------------------- | -------------- | -------- | ---------- |
+| Categoría                                   | Monto          | Gasto    | Disponible |
 | Arriendo                                    | $550.000       | $0       | 550.000    |
 | Alimentación                                | $400.000       | $400.000 | $0         |
 | Servicios (agua, luz, gas, internet)        | $130.000       | $0       | $130.000   |
