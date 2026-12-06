@@ -17,6 +17,75 @@
 
 ---
 
+## ⚙️ REGLAS DE FUNCIONAMIENTO (estándar permanente)
+
+> Estas reglas aplican a todos los ciclos futuros. No se modifican sin orden explícita de Mr. Jair.
+
+### R1. Reporte de gasto
+- Mr. Jair reporta por Telegram: fecha + concepto + monto (+ categoría si la sabe).
+- H.E.L.L.E.N. anota el mismo día en la tabla del ciclo activo, clasifica al bolsillo correcto y actualiza Gasto/Disponible/% de ese bolsillo.
+- Formato fila: `| DD/MM | concepto | Categoría | $monto |`
+- Sin excepciones: todo gasto con dinero real queda registrado. Lo no registrado no existe para el cruce.
+
+### R2. Mapa de categorías → bolsillo (fijo, no se improvisa)
+| Si el gasto es... | Va al bolsillo |
+|---|---|
+| Arriendo mensual | Arriendo |
+| Mercado, carnes, pollo, comida casa | Alimentación |
+| Comida calle, antojos, salidas, Spotify, gaseosa, postre | Variables |
+| Agua, luz, gas, internet, 4x1000, banco | Servicios |
+| Gasolina, mantenimiento moto, repuestos, casco, aceite | Variables (moto) — tope compartido con Variables |
+| Cuota deuda madre, cuota moto, préstamo | Deuda |
+| Mensualidad gym, suplementos | Gym |
+| Recarga, plan móvil | Telefonía móvil |
+| VPS, APIs, dominios, IA | Hetzner + OpenRouter |
+| Corte, barba | Barbería |
+| Aporte mensual seguridad | Colchón |
+| Capital trading, ads, negocio, herramientas productivas | Semillas |
+| Curso, libro, certificación, examen | Formación |
+| Ajuste hogar nuevo (2-3 meses) | Buffer hogar |
+| Préstamo a tercero, gasto por otro (Don Iván, etc.) | Variables + nota `préstamo — retorno esperado DD/MM` |
+| Ducha, cable, imprevisto casa | Variables |
+- Duda de clasificación → Variables por defecto + nota, se reclasifica en conciliación dominical.
+
+### R3. Descuento automático por gasto
+1. Sumar monto a la columna **Gasto** del bolsillo.
+2. Restar de **Disponible** del mismo bolsillo.
+3. Recalcular **% usado** = Gasto ÷ Monto tope.
+4. Actualizar semáforo (R7).
+5. Actualizar **Total ciclo** y **Cruce total vs total**.
+6. Si Disponible llega a $0 o negativo → 🔴 y aviso inmediato a Mr. Jair, no se toca otro bolsillo sin su orden.
+
+### R4. Prohibiciones
+- No mover plata entre bolsillos sin orden explícita.
+- Semillas y Colchón nunca financian Variables.
+- Variables agotado = no más variables hasta el 25, salvo orden explícita con bolsillo origen.
+- No borrar filas de ciclos cerrados. Corrección = fila nueva con `ajuste +/−`.
+
+### R5. Cierre de ciclo (día 25)
+1. Congelar tabla del ciclo que cierra (no más filas).
+2. Calcular: Ingreso − Gasto registrado = Saldo esperado. Comparar con saldo real → diferencia debe ser <1%.
+3. Crear tabla nueva del ciclo entrante con Gasto=$0, Disponible=Monto tope.
+4. Arrastrar a la nueva tabla: Colchón acumulado y Semillas acumuladas (no se resetean).
+5. Reportar a Mr. Jair: gastado, disponible, semáforos 🔴, desvíos >10% y propuesta de ajuste.
+
+### R6. Conciliación dominical (rápida)
+- Revisar gastos de la semana, reclasificar dudosos, verificar semáforos.
+- Variables se controla en 4 sobres semanales de $50k (ciclo 25-25 ≈ 4 semanas).
+- Reporte corto: gastado semana, disponible por bolsillo, alertas 🔴.
+
+### R7. Semáforo
+- 🟢 Gasto <90% del tope. 🟡 90–100%. 🔴 >100% o disponible ≤$0.
+- Todo 🔴 se reporta el mismo día con causa y propuesta.
+
+### R8. Estándar meses futuros
+- Montos tope se mantienen salvo orden de cambio (ej: Buffer hogar se apaga tras 2-3 meses → pasa a Semillas).
+- Cuando Colchón llegue a $1.925.000: aporte $400k/mes pasa a Semillas → Semillas sube a $1.060.000/mes (32%).
+- Deuda pagada total: cuota $450k/mes pasa a Semillas.
+- Todo cambio de topes queda registrado con fecha y motivo en esta sección.
+
+---
+
 ## 💰 Presupuesto base — Nov 2026 (reajuste desde cero)
 
 **Salario neto:** $3.300.000 COP
