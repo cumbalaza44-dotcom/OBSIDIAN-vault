@@ -63,13 +63,13 @@
 | -------- | ---------------- | --------------- | -------- |
 | 25/11    | Spotify          | Variables       | $19.000  |
 | 25/11    | Comida calle     | Variables       | $8.000   |
-| 26/11    | Gaseosa          | Variables       | $4.000   |
+| 26/11    | Comida calle     | Variables       | $4.000   |
 | 26/11    | Carnes           | Alimentación    | $100.000 |
 | 26/11    | Combustible      | Combustible     | $50.000  |
-| 26/11    | Pollo            | Variables       | $10.000  |
+| 26/11    | Comida calle     | Variables       | $10.000  |
 | 26/11    | Pago deuda madre | Deuda           | $150.000 |
 | 27/11    | Pago moto        | Deuda           | $300.000 |
-| 27/11    | Postre           | Variables       | $10.000  |
+| 27/11    | Comida calle     | Variables       | $10.000  |
 | 27/11    | Pago Don Iván    | Variables       | $180.000 |
 | 27/11    | Impresión 3D     | Variables       | $20.000  |
 | 28/11    | Comida calle     | Variables       | $5.000   |
