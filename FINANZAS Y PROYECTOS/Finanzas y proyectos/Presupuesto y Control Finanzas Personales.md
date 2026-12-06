@@ -4,16 +4,16 @@
 
 ## 📐 Criterios
 
-1. **Corte:** ciclo 25–25 (día de pago). Ciclo Nov = 25 Nov–25 Dic. Ciclo Dic = 25 Dic–25 Ene.
-2. **Categorías fijas (9):** Arriendo, Alimentación, Servicios, Combustible, Deuda, Gym, Móvil, Hetzner+OpenRouter, Barbería = $1.925.000 tope.
-3. **Categorías futuro (4):** Colchón ($400k), Semillas ($600k), Variables ($250k), Buffer hogar ($125k) = $1.375.000.
-4. **Método:** sobres día de pago. Se separa primero, lo no separado no existe para gastar.
-5. **Registro:** `fecha | concepto | categoría | monto`. Sin ticket no hay reembolso del sobre.
-6. **Turnos rotativos:** 100% a Semillas hasta promediar 3 meses. No cuentan como salario base.
-7. **Deuda:** solo cuota $450k/mes hasta tener colchón completo ($1.925.000). Luego evaluar abono extra con extracto en mano.
-8. **Semáforo por categoría:** 🟢 <90% tope, 🟡 90–100%, 🔴 >100%.
-9. **Conciliación:** viernes rápido + cierre día 30/31. Desvíos >10% → ajuste del mes siguiente.
-10. **Meta norte:** 300M COP, meta diaria $958.500. Semillas no se tocan para gasto.
+1. **Corte:** ciclo 25–25 (día de pago). Ciclo actual: 25 Nov–25 Dic.
+2. **Fijos (9):** Arriendo, Alimentación, Servicios, Combustible, Deuda, Gym, Móvil, Hetzner+OpenRouter, Barbería = $1.925.000 tope (58,3%).
+3. **Crecimiento (5):** Semillas ($660k/20%), Colchón meta ($1.925.000, aporte $400k/12%), Variables ($200k/6%), Buffer hogar ($65k/2%), Formación ($50k/1,5%) = $1.375.000 (41,7%).
+4. **Método:** sobres día 25. Semillas primero, lo no separado no existe para gastar.
+5. **Registro:** `fecha | concepto | categoría | monto`. Mercado va a Alimentación, no a Variables.
+6. **Turnos rotativos:** 100% a Semillas hasta promediar 3 meses.
+7. **Deuda:** solo cuota $450k/mes hasta colchón completo ($1.925.000). Luego evaluar abono extra con extracto.
+8. **Semáforo:** 🟢 <90% tope, 🟡 90–100%, 🔴 >100%.
+9. **Conciliación:** domingo rápido + cierre día 25. Desvíos >10% → ajuste ciclo siguiente.
+10. **Meta norte:** 300M COP. Semillas no se tocan para gasto.
 
 ---
 
@@ -24,34 +24,32 @@
 
 ### 📌 BOLSILLOS Fijos mensuales — $1.925.000 (58,3%)
 
-
-|                                             | (%)                                                                        | (%)                                                                  | (%)                                                                        |
-| ------------------------------------------- | -------------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| Categoría                                   | Monto                                                                      | Gasto                                                                | Disponible                                                                 |
-| Arriendo                                    | $550.000 (helen, incluir tambien aqui el % equivalente en toda la columna) | $0 (helen, incluir tambien aqui el % equivalente en toda la columna) | 550.000 ((helen, incluir tambien aqui el % equivalente en toda la columna) |
-| Alimentación                                | $400.000                                                                   | $400.000                                                             | $0                                                                         |
-| Servicios (agua, luz, gas, internet)        | $130.000                                                                   | $0                                                                   | $130.000                                                                   |
-| Combustible                                 | $120.000                                                                   | $60.000                                                              | $60.000                                                                    |
-| Deuda (verificar saldo, ~24 cuotas o menos) | $450.000                                                                   | $450.000                                                             | $0                                                                         |
-| Gym                                         | $130.000                                                                   | $0                                                                   | $130.000                                                                   |
-| Telefonía móvil                             | $35.000                                                                    | $15.000                                                              | $20.000                                                                    |
-| Hetzner + OpenRouter                        | $60.000                                                                    | $0                                                                   | $60.000                                                                    |
-| Barbería                                    | $50.000                                                                    | $0                                                                   | $50.000                                                                    |
-| **Total fijos**                             | **$1.925.000**                                                             |                                                                      |                                                                            |
+| Categoría | Monto (% salario) | Gasto (% usado) | Disponible (% libre) |
+|---|---|---|---|
+| Arriendo | $550.000 (16,7%) | $0 (0%) | $550.000 (16,7%) 🟢 |
+| Alimentación | $400.000 (12,1%) | $400.000 (100%) | $0 (0%) 🔴 |
+| Servicios | $130.000 (3,9%) | $0 (0%) | $130.000 (3,9%) 🟢 |
+| Combustible | $120.000 (3,6%) | $60.000 (50%) | $60.000 (1,8%) 🟢 |
+| Deuda | $450.000 (13,6%) | $450.000 (100%) | $0 (0%) ✅ pagada |
+| Gym | $130.000 (3,9%) | $0 (0%) | $130.000 (3,9%) 🟢 |
+| Telefonía móvil | $35.000 (1,1%) | $15.000 (43%) | $20.000 (0,6%) 🟢 |
+| Hetzner + OpenRouter | $60.000 (1,8%) | $0 (0%) | $60.000 (1,8%) 🟢 |
+| Barbería | $50.000 (1,5%) | $22.000 (44%) | $28.000 (0,8%) 🟢 |
+| **Total fijos** | **$1.925.000 (58,3%)** | **$947.000 (49%)** | **$978.000 (29,6%)** |
 
 **Libre tras fijos:** $3.300.000 − $1.925.000 = **$1.375.000 (41,7%)**
 
 
-### bolsillos de Crecimiento (41,7%)
+### 🌱 Bolsillos de Crecimiento (41,7%) — $1.375.000
 
-
-| Categoria    | monto     | gasto   | disponible |
-| ------------ | --------- | ------- | ---------- |
-| semillas     | 660.000   | 0       | 285.000    |
-| colchon      | 1.925.000 | 0       | 285.000    |
-| variables    | 200.000   | 659.900 | 0          |
-| buffer hogar | 65.000    | 0       | 65.000     |
-| formacion    | 50.000    | 0       | 50.000     |
+| Categoría | Monto (% salario) | Gasto (% usado) | Disponible (% libre) |
+|---|---|---|---|
+| Semillas | $660.000 (20%) | $375.000 (57%) | $285.000 (8,6%) 🟢 |
+| Colchón (meta $1.925.000) | aporte $400.000 (12%) | $115.000 (29%) | $285.000 (8,6%) 🟢 |
+| Variables | $200.000 (6%) | $659.900 (330%) | $0 — excedido −$459.900 🔴 |
+| Buffer hogar | $65.000 (2%) | $0 (0%) | $65.000 (2%) 🟢 |
+| Formación | $50.000 (1,5%) | $0 (0%) | $50.000 (1,5%) 🟢 |
+| **Total crecimiento** | **$1.375.000 (41,7%)** | **$1.149.900** | — |
 
 
 ---
