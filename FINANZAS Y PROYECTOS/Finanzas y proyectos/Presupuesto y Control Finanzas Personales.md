@@ -51,7 +51,7 @@
 | colchon      | 400.000 |         |            |
 | variables    | 200.000 | 659.900 | 0          |
 | buffer hogar | 65.000  |         |            |
-| formacion    | 50.000  |         |            |
+| formacion    | 50.000  | 0       | 50.000     |
 
 
 ---
