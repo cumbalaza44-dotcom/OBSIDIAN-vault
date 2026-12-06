@@ -106,9 +106,9 @@
 | 03/12  | Comida calle       | Variables | $67.000  |
 
 **Gastado fijos Dic:** $0 / $1.925.000
-**Colchón:** $0 / $400.000 | **Semillas:** $0 / $600.000 | **Variables:** $165.000 / $250.000 🟡 | **Buffer:** $0 / $125.000
+**Colchón:** $0 / $400.000 | **Semillas:** $0 / $600.000 | **Variables:** $252.000 / $250.000 🔴 | **Buffer:** $0 / $125.000 | **Barbería:** $22.000 / $50.000 🟢
 
-**Total Dic (parcial 6/12): $165.000**
+**Total Dic (parcial 6/12): $274.000** (casco $40k + comidas $90k + barbería $22k + moto $100k + ajuste $22k)
 
 ## 🧮 TOTAL GENERAL REGISTRADO (6/12/2026 08:00)
 
@@ -130,8 +130,8 @@
 - Ingreso ciclo: $3.300.000
 - Saldo real (cuenta + efectivo): $1.707.000
 - Gasto real: $3.300.000 − $1.707.000 = **$1.593.000**
-- Gasto registrado: $1.208.500
-- **Diferencia sin registrar: $384.500** ⚠️
+- Gasto registrado: $1.208.500 + $109.000 (nuevos Dic) = **$1.317.500**
+- **Diferencia sin registrar: $275.500** ⚠️ (bajó de $384.500)
 - Bolsillos: ignorados para este ejercicio (orden Mr. Jair)
 
 ---
