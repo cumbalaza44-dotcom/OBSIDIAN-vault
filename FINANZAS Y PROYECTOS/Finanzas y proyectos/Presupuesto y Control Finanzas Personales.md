@@ -95,10 +95,10 @@
 
 ## 📅 Dic 2026
 
-| Fecha | Concepto | Categoría | Monto |
-|-------|----------|-----------|-------|
+| Fecha | Concepto           | Categoría | Monto    |
+| ----- | ------------------ | --------- | -------- |
 | 03/12 | Mantenimiento moto | Variables | $100.000 |
-| 03/12 | Comida calle | Variables | $65.000 |
+| 03/12 | Comida calle       | Variables | $67.000  |
 
 **Gastado fijos Dic:** $0 / $1.925.000
 **Colchón:** $0 / $400.000 | **Semillas:** $0 / $600.000 | **Variables:** $165.000 / $250.000 🟡 | **Buffer:** $0 / $125.000
