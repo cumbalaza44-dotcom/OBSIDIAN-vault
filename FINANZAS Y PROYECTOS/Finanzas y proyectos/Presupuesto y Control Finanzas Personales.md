@@ -120,6 +120,15 @@
 
 > Para cruce con dinero real: reporte saldo actual en cuenta + efectivo para ajustar.
 
+## 🔁 CRUCE TOTAL vs TOTAL (6/12/2026)
+
+- Ingreso ciclo: $3.300.000
+- Saldo real (cuenta + efectivo): $1.707.000
+- Gasto real: $3.300.000 − $1.707.000 = **$1.593.000**
+- Gasto registrado: $1.208.500
+- **Diferencia sin registrar: $384.500** ⚠️
+- Bolsillos: ignorados para este ejercicio (orden Mr. Jair)
+
 ---
 
 ---
