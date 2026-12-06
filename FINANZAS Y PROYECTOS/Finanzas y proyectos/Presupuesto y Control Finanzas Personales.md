@@ -22,7 +22,7 @@
 **Salario neto:** $3.300.000 COP
 **Turnos rotativos:** variable adicional pendiente (promediar cuando lleguen)
 
-### 📌 Fijos mensuales — $1.925.000 (58,3%)
+### 📌 BOLSILLOS Fijos mensuales — $1.925.000 (58,3%)
 
 | Categoría                                   | Monto          |     |
 | ------------------------------------------- | -------------- | --- |
