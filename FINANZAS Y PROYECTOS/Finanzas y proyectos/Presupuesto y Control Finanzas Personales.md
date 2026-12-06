@@ -59,28 +59,29 @@
 
 ## 📅 Nov 2026 (parcial 25–30)
 
-| Fecha | Concepto | Categoría | Monto |
-|-------|----------|-----------|-------|
-| 25/11 | Spotify | Variables | $19.000 |
-| 25/11 | Comida calle | Variables | $8.000 |
-| 26/11 | Gaseosa | Variables | $4.000 |
-| 26/11 | Carnes | Alimentación | $100.000 |
-| 26/11 | Combustible | Combustible | $50.000 |
-| 26/11 | Pollo | Variables | $10.000 |
-| 26/11 | Pago deuda madre | Deuda | $150.000 |
-| 27/11 | Pago moto | Deuda | $300.000 |
-| 27/11 | Postre | Variables | $10.000 |
-| 27/11 | Pago Don Iván | Variables | $180.000 |
-| 27/11 | Impresión 3D | Variables | $20.000 |
-| 28/11 | Comida calle | Variables | $5.000 |
-| 28/11 | Cable | Variables | $40.000 |
-| 28/11 | Comida calle | Variables | $15.000 |
-| 28/11 | Comida calle | Variables | $12.000 |
-| 29/11 | Comida calle | Variables | $10.000 |
-| 29/11 | Ducha eléctrica | Variables | $80.000 |
-| 29/11 | Telefonía | Móvil | $20.000 |
-| 25–29/11 | Impuesto 4x1000 | Servicios/banco | $1.500 |
-| 30/11 | Comida calle | Variables | $9.000 |
+| Fecha    | Concepto         | Categoría       | Monto    |
+| -------- | ---------------- | --------------- | -------- |
+| 25/11    | Spotify          | Variables       | $19.000  |
+| 25/11    | Comida calle     | Variables       | $8.000   |
+| 26/11    | Gaseosa          | Variables       | $4.000   |
+| 26/11    | Carnes           | Alimentación    | $100.000 |
+| 26/11    | Combustible      | Combustible     | $50.000  |
+| 26/11    | Pollo            | Variables       | $10.000  |
+| 26/11    | Pago deuda madre | Deuda           | $150.000 |
+| 27/11    | Pago moto        | Deuda           | $300.000 |
+| 27/11    | Postre           | Variables       | $10.000  |
+| 27/11    | Pago Don Iván    | Variables       | $180.000 |
+| 27/11    | Impresión 3D     | Variables       | $20.000  |
+| 28/11    | Comida calle     | Variables       | $5.000   |
+| 28/11    | Cable            | Variables       | $40.000  |
+| 28/11    | Comida calle     | Variables       | $15.000  |
+| 28/11    | Comida calle     | Variables       | $12.000  |
+| 29/11    | Comida calle     | Variables       | $10.000  |
+| 29/11    | Ducha eléctrica  | Variables       | $80.000  |
+| 29/11    | Telefonía        | Móvil           | $20.000  |
+| 25–29/11 | Impuesto 4x1000  | Servicios/banco | $1.500   |
+| 30/11    | Comida calle     | Variables       | $9.000   |
+| 30/11    | comida calle     | variables       | 7900     |
 
 **Por categoría:**
 - Deuda: $450.000 (madre $150k + moto $300k)
@@ -97,7 +98,8 @@
 
 | Fecha  | Concepto           | Categoría | Monto    |
 | ------ | ------------------ | --------- | -------- |
-| 01/12/ | 17                 |           |          |
+| 01/12  | casco seguridad    | variables | 40.000   |
+| 01/12/ | comida calle       | variables | 17.000   |
 | 02/12  | comida calle       | variables | 6.000    |
 | 03/12  | barberia           | barberia  | 22.000   |
 | 03/12  | Mantenimiento moto | Variables | $100.000 |
