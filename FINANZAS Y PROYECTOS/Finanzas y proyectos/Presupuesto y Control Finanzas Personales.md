@@ -25,7 +25,7 @@
 ### 📌 BOLSILLOS Fijos mensuales — $1.925.000 (58,3%)
 
 
-| PORCENTAJE          (58,3%)                 | (%)                                                     | (%)                                               | (%)                                                    |
+| PORCENTAJE            (58,3%)               | (%)                                                     | (%)                                               | (%)                                                    |
 | ------------------------------------------- | ------------------------------------------------------- | ------------------------------------------------- | ------------------------------------------------------ |
 | Categoría                                   | Monto                                                   | Gasto                                             | Disponible                                             |
 | Arriendo                                    | $550.000 (helen, incluir tambien aqui el % equivalente) | $0 (helen, incluir tambien aqui el % equivalente) | 550.000 (helen, incluir tambien aqui el % equivalente) |
@@ -40,6 +40,10 @@
 | **Total fijos**                             | **$1.925.000**                                          |                                                   |                                                        |
 
 **Libre tras fijos:** $3.300.000 − $1.925.000 = **$1.375.000 (41,7%)**
+
+
+### bolsillos de Crecimiento (41,7%)
+
 
 
 ---
