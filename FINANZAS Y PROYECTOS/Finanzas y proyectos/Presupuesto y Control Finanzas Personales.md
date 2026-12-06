@@ -24,18 +24,18 @@
 
 ### 📌 BOLSILLOS Fijos mensuales — $1.925.000 (58,3%)
 
-| Categoría                                   | Monto          |     |
-| ------------------------------------------- | -------------- | --- |
-| Arriendo                                    | $550.000       |     |
-| Alimentación                                | $400.000       |     |
-| Servicios (agua, luz, gas, internet)        | $130.000       |     |
-| Combustible                                 | $120.000       |     |
-| Deuda (verificar saldo, ~24 cuotas o menos) | $450.000       |     |
-| Gym                                         | $130.000       |     |
-| Telefonía móvil                             | $35.000        |     |
-| Hetzner + OpenRouter                        | $60.000        |     |
-| Barbería                                    | $50.000        |     |
-| **Total fijos**                             | **$1.925.000** |     |
+| Categoría                                   | Monto          | Gasto    | Disponible |
+| ------------------------------------------- | -------------- | -------- | ---------- |
+| Arriendo                                    | $550.000       |          | 550.000    |
+| Alimentación                                | $400.000       | $400.000 |            |
+| Servicios (agua, luz, gas, internet)        | $130.000       |          |            |
+| Combustible                                 | $120.000       |          |            |
+| Deuda (verificar saldo, ~24 cuotas o menos) | $450.000       |          |            |
+| Gym                                         | $130.000       |          |            |
+| Telefonía móvil                             | $35.000        |          |            |
+| Hetzner + OpenRouter                        | $60.000        |          |            |
+| Barbería                                    | $50.000        |          |            |
+| **Total fijos**                             | **$1.925.000** |          |            |
 
 **Libre tras fijos:** $3.300.000 − $1.925.000 = **$1.375.000 (41,7%)**
 
