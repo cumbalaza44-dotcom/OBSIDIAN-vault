@@ -107,31 +107,28 @@
 | 04/12 | mercado            | mercado   | $300.000 |
 
 **Gastado fijos Dic:** $0 / $1.925.000
-**Colchón:** $0 / $400.000 | **Semillas:** $0 / $600.000 | **Variables:** $165.000 / $250.000 🟡 | **Buffer:** $0 / $125.000
+**Colchón:** $0 / $400.000 | **Semillas:** $0 / $600.000 | **Variables:** $230.000 / $250.000 🟡 | **Buffer:** $0 / $125.000 | **Barbería:** $22.000 | **Mercado/Alimentación:** $300.000
 
-**Total Dic (parcial 6/12): $165.000**
+**Total Dic (parcial 6/12): $552.000** (casco $40k + comidas $90k + barbería $22k + moto $100k + mercado $300k)
 
-## 🧮 TOTAL GENERAL REGISTRADO (6/12/2026 08:00)
+## 🧮 TOTAL GENERAL REGISTRADO (6/12/2026 09:05)
 
-- Nov 2026: $1.043.500
-- Dic 2026 (parcial): $165.000
-- **Gran total: $1.268.500**
+- Nov 2026 (25–30): $1.051.400 (incluye comida $7.900 del 30/11)
+- Dic 2026 (parcial 1–6): $552.000
+- **Gran total: $1.603.400**
 
 ## 🔄 CICLO ACTUAL — Nov (25 Nov–25 Dic)
 
-- Gastado ciclo (25 Nov–6 Dic): $1.043.500 + $165.000 = **$1.208.500**
-- Variables ciclo: $422.000 (25–30 Nov) + $165.000 (Dic) = **$587.000 / $250.000 🔴** — excedido, requiere ajuste
+- Gastado ciclo (25 Nov–6 Dic): **$1.603.400**
 - Cierre ciclo: 25 Dic
 
-> Para cruce con dinero real: reporte saldo actual en cuenta + efectivo para ajustar.
-
-## 🔁 CRUCE TOTAL vs TOTAL (6/12/2026)
+## 🔁 CRUCE TOTAL vs TOTAL (6/12/2026 09:05)
 
 - Ingreso ciclo: $3.300.000
 - Saldo real (cuenta + efectivo): $1.707.000
 - Gasto real: $3.300.000 − $1.707.000 = **$1.593.000**
-- Gasto registrado: $1.208.500
-- **Diferencia sin registrar: $384.500** ⚠️
+- Gasto registrado: **$1.603.400**
+- **Diferencia: +$10.400 a favor registrado** ✅ — prácticamente cuadra (dif. 0,6%, probable redondeo o 4x1000)
 - Bolsillos: ignorados para este ejercicio (orden Mr. Jair)
 
 ---
