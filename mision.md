@@ -43,7 +43,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 ### 🌱 HÁBITOS
 - [ ] 📚 Lectura diaria 6/12
-- [ ] 💊 Creatina — seguimiento racha
+- [x] 💊 Creatina — seguimiento racha
 
 ---
 
