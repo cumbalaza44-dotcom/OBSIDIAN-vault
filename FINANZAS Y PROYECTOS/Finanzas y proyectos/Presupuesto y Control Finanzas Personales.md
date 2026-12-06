@@ -4,7 +4,7 @@
 
 ## 📐 Criterios
 
-1. **Corte:** mes calendario (1–30/31). Nov 2026 = parcial desde 26/11.
+1. **Corte:** ciclo 25–25 (día de pago). Ciclo Nov = 25 Nov–25 Dic. Ciclo Dic = 25 Dic–25 Ene.
 2. **Categorías fijas (9):** Arriendo, Alimentación, Servicios, Combustible, Deuda, Gym, Móvil, Hetzner+OpenRouter, Barbería = $1.925.000 tope.
 3. **Categorías futuro (4):** Colchón ($400k), Semillas ($600k), Variables ($250k), Buffer hogar ($125k) = $1.375.000.
 4. **Método:** sobres día de pago. Se separa primero, lo no separado no existe para gastar.
@@ -111,6 +111,12 @@
 - Dic 2026 (parcial): $165.000
 - Jul 2026 (archivo GASTOS Y FIJOS): $60.000
 - **Gran total: $1.268.500**
+
+## 🔄 CICLO ACTUAL — Nov (25 Nov–25 Dic)
+
+- Gastado ciclo (25 Nov–6 Dic): $1.043.500 + $165.000 = **$1.208.500**
+- Variables ciclo: $422.000 (25–30 Nov) + $165.000 (Dic) = **$587.000 / $250.000 🔴** — excedido, requiere ajuste
+- Cierre ciclo: 25 Dic
 
 > Para cruce con dinero real: reporte saldo actual en cuenta + efectivo para ajustar.
 
