@@ -135,25 +135,7 @@
 
 ---
 
-## 👝 Bolsillos — Nov 2026 (organizados 30/11)
 
-> Deuda pagada → bolsillo en $0. Alimentación separada $320k de tope $400k. Combustible separado $60k (tope $120k). Resto llenos.
-
-| Bolsillo | Separado | Tope | Disponible |
-|----------|----------|------|------------|
-| Arriendo | $550.000 | $550.000 | $550.000 |
-| Servicios | $130.000 | $130.000 | $88.500 |
-| Alimentación | $320.000 | $400.000 | $220.000 |
-| Gym | $130.000 | $130.000 | $130.000 |
-| Combustible | $60.000 | $120.000 | $60.000 |
-| Hetzner+OpenRouter | $60.000 | $60.000 | $60.000 |
-| Barbería | $50.000 | $50.000 | $50.000 |
-| Telefonía | $20.000 | $35.000 | $0 |
-| Deuda | $0 (pagada) | $450.000 | $0 |
-| **Total bolsillos** | **$1.320.000** | — | — |
-| Por fuera | $949.000 | — | $949.000 |
-
-**Cuadre:** $1.320.000 + $949.000 = $2.269.000 (≈ $2.265.500, dif. $3.500 por 4x1000) ✅
 
 ## 🏦 Deuda — seguimiento
 
