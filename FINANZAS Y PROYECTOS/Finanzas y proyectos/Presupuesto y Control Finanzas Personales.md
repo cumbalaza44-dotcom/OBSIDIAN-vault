@@ -39,21 +39,6 @@
 
 **Libre tras fijos:** $3.300.000 − $1.925.000 = **$1.375.000 (41,7%)**
 
-### 🎯 Distribución libre — enfoque 300M
-
-| Destino | Monto | % salario | Para qué |
-|---------|-------|-----------|----------|
-| 🛡️ Colchón / Fondo emergencia | $400.000 | 12,1% | Hasta completar 1 mes de fijos ($1.925.000), luego pasa a semillas |
-| 🌱 Semillas 300M (MT5 / Ads / habilidades) | $600.000 | 18,2% | Capital productivo meta diaria $958.500 |
-| 🎒 Variables / imprevistos | $250.000 | 7,6% | Transporte extra, salud, ropa, salidas |
-| 🧾 Buffer ajuste nuevo hogar | $125.000 | 3,8% | 2-3 meses hasta estabilizar, luego a semillas |
-
-### 📅 Reglas
-
-1. Día de pago: separar fijos → colchón → semillas → variables. Lo que no se separa se gasta.
-2. Turnos rotativos: no se gastan, 100% a semillas hasta promediar 3 meses.
-3. Deuda: traer extracto para confirmar cuotas restantes y tasa. No abonar extra hasta tener colchón de $1.925.000.
-4. Hetzner+OpenRouter ($60k) = costo operativo IA, se mantiene.
 
 ---
 
