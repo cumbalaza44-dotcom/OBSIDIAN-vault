@@ -151,5 +151,5 @@
 
 - [ ] Confirmar cuotas restantes deuda + tasa
 - [ ] Primer promedio turnos rotativos (cuando lleguen)
-- [ ] Revisar en 30 días si alimentación $400k aguanta en lugar nuevo
+- [x] Revisar en 30 días si alimentación $400k aguanta en lugar nuevo buen balance 
 - [ ] Aprobar criterios 1–10
