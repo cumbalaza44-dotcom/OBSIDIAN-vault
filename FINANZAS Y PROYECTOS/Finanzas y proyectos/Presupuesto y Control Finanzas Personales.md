@@ -97,6 +97,7 @@
 
 | Fecha | Concepto           | Categoría | Monto    |
 | ----- | ------------------ | --------- | -------- |
+| 03/12 | barberia           |           |          |
 | 03/12 | Mantenimiento moto | Variables | $100.000 |
 | 03/12 | Comida calle       | Variables | $67.000  |
 
