@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `6 Dic 2026 — 01:00 (Rollo automático — Semana 6 día 7)`
+### Última actualización: `7 Dic 2026 — 08:00 (Planificación semanal — Semana 7)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
@@ -19,51 +19,55 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Domingo 6/12
+## 🔥 HOY — Lunes 7/12
 
-> 🎯 Semana 6 día 7 — CIERRE SEMANAL semana 6 + arrastres Vie 4 y Sáb 5.
+> 🎯 Semana 7 día 1 — ARRANQUE: regla 2 semanas (bloque Lun–Mar o descarte formal).
 
 ### 🧱 DATACENTER
-- [ ] 🧱 Playbooks FABRICATO — cierre o estado final semana 6 *(arrastrado desde Vie 4)*
-- [ ] 🔧 Runbooks otros equipos — cierre o estado final semana 6 *(arrastrado desde Vie 4)*
-- [ ] B1+B2 CLI intermedio (cerrar arrastre) *(arrastrado desde Vie 4)*
-- [ ] Cierre semanal semana 6 — balance arrastres (CLI, FABRICATO, otros equipos) *(arrastrado desde Sáb 5)*
-
-### 🔬 PROTOTIPO X
-- [ ] Decidir sensor HC-SR04 vs LD2410 o pausa formal *(arrastrado desde Vie 4)*
+- [ ] Bloque Lun: CLI intermedio O FABRICATO — elegir UNO y cerrar (regla 2 semanas)
+- [ ] Runbooks otros equipos — cerrar o descartar
 
 ### 📢 META ADS
-- [ ] Nicho: cierre o descarte definitivo (regla 2 semanas) *(arrastrado desde Vie 4)*
-
-### 🏠 HOGAR / ADMIN
-- [ ] 💈 Barbería ($50k bolsillo) *(arrastrado desde Vie 4)*
-- [ ] 🛢️ Cambio de aceite moto *(arrastrado desde Vie 4)*
-- [ ] 🏋️ Buscar gimnasio ($130k/mes) *(arrastrado desde Vie 4)*
-- [ ] 👟 Plantillas talla 41 *(arrastrado desde Vie 4)*
+- [ ] Nicho: cierre o descarte definitivo (última oportunidad)
 
 ### 🌱 HÁBITOS
-- [ ] 📚 Lectura diaria 6/12
-- [x] 💊 Creatina — seguimiento racha
+- [ ] 📚 Lectura diaria 7/12
+- [ ] 💊 Creatina — seguimiento racha
 
 ---
 
-## 📅 MAÑANA — Lunes 7/12
+## 📅 MAÑANA — Martes 8/12
 
-> 🎯 Semana 7 día 1 — Planificación semanal + bloque Lun (regla 2 semanas: arrastres o descarte).
+> 🎯 Semana 7 día 2 — bloque Meta Ads + Datacenter (lo no cerrado Lun).
 
 ### 🧱 DATACENTER
-- [ ] Planificación semana 7 — prioridades desde cierre Dom 6
-- [ ] Bloque Lun: CLI / FABRICATO / otros equipos — cerrar o descartar (regla 2 semanas)
-
-### 🔬 PROTOTIPO X
-- [ ] Decidir sensor o pausa formal — seguimiento solo si no cerró Dom 6
+- [ ] Bloque Mar: lo no cerrado Lun (CLI o FABRICATO)
 
 ### 📢 META ADS
-- [ ] Nicho: cierre o descarte — seguimiento solo si no cerró Dom 6
+- [ ] Bloque nicho (si no cerró Lun) o primer paso siguiente
+
+### 🔬 PROTOTIPO X
+- [ ] Decidir sensor o pausa formal (bloque único Mié si no se descarta antes)
 
 ### 🌱 HÁBITOS
 - [ ] 📚 Lectura diaria
 - [ ] 💊 Creatina — seguimiento racha
+
+---
+
+## 📋 PRIORIDADES SEMANA 7 (7–13 Dic) — REGLA 2 SEMANAS: CERRAR O DESCARTAR
+> Semana 6 cerró 1/7 (Ingresos ✅ 1/12; CLI ⏳, FABRICATO ⏳, otros equipos ⏳, nicho ⏳, sensor ⏳, hábitos ⏳). 4 semanas de arrastre en CLI/FABRICATO/nicho/sensor.
+
+| # | Prioridad | Día | Proyecto | Estado |
+|---|-----------|-----|----------|--------|
+| 1 | 🧱 Bloque Lun: CLI intermedio O FABRICATO — elegir UNO y cerrar | Lun 7 | Datacenter | ⏳ |
+| 2 | 🔧 Runbooks otros equipos — cerrar o descartar | Mar 8 | Datacenter | ⏳ |
+| 3 | 📢 Nicho Meta Ads — cierre o descarte definitivo | Mar 8 | Meta Ads | ⏳ |
+| 4 | 🔬 Sensor HC-SR04 vs LD2410 o pausa formal | Mié 9 | Prototipo X | ⏳ |
+| 5 | 💈 Barbería ($50k, rápida ≤1h) | Vie 11 | Hogar | ⏳ |
+| 6 | 📚 Lectura ×5 + 💊 Creatina racha | Lun–Vie | Hábitos | ⏳ |
+
+> 💡 Patrón: 4 semanas arrastrando lo mismo — semana 7 no suma nada nuevo, solo cierra o descarta. Si Lun–Mar no cierra Datacenter/nicho, se archivan y se libera la carga.
 
 ---
 
