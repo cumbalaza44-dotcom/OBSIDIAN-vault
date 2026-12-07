@@ -279,3 +279,36 @@ El patrón viejo pone a comprender ANTES de hacer y le da 80% del presupuesto �
 
 ### Registro nocturno (telemetría)
 ¿nombré al detectar? ¿frase? ¿segundos? ¿contacto mantenido (sí/no, dónde solté)? ¿efecto tangible? — 1 línea.
+
+---
+
+## 12. Pilares operativos — CRITERIO y ARGUMENTACIÓN (2026-12-07)
+
+> Origen: sesión 6–7 dic — Mr. Jair pide criterio y argumentación como pilares fundamentales para ver lo que otros no ven y sostenerlo en voz alta. Conecta con §8 (transmisión débil 45/75) y §10 (Pilar 1 COMPRENDER / Pilar 2 HACER): el CRITERIO es el comprender entrenado en observación; la ARGUMENTACIÓN es el hacer en transmisión.
+
+### PILAR 1 — CRITERIO (ver lo que otros no ven)
+
+El criterio no es opinar de todo. Es este proceso de 3 pasos, siempre igual:
+
+1. **Observo** → ¿qué dato concreto tengo enfrente? (no lo que creo, lo que HAY)
+2. **Comparo** → ¿esto es normal o es distinto a lo habitual?
+3. **Concluyo** → ¿qué significa esa diferencia y qué haría yo?
+
+Eso, repetido todos los días con las 2 líneas, es lo que en 3 meses pone un paso adelante. El que ve lo obvio que otros no ven no tiene mejor vista — tiene más repeticiones de este proceso.
+
+- **En el ciclo:** alimenta el UMBRAL (mejor dato → mejor frase verificable) y el GESTO ÚNICO (mejor lectura en la mano → mejor ajuste).
+- **Práctica diaria:** 1 pregunta de observación antes del turno + registrar *Vi:* en la noche.
+
+### PILAR 2 — ARGUMENTACIÓN (decirlo y sostenerlo)
+
+De nada sirve ver si te quedas callado. Estructura mínima para decir cualquier idea sin trabarte:
+
+1. **"Veo que..."** (el dato)
+2. **"Esto me dice que..."** (tu lectura)
+3. **"Propongo..."** (tu acción)
+
+Ejemplo real: *"Veo que el ventilador del rack 3 suena distinto. Esto me dice que puede estar fallando el rodamiento. Propongo revisarlo antes del cambio de turno."* — 3 frases, criterio completo, nadie puede decir que no aportaste.
+
+- **En el ciclo:** es GESTO ÚNICO en transmisión — sonda verbal barata, corrección en vuelo según la respuesta de la sala.
+- **Antídoto directo:** P4 (mente en blanco en sala) y P5 (menú completo antes de actuar). La estructura de 3 frases sustituye al bucle previo.
+- **Progresión:** semana 1 saludar → semana 2 una frase en reunión → semana 3 hablarle a alguien nuevo sin guion. Pequeño → mediano → grande, nunca al revés.
