@@ -40,6 +40,15 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
+## 🔁 TELEMETRÍA — Patrón del Ser
+
+> Una línea por día. La escribe el End-of-Day (23:55). Fuente: [[Patron del Ser - Base]] §10.
+> Formato: `DD/MM — nombrado: P_ | frase: sí/no | seg: _ | contacto: sí/no | efecto: _ | Vi: _`
+
+_ (sin registros — arranca 9/12)_
+
+---
+
 ## 📋 PRIORIDADES SEMANA 7 (7–13 Dic) — REGLA 2 SEMANAS: CERRAR O DESCARTAR
 > Semana 6 cerró 1/7 (Ingresos ✅ 1/12; CLI ⏳, FABRICATO ⏳, otros equipos ⏳, nicho ⏳, sensor ⏳, hábitos ⏳). 4 semanas de arrastre en CLI/FABRICATO/nicho/sensor.
 
