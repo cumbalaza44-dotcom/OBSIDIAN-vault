@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `7 Dic 2026 — 08:00 (Planificación semanal — Semana 7)`
+### Última actualización: `8 Dic 2026 — 01:00 (Rollo auto — Semana 7)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
@@ -19,35 +19,32 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Lunes 7/12
-
-> 🎯 Semana 7 día 1 — ARRANQUE: regla 2 semanas (bloque Lun–Mar o descarte formal).
-
-### 🧱 DATACENTER
-- [ ] Bloque Lun: CLI intermedio O FABRICATO — elegir UNO y cerrar (regla 2 semanas)
-- [ ] Runbooks otros equipos — cerrar o descartar
-
-### 📢 META ADS
-- [ ] Nicho: cierre o descarte definitivo (última oportunidad)
-
-### 🌱 HÁBITOS
-- [ ] 📚 Lectura diaria 7/12
-- [ ] 💊 Creatina — seguimiento racha
-
----
-
-## 📅 MAÑANA — Martes 8/12
+## 🔥 HOY — Martes 8/12
 
 > 🎯 Semana 7 día 2 — bloque Meta Ads + Datacenter (lo no cerrado Lun).
 
 ### 🧱 DATACENTER
-- [ ] Bloque Mar: lo no cerrado Lun (CLI o FABRICATO)
+- [ ] Bloque Mar: lo no cerrado Lun (CLI o FABRICATO) *([>] no hecho Lun 7/12)*
+- [ ] Runbooks otros equipos — cerrar o descartar
 
 ### 📢 META ADS
-- [ ] Bloque nicho (si no cerró Lun) o primer paso siguiente
+- [ ] Nicho: cierre o descarte definitivo *([>] no hecho Lun 7/12 — última oportunidad)*
+
+### 🌱 HÁBITOS
+- [ ] 📚 Lectura diaria 8/12
+- [ ] 💊 Creatina — seguimiento racha
+
+---
+
+## 📅 MAÑANA — Miércoles 9/12
+
+> 🎯 Semana 7 día 3 — sensor Prototipo X + arrastres.
 
 ### 🔬 PROTOTIPO X
-- [ ] Decidir sensor o pausa formal (bloque único Mié si no se descarta antes)
+- [ ] Decidir sensor HC-SR04 vs LD2410 o pausa formal (bloque único)
+
+### 🧱 DATACENTER / 📢 META ADS
+- [ ] Arrastre: lo no cerrado Mar 8 (CLI/FABRICATO/nicho — descarte formal si no cierra)
 
 ### 🌱 HÁBITOS
 - [ ] 📚 Lectura diaria
@@ -198,8 +195,8 @@ source: "Mr. Jair — iOS / Telegram"
 
 | Hábito | Frecuencia | Último registro |
 |--------|------------|-----------------|
-| 📚 Lectura diaria | Diario | 21/11 ✅ *([>] no hechas 23–30/11, 1–5/12 — retoma 6/12)* |
-| 💊 Creatina 3-5g | Diario (noche) | ⏸️ pausada 8–25/11 *([>] no retomada 26–30/11, 1–5/12 — retoma 6/12)* |
+| 📚 Lectura diaria | Diario | 21/11 ✅ *([>] no hechas 23–30/11, 1–7/12 — retoma 8/12)* |
+| 💊 Creatina 3-5g | Diario (noche) | ⏸️ pausada 8–25/11 *([>] no retomada 26–30/11, 1–7/12 — retoma 8/12)* |
 | 🏋️ Gym | ⏸️ pausado | Pausado desde Sep — reevaluación **pendiente desde 1/11** |
 | 🔬 Prototipo X | ⏸️ pausado | Pausado — prioridad DC |
 

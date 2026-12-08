@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mapa Visual — Planos ↔ Topología XIO Fabricato</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b0e13;color:#e8edf3;padding:24px}
+h1{font-size:22px;margin-bottom:4px}
+.sub{color:#9aa7b5;font-size:13px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:1200px}
+@media(max-width:800px){.grid{grid-template-columns:1fr}}
+.card{background:#12161d;border:1px solid #232b36;border-radius:12px;padding:16px}
+.card h2{font-size:15px;margin-bottom:10px}
+.lvl{font-size:11px;font-weight:700;padding:2px 8px;border-radius:20px;margin-left:8px;vertical-align:middle}
+.l1{background:#1d3a5f;color:#7db8ff}.l2{background:#3a2a5f;color:#c4a8ff}
+svg{width:100%;height:auto;display:block}
+.legend{max-width:1200px;margin-top:16px;background:#12161d;border:1px solid #232b36;border-radius:12px;padding:16px;font-size:13px;line-height:1.7}
+.dot{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:middle}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px}
+th,td{border:1px solid #2a3340;padding:8px;text-align:left}
+th{background:#1a212b}
+.ok{color:#5eeaa0;font-weight:700}.warn{color:#ffcf5e;font-weight:700}.miss{color:#ff7b7b;font-weight:700}
+.foot{color:#8b96a3;font-size:12px;margin-top:14px;max-width:1200px}
+</style>
+</head>
+<body>
+<h1>🗺️ Mapa Visual — Planos ↔ Topología XIO (Fabricato)</h1>
+<div class="sub">74 racks · 637 equipos · 10.049 cables · Planos AutoCAD Oct-2026 · 2026-12-07</div>
+
+<div class="grid">
+<div class="card">
+<h2>🏢 Primer Nivel — White Space + Energía <span class="lvl l1">NIVEL 1</span></h2>
+<svg viewBox="0 0 560 420" role="img" aria-label="Primer nivel">
+<!-- conectores -->
+<path d="M280 120 L280 60" stroke="#3b82f6" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<path d="M150 200 L150 120 M430 200 L430 120" stroke="#22c55e" stroke-width="1.5" fill="none"/>
+<path d="M280 300 L280 360" stroke="#f59e0b" stroke-width="2" fill="none" marker-end="url(#a1)"/>
+<defs><marker id="a1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#3b82f6"/></marker></defs>
+<!-- GER/FAR derecha -->
+<rect x="440" y="30" width="100" height="120" rx="8" fill="#1a2b1a" stroke="#22c55e" stroke-width="1.5"/>
+<text x="490" y="50" fill="#7ee2a0" font-size="11" text-anchor="middle" font-weight="700">GER 221m²</text>
+<text x="490" y="66" fill="#9aa7b5" font-size="10" text-anchor="middle">8 gens + FSR</text>
+<text x="490" y="80" fill="#9aa7b5" font-size="10" text-anchor="middle">TC-01…08 Ø1.8</text>
+<text x="490" y="100" fill="#f59e0b" font-size="10" text-anchor="middle">TR-01…06 2MW ⚡</text>
+<text x="490" y="115" fill="#9aa7b5" font-size="10" text-anchor="middle">CL-OUT/IE por M</text>
+<!-- white space centro -->
+<rect x="60" y="120" width="440" height="170" rx="10" fill="#101c2e" stroke="#3b82f6" stroke-width="2"/>
+<text x="280" y="140" fill="#7db8ff" font-size="12" text-anchor="middle" font-weight="700">WHITE SPACE — 60 RACKS</text>
+<!-- filas GPU -->
+<rect x="80" y="155" width="180" height="55" rx="6" fill="#2a1530" stroke="#c084fc" stroke-width="1.5"/>
+<text x="170" y="172" fill="#d8b4fe" font-size="11" text-anchor="middle" font-weight="700">GPU-R-01…08 (8)</text>
+<text x="170" y="187" fill="#9aa7b5" font-size="10" text-anchor="middle">126 kW c/u · GR-?? ↔</text>
+<rect x="80" y="218" width="180" height="55" rx="6" fill="#2a1530" stroke="#c084fc" stroke-width="1.5"/>
+<text x="170" y="235" fill="#d8b4fe" font-size="11" text-anchor="middle" font-weight="700">GPU-R-09…16 (8)</text>
+<text x="170" y="250" fill="#9aa7b5" font-size="10" text-anchor="middle">126 kW c/u · GR-?? ↔</text>
+<rect x="270" y="155" width="150" height="55" rx="6" fill="#2a1530" stroke="#c084fc" stroke-width="1.5"/>
+<text x="345" y="172" fill="#d8b4fe" font-size="11" text-anchor="middle" font-weight="700">GPU-R-A01…A08</text>
+<text x="345" y="187" fill="#9aa7b5" font-size="10" text-anchor="middle">21 kW · GR-?? ↔</text>
+<!-- filas NET -->
+<rect x="270" y="218" width="150" height="55" rx="6" fill="#0f2a3a" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="345" y="235" fill="#67e8f9" font-size="11" text-anchor="middle" font-weight="700">NET-R-A/B/C (36)</text>
+<text x="345" y="250" fill="#9aa7b5" font-size="10" text-anchor="middle">A01-12 B01-12 C01-12</text>
+<text x="345" y="263" fill="#9aa7b5" font-size="10" text-anchor="middle">NR-?? ↔ · 2.8-21 kW</text>
+<!-- ODF/CDU -->
+<text x="280" y="283" fill="#ffcf5e" font-size="10" text-anchor="middle">ODF por fila · RPP1-4 A/B · 8× CDU-600kW · 25× CRAHP</text>
+<!-- energia abajo -->
+<rect x="60" y="310" width="440" height="90" rx="10" fill="#2a1f0d" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="280" y="330" fill="#fbbf24" font-size="12" text-anchor="middle" font-weight="700">⚡ ENERGÍA — UPR / BTR / TABLEROS</text>
+<text x="280" y="348" fill="#d6c9a8" font-size="10" text-anchor="middle">UPR-M01A/B/C/D · UPR-M02C/D · BTR + BAT 01…32 · TB-UPS/TB-BYP por módulo</text>
+<text x="280" y="364" fill="#d6c9a8" font-size="10" text-anchor="middle">TB-G-01…08 · TB-PR · TB-SIN · Staging + Storage (oeste)</text>
+<text x="280" y="380" fill="#d6c9a8" font-size="10" text-anchor="middle">PTR · SYR/TRR · FAR · WSP (salas perimetrales)</text>
+<!-- fibra -->
+<rect x="60" y="30" width="200" height="70" rx="8" fill="#0d2626" stroke="#2dd4bf" stroke-width="1.5"/>
+<text x="160" y="50" fill="#5eead4" font-size="11" text-anchor="middle" font-weight="700">🔌 FIBRA NIVEL 1</text>
+<text x="160" y="66" fill="#9aa7b5" font-size="10" text-anchor="middle">Fiber guide 0.30×0.10</text>
+<text x="160" y="80" fill="#9aa7b5" font-size="10" text-anchor="middle">Recámara 0.80×0.80 → ⬆ N2</text>
+</svg>
+</div>
+
+<div class="card">
+<h2>☁️ Segundo Nivel — Carriers / Meet-Me <span class="lvl l2">NIVEL 2</span></h2>
+<svg viewBox="0 0 560 420" role="img" aria-label="Segundo nivel">
+<path d="M280 180 L280 240" stroke="#a78bfa" stroke-width="2" fill="none" marker-end="url(#a2)"/>
+<path d="M120 300 L120 180 M440 300 L440 180" stroke="#2dd4bf" stroke-width="1.5" fill="none"/>
+<defs><marker id="a2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#a78bfa"/></marker></defs>
+<!-- ingresos -->
+<rect x="60" y="30" width="440" height="70" rx="8" fill="#0d2626" stroke="#2dd4bf" stroke-width="1.5"/>
+<text x="280" y="52" fill="#5eead4" font-size="12" text-anchor="middle" font-weight="700">📡 INGRESOS FIBRA (poste + recámara)</text>
+<text x="280" y="68" fill="#9aa7b5" font-size="10" text-anchor="middle">LSZH 96h / 48h · 3 tubos IMC 2" (SOMOS / TERCEROS / VACÍO) · Starlink → MMR3</text>
+<text x="280" y="82" fill="#9aa7b5" font-size="10" text-anchor="middle">Canaletas fiber guide · N+7.25 / N+7.55 / N+7.85</text>
+<!-- MMR -->
+<rect x="60" y="120" width="440" height="120" rx="10" fill="#1e1633" stroke="#a78bfa" stroke-width="2"/>
+<text x="280" y="140" fill="#c4b5fd" font-size="12" text-anchor="middle" font-weight="700">MMR 01 · MMR 02 · MMR 03 (23.5 m² c/u)</text>
+<rect x="80" y="152" width="120" height="70" rx="6" fill="#241d45" stroke="#a78bfa"/>
+<text x="140" y="170" fill="#e9e4ff" font-size="11" text-anchor="middle" font-weight="700">MMR 01</text>
+<text x="140" y="186" fill="#9aa7b5" font-size="10" text-anchor="middle">R1 + R2</text>
+<text x="140" y="200" fill="#9aa7b5" font-size="10" text-anchor="middle">↔ MMR01 XIO</text>
+<rect x="220" y="152" width="120" height="70" rx="6" fill="#241d45" stroke="#a78bfa"/>
+<text x="280" y="170" fill="#e9e4ff" font-size="11" text-anchor="middle" font-weight="700">MMR 02</text>
+<text x="280" y="186" fill="#9aa7b5" font-size="10" text-anchor="middle">R1 + R2</text>
+<text x="280" y="200" fill="#9aa7b5" font-size="10" text-anchor="middle">↔ MMR02 XIO</text>
+<rect x="360" y="152" width="120" height="70" rx="6" fill="#241d45" stroke="#a78bfa"/>
+<text x="420" y="170" fill="#e9e4ff" font-size="11" text-anchor="middle" font-weight="700">MMR 03</text>
+<text x="420" y="186" fill="#9aa7b5" font-size="10" text-anchor="middle">R1 + R2</text>
+<text x="420" y="200" fill="#9aa7b5" font-size="10" text-anchor="middle">↔ MMR03 XIO</text>
+<!-- NET/COP -->
+<rect x="60" y="260" width="220" height="130" rx="8" fill="#0f2a3a" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="170" y="282" fill="#67e8f9" font-size="11" text-anchor="middle" font-weight="700">NET 01 / NET 02 (24m²)</text>
+<text x="170" y="298" fill="#9aa7b5" font-size="10" text-anchor="middle">OPR 42m² · COR 32m²</text>
+<text x="170" y="312" fill="#9aa7b5" font-size="10" text-anchor="middle">UPR-M03E/F · BTR-M03E/F</text>
+<text x="170" y="326" fill="#9aa7b5" font-size="10" text-anchor="middle">BAT 33…48 · CRAHP 26…33</text>
+<text x="170" y="344" fill="#9aa7b5" font-size="10" text-anchor="middle">NW-01…08 ❓ por ubicar</text>
+<rect x="300" y="260" width="200" height="130" rx="8" fill="#1a2b1a" stroke="#22c55e" stroke-width="1.5"/>
+<text x="400" y="282" fill="#7ee2a0" font-size="11" text-anchor="middle" font-weight="700">COP 1300 m²</text>
+<text x="400" y="298" fill="#9aa7b5" font-size="10" text-anchor="middle">Patio condensadoras</text>
+<text x="400" y="312" fill="#9aa7b5" font-size="10" text-anchor="middle">12 bloques × chillers</text>
+<text x="400" y="330" fill="#9aa7b5" font-size="10" text-anchor="middle">Personal / Equipment</text>
+<text x="400" y="344" fill="#9aa7b5" font-size="10" text-anchor="middle">Access (este)</text>
+</svg>
+</div>
+</div>
+
+<div class="legend">
+<b>🔗 Tabla de equivalencias Plano ↔ XIO</b>
+<table>
+<tr><th>Plano</th><th>XIO</th><th>Cantidad</th><th>Estado</th></tr>
+<tr><td>GPU-R-01…16 + A01…A08</td><td>GR-xx (racks GB300)</td><td>24 ↔ 24</td><td><span class="warn">⚠️ HIPÓTESIS — validar etiqueta</span></td></tr>
+<tr><td>NET-R-A/B/C 01…12</td><td>NR-xx</td><td>36 ↔ 36</td><td><span class="warn">⚠️ HIPÓTESIS — validar etiqueta</span></td></tr>
+<tr><td>NET-R-C01…C12</td><td>NET-R-C01…C12</td><td>12</td><td><span class="ok">✅ MATCH directo</span></td></tr>
+<tr><td>MMR 01 / 02 / 03</td><td>MMR01 / 02 / 03</td><td>3 salas</td><td><span class="ok">✅ MATCH directo</span></td></tr>
+<tr><td>¿GER / FSR / COP?</td><td>NW-01…08</td><td>8</td><td><span class="miss">❓ POR UBICAR en sitio</span></td></tr>
+<tr><td>8× CDU-600kW</td><td>8× LCS-SCDU-250</td><td>8</td><td><span class="warn">⚠️ capacidades distintas — confirmar</span></td></tr>
+<tr><td>ODF por fila + RPP A/B</td><td>84 ODF + RPPs</td><td>—</td><td><span class="ok">✅ coherente</span></td></tr>
+</table>
+<div style="margin-top:10px">
+<span class="dot" style="background:#c084fc"></span>GPU/cómputo
+<span class="dot" style="background:#22d3ee;margin-left:12px"></span>Red
+<span class="dot" style="background:#f59e0b;margin-left:12px"></span>Energía
+<span class="dot" style="background:#2dd4bf;margin-left:12px"></span>Fibra
+<span class="dot" style="background:#a78bfa;margin-left:12px"></span>Carriers/MMR
+<span class="dot" style="background:#22c55e;margin-left:12px"></span>Clima
+</div>
+</div>
+
+<div class="foot">Flujo fibra: poste/recámara → N2 (carriers 1/2/3) → MMR → fiber guide → pasalosa 0.40×0.20 → ODF por fila (N1) · Flujo energía: TR 2MW → TB-G → UPR/BTR → TB-UPS/BYP → RPP → rack · Archivos: Datacenter/07-Planos/ + Cruce-Planos-Topologia.md</div>
+</body>
+</html>
