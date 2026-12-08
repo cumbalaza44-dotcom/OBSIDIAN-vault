@@ -25,7 +25,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 ### 🧱 DATACENTER
 - [ ] Bloque Mar: lo no cerrado Lun (CLI o FABRICATO) *([>] no hecho Lun 7/12)*
-- [ ] Runbooks otros equipos — cerrar o descartar
+- [x] Runbooks otros equipos — cerrar o descartar ✅ cerrados 8/12
 
 ### 📢 META ADS
 - [ ] Nicho: cierre o descarte definitivo *([>] no hecho Lun 7/12 — última oportunidad)*
