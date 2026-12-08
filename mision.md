@@ -19,25 +19,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Martes 8/12
-
-> 🎯 Semana 7 día 2 — bloque Meta Ads + Datacenter (lo no cerrado Lun).
-
-### 🧱 DATACENTER
-- [ ] Bloque Mar: lo no cerrado Lun (CLI o FABRICATO) *([>] no hecho Lun 7/12)*
-- [x] Runbooks otros equipos — cerrar o descartar ✅ cerrados 8/12
-
-### 📢 META ADS
-- [ ] Nicho: cierre o descarte definitivo *([>] no hecho Lun 7/12 — última oportunidad)*
-
-### 🌱 HÁBITOS
-- [ ] 📚 Lectura diaria 8/12
-- [ ] 💊 Creatina — seguimiento racha
-
----
-
-## 📅 MAÑANA — Miércoles 9/12
-
+## 🔥 HOY — Miércoles 9/12
 > 🎯 Semana 7 día 3 — sensor Prototipo X + arrastres.
 
 ### 🔬 PROTOTIPO X
@@ -49,6 +31,12 @@ source: "Mr. Jair — iOS / Telegram"
 ### 🌱 HÁBITOS
 - [ ] 📚 Lectura diaria
 - [ ] 💊 Creatina — seguimiento racha
+
+---
+
+## 📅 MAÑANA — Jueves 10/12
+
+> Pendiente de End-of-Day.
 
 ---
 
