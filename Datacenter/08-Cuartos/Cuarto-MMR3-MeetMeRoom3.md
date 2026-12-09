@@ -65,8 +65,17 @@ tags: [datacenter, fabricato, cuarto, mmr3]
 ## 10. Evidencia
 
 - Fotos: [V] _ (1. etiqueta rack/ODF · 2. troncales saliendo · 3. tubo vacío)
-- Planos: PLANTA_SEGUNDO_NIVEL.pdf + XIO
+- Planos: PLANTA_SEGUNDO_NIVEL.pdf + XIO + detalle MMR3 (COL-MED FABR MMR3-R1/R2, fiber guide 0.10×0.10 — ojo: dice cm, debe ser m) [V-plano 09/12]
 - Nota relacionada en el mapa maestro: [[Mapa-Maestro-DC-Fabricato]] §2 y §7
+
+---
+
+## 11. Visita 09/12 — estado real [V]
+
+- [V] Solo 1 rack instalado de los 2 previstos en plano (R1/R2). Falta el segundo rack.
+- [V] Salen 4 troncales del rack, sin equipos activos aún — solo ODF.
+- [V] Faltan las conexiones entre R1-R2 (pendiente montar R2 e interconectar).
+- [?] Confirmar en próxima visita: ¿qué R está montado (R1 o R2)? ¿hilos y conector de esas 4 troncales?
 
 ---
 ## Relacionado
