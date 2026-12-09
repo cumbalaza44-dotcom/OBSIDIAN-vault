@@ -61,7 +61,7 @@ _ (sin registros — arranca 9/12)_
 | 1 | 🧱 Bloque Lun: CLI intermedio O FABRICATO — elegir UNO y cerrar | Lun 7 | Datacenter | ⏳ |
 | 2 | 🔧 Runbooks otros equipos — cerrar o descartar | Mar 8 | Datacenter | ⏳ |
 | 3 | 📢 Nicho Meta Ads — cierre o descarte definitivo | Mar 8 | Meta Ads | ⏳ |
-| 4 | 🔬 Sensor HC-SR04 vs LD2410 o pausa formal | Mié 9 | Prototipo X | ⏳ |
+| 4 | 🤖 Ghost Trader — avanzar prototipo funcional | Mié 9 | Ghost Trader | ⏳ |
 | 5 | 💈 Barbería ($50k, rápida ≤1h) | Vie 11 | Hogar | ⏳ |
 | 6 | 📚 Lectura ×5 + 💊 Creatina racha | Lun–Vie | Hábitos | ⏳ |
 
