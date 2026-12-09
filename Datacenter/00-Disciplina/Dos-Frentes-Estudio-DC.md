@@ -6,7 +6,7 @@ tags: [datacenter, estudio, cargo, obra, senior]
 # 🎯 Dos frentes de estudio — 70/30
 
 > Presupuesto: 3 sesiones × 50 min/día. Reparto: 70% nivel 3 años (2 sesiones) · 30% obra viva (1 sesión).
-> Responsabilidades base (del vault): disponibilidad y operatividad del hardware crítico · 80% gestión / 20% fierros · FRU con evidencia · RMA · commissioning · DCIM · ventanas/SOP-MOP. Falta el PDF puntual del cargo — si lo tienes, pásalo y lo anclo aquí.
+> Fuente oficial: PDF `Técnico Especialista Data Center Hardware` (recibido vía OpenClaw 28/09/2026, en media/inbound). Propósito: garantizar disponibilidad y operatividad del hardware crítico de DCs de IA — despliegue, preventivo, diagnóstico, reparación, reemplazo de componentes y recuperación de servidores, red y cómputo de alto rendimiento, con inventarios y DCIM actualizados. Las 12 responsabilidades del PDF ya están cubiertas en el vault (80% gestión / 20% fierros).
 
 ---
 
