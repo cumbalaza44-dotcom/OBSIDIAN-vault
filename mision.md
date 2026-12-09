@@ -25,8 +25,12 @@ source: "Mr. Jair — iOS / Telegram"
 ### 🔬 PROTOTIPO X
 - [ ] Decidir sensor HC-SR04 vs LD2410 o pausa formal (bloque único)
 
-### 🧱 DATACENTER / 📢 META ADS
-- [ ] Arrastre: lo no cerrado Mar 8 (CLI/FABRICATO/nicho — descarte formal si no cierra)
+### 🧱 DATACENTER — FABRICATO
+- [ ] 📐 Arrancar documentación por cuarto — [[Protocolo-Documentacion-por-Cuarto]] · 1 cuarto por turno
+- [ ] 🎯 Preparación post-construcción: a qué te vas a enfrentar cuando el DC esté terminado
+
+### 📢 META ADS
+- [ ] 🔒 Cerrar nicho = **Fitness** (decisión, no análisis — Fase 1 ya tiene los 5 productos)
 
 ### 🌱 HÁBITOS
 - [ ] 📚 Lectura diaria
