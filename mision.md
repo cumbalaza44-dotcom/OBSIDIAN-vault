@@ -20,10 +20,10 @@ source: "Mr. Jair — iOS / Telegram"
 ---
 
 ## 🔥 HOY — Miércoles 9/12
-> 🎯 Semana 7 día 3 — sensor Prototipo X + arrastres.
+> 🎯 Semana 7 día 3 — Ghost Trader + arrastres.
 
-### 🔬 PROTOTIPO X
-- [ ] Decidir sensor HC-SR04 vs LD2410 o pausa formal (bloque único)
+### 🤖 GHOST TRADER
+- [ ] Avanzar prototipo funcional Ghost Trader (bloque único)
 
 ### 🧱 DATACENTER — FABRICATO
 - [ ] 📐 Arrancar documentación por cuarto — [[Protocolo-Documentacion-por-Cuarto]] · 1 cuarto por turno
