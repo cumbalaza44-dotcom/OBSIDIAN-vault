@@ -73,9 +73,10 @@ tags: [datacenter, fabricato, cuarto, mmr3]
 ## 11. Visita 09/12 — estado real [V]
 
 - [V] Solo 1 rack instalado de los 2 previstos en plano (R1/R2). Falta el segundo rack.
+- [V 09/12] El montado es el R1. Sin etiquetas aún.
 - [V] Salen 4 troncales del rack, sin equipos activos aún — solo ODF.
 - [V] Faltan las conexiones entre R1-R2 (pendiente montar R2 e interconectar).
-- [?] Confirmar en próxima visita: ¿qué R está montado (R1 o R2)? ¿hilos y conector de esas 4 troncales?
+- [?] Confirmar en próxima visita: ¿hilos y conector de esas 4 troncales? ¿llega la etiqueta COL-MED FABR MMR3-R1?
 
 ---
 ## Relacionado
