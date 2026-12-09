@@ -9,7 +9,7 @@ tags: [datacenter, fabricato, indice]
 
 | # | Cuarto | Qué hace (1 línea) | Estado | Nota |
 |---|---|---|---|---|
-| 01 | | | ⬜ | |
+| 01 | MMR3 — Meet Me Room 3 | Entrada carriers, reparte a Network Rooms | 🟡 | [[Cuarto-MMR3-MeetMeRoom3]] |
 | 02 | | | ⬜ | |
 | 03 | | | ⬜ | |
 | 04 | | | ⬜ | |
