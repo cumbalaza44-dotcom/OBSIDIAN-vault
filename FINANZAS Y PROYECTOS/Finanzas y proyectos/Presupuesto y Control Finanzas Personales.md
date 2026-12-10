@@ -115,10 +115,10 @@
 |---|---|---|---|
 | Semillas | $660.000 (20%) | $375.000 (57%) | $285.000 (8,6%) 🟢 |
 | Colchón (meta $1.925.000) | aporte $400.000 (12%) | $115.000 (29%) | $285.000 (8,6%) 🟢 |
-| Variables | $200.000 (6%) | $659.900 (330%) | $0 — excedido −$459.900 🔴 |
+| Variables | $200.000 (6%) | $680.900 (340%) | $0 — excedido −$480.900 🔴 |
 | Buffer hogar | $65.000 (2%) | $0 (0%) | $65.000 (2%) 🟢 |
 | Formación | $50.000 (1,5%) | $0 (0%) | $50.000 (1,5%) 🟢 |
-| **Total crecimiento** | **$1.375.000 (41,7%)** | **$1.149.900** | — |
+| **Total crecimiento** | **$1.375.000 (41,7%)** | **$1.170.900** | — |
 
 
 ---
@@ -172,21 +172,22 @@
 | 03/12 | Comida calle       | Variables | $67.000  |
 | 04/12 | mercado            | mercado   | $300.000 |
 | 09/12 | OpenRouter modelos IA | Hetzner+OpenRouter | $21.000 |
+| 09/12 | comida calle       | variables | 21.000   |
 
 **Gastado fijos Dic:** $21.000 / $1.925.000
-**Colchón:** $0 / $400.000 | **Semillas:** $0 / $600.000 | **Variables:** $230.000 / $250.000 🟡 | **Buffer:** $0 / $125.000 | **Barbería:** $22.000 | **Mercado/Alimentación:** $300.000
+**Colchón:** $0 / $400.000 | **Semillas:** $0 / $600.000 | **Variables:** $251.000 / $250.000 🔴 | **Buffer:** $0 / $125.000 | **Barbería:** $22.000 | **Mercado/Alimentación:** $300.000
 
-**Total Dic (parcial 9/12): $573.000** (casco $40k + comidas $90k + barbería $22k + moto $100k + mercado $300k + OpenRouter $21k)
+**Total Dic (parcial 9/12): $594.000** (casco $40k + comidas $111k + barbería $22k + moto $100k + mercado $300k + OpenRouter $21k)
 
 ## 🧮 TOTAL GENERAL REGISTRADO (9/12/2026)
 
 - Nov 2026 (25–30): $1.051.400 (incluye comida $7.900 del 30/11)
-- Dic 2026 (parcial 1–9): $573.000
-- **Gran total: $1.624.400**
+- Dic 2026 (parcial 1–9): $594.000
+- **Gran total: $1.645.400**
 
 ## 🔄 CICLO ACTUAL — Nov (25 Nov–25 Dic)
 
-- Gastado ciclo (25 Nov–9 Dic): **$1.624.400**
+- Gastado ciclo (25 Nov–9 Dic): **$1.645.400**
 - Cierre ciclo: 25 Dic
 
 ## 🔁 CRUCE TOTAL vs TOTAL (6/12/2026 09:05)
@@ -199,6 +200,7 @@
 - Verificado 6/12 09:20: saldo real en cuenta confirmado $1.707.000 ✅
 - Bolsillos: ignorados para este ejercicio (orden Mr. Jair)
 - 09/12: +$21.000 OpenRouter → gasto registrado ciclo **$1.624.400**. Cruce pendiente de verificar con saldo real actual.
+- 09/12 (2): +$21.000 comida calle Variables → gasto registrado ciclo **$1.645.400**. Cruce pendiente de verificar con saldo real actual.
 
 ---
 
