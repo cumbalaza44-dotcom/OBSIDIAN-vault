@@ -58,6 +58,34 @@ tags: [datacenter, entrevista, cargo, referencia]
 
 **Nivel: sólido (7/10)** — a un paso del nivel 3 años. Patrón: abres bien (ticket, verificación, avisos) y el gap está en el **cierre técnico**: validación post, burn-in, DCIM+seriales.
 
+## Retroalimentación 09/12 — por dónde empezar: EL CIERRE
+
+Q1, Q4 y Q5 perdieron puntos en lo mismo: el cierre. Un solo protocolo devuelve esos 2 puntos. Estudiar esto primero.
+
+### El Cierre — después de TODA maniobra
+
+1. LED verde en el FRU nuevo (foto)
+2. El equipo lo reconoce: `show environment` / iDRAC / `dmidecode` / `nvme list`
+3. Sin errores nuevos: SEL limpio, `dmesg`, logs
+4. Burn-in 2-4h si fue RMA o GPU (en cuarentena, fuera de producción)
+5. DCIM mismo turno: serial viejo → serial nuevo
+6. Ticket: serial viejo+nuevo, hora, responsable, fotos pre/post → cerrar
+
+### Q5 — retorno RMA completo (tu gap mayor)
+
+Recibir (PN+serial vs orden) → inspección física + foto → instalar → burn-in 2-4h → validación POST/SEL → DCIM → cerrar caso vendor con RMA# y evidencia. Tu respuesta cubrió la logística (paso 0: bodega, bien pero no técnico).
+
+### Q4 — detalles que faltaron
+
+- Decir "2+2 redundante, el equipo sigue vivo" = entiendes el diseño de poder
+- Cable: se reutiliza si está sano (inspección visual); se cambia solo si hay daño o el repuesto trae cable certificado
+- Validación BMC: la haces TÚ (iDRAC/BMC) + cómputo valida el servicio. Los dos.
+
+### Q1/Q2 — detalles que faltaron
+
+- Q1: ventana escrita + foto LED + exportar SEL ANTES de tocar = tu escudo
+- Q2: hilos (24/48/144) y conector (MPO-12/24) se leen en la etiqueta de la troncal o contando en el ODF — próxima visita MMR3
+
 ## Siguiente paso
 
 Simulacro de entrevista: yo pregunto, tú respondes en voz como si fuera el panel, yo califico **evidencia vs teoría**. Pídelo cuando quieras.
