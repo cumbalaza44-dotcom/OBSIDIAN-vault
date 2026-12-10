@@ -102,9 +102,9 @@
 | Deuda                | $450.000 (13,6%)       | $450.000 (100%)    | $0 (0%) ✅ pagada     |
 | Gym                  | $130.000 (3,9%)        | $0 (0%)            | $130.000 (3,9%) 🟢   |
 | Telefonía móvil      | $35.000 (1,1%)         | $15.000 (43%)      | $20.000 (0,6%) 🟢    |
-| Hetzner + OpenRouter | $60.000 (1,8%)         | $0 (0%)            | $60.000 (1,8%) 🟢    |
+| Hetzner + OpenRouter | $60.000 (1,8%)         | $21.000 (35%)      | $39.000 (1,2%) 🟢    |
 | Barbería             | $50.000 (1,5%)         | $22.000 (44%)      | $28.000 (0,8%) 🟢    |
-| **Total fijos**      | **$1.925.000 (58,3%)** | **$947.000 (49%)** | **$978.000 (29,6%)** |
+| **Total fijos**      | **$1.925.000 (58,3%)** | **$968.000 (50%)** | **$957.000 (29,0%)** |
 
 **Libre tras fijos:** $3.300.000 − $1.925.000 = **$1.375.000 (41,7%)**
 
@@ -171,21 +171,22 @@
 | 03/12 | Mantenimiento moto | Variables | $100.000 |
 | 03/12 | Comida calle       | Variables | $67.000  |
 | 04/12 | mercado            | mercado   | $300.000 |
+| 09/12 | OpenRouter modelos IA | Hetzner+OpenRouter | $21.000 |
 
-**Gastado fijos Dic:** $0 / $1.925.000
+**Gastado fijos Dic:** $21.000 / $1.925.000
 **Colchón:** $0 / $400.000 | **Semillas:** $0 / $600.000 | **Variables:** $230.000 / $250.000 🟡 | **Buffer:** $0 / $125.000 | **Barbería:** $22.000 | **Mercado/Alimentación:** $300.000
 
-**Total Dic (parcial 6/12): $552.000** (casco $40k + comidas $90k + barbería $22k + moto $100k + mercado $300k)
+**Total Dic (parcial 9/12): $573.000** (casco $40k + comidas $90k + barbería $22k + moto $100k + mercado $300k + OpenRouter $21k)
 
-## 🧮 TOTAL GENERAL REGISTRADO (6/12/2026 09:05)
+## 🧮 TOTAL GENERAL REGISTRADO (9/12/2026)
 
 - Nov 2026 (25–30): $1.051.400 (incluye comida $7.900 del 30/11)
-- Dic 2026 (parcial 1–6): $552.000
-- **Gran total: $1.603.400**
+- Dic 2026 (parcial 1–9): $573.000
+- **Gran total: $1.624.400**
 
 ## 🔄 CICLO ACTUAL — Nov (25 Nov–25 Dic)
 
-- Gastado ciclo (25 Nov–6 Dic): **$1.603.400**
+- Gastado ciclo (25 Nov–9 Dic): **$1.624.400**
 - Cierre ciclo: 25 Dic
 
 ## 🔁 CRUCE TOTAL vs TOTAL (6/12/2026 09:05)
@@ -197,11 +198,12 @@
 - **Diferencia: +$10.400 a favor registrado** ✅ — prácticamente cuadra (dif. 0,6%, probable redondeo o 4x1000)
 - Verificado 6/12 09:20: saldo real en cuenta confirmado $1.707.000 ✅
 - Bolsillos: ignorados para este ejercicio (orden Mr. Jair)
+- 09/12: +$21.000 OpenRouter → gasto registrado ciclo **$1.624.400**. Cruce pendiente de verificar con saldo real actual.
 
 ---
 
----
 
+---
 
 
 ## 🏦 Deuda — seguimiento
