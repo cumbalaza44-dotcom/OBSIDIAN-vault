@@ -58,6 +58,16 @@ tags: [datacenter, entrevista, cargo, referencia]
 
 **Nivel: sólido (7/10)** — a un paso del nivel 3 años. Patrón: abres bien (ticket, verificación, avisos) y el gap está en el **cierre técnico**: validación post, burn-in, DCIM+seriales.
 
+## 🎯 Puntos de atención (revisar antes de cada turno o simulacro)
+
+- [ ] Cierre siempre: LED+foto → reconoce → SEL limpio → burn-in → DCIM → ticket
+- [ ] Ventana escrita + foto LED + exportar SEL ANTES de tocar
+- [ ] Decir en voz alta: "2+2 redundante, el equipo sigue vivo"
+- [ ] Cable: reutilizar si está sano, cambiar solo si hay daño
+- [ ] Validación doble: BMC la hago yo, servicio lo valida cómputo
+- [ ] RMA: PN/serial vs orden, burn-in 2-4h, cerrar caso con evidencia
+- [ ] MMR3 pendiente: hilos + conector de las 4 troncales
+
 ## Retroalimentación 09/12 — por dónde empezar: EL CIERRE
 
 Q1, Q4 y Q5 perdieron puntos en lo mismo: el cierre. Un solo protocolo devuelve esos 2 puntos. Estudiar esto primero.
