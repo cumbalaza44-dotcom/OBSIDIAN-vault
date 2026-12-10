@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `8 Dic 2026 — 01:00 (Rollo auto — Semana 7)`
+### Última actualización: `10 Dic 2026 — 01:00 (Rollo auto — Semana 7)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
@@ -19,18 +19,18 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Miércoles 9/12
-> 🎯 Semana 7 día 3 — Ghost Trader + arrastres.
+## 🔥 HOY — Jueves 10/12
+> 🎯 Semana 7 día 4 — arrastres Mié 9 + cierre.
 
 ### 🤖 GHOST TRADER
-- [ ] Avanzar prototipo funcional Ghost Trader (bloque único)
+- [ ] [>] 9/12 — Avanzar prototipo funcional Ghost Trader (bloque único)
 
 ### 🧱 DATACENTER — FABRICATO
-- [ ] 📐 Arrancar documentación por cuarto — [[Protocolo-Documentacion-por-Cuarto]] · 1 cuarto por turno
-- [ ] 🎯 Preparación post-construcción: a qué te vas a enfrentar cuando el DC esté terminado
+- [ ] [>] 9/12 — 📐 Arrancar documentación por cuarto — [[Protocolo-Documentacion-por-Cuarto]] · 1 cuarto por turno
+- [ ] [>] 9/12 — 🎯 Preparación post-construcción: a qué te vas a enfrentar cuando el DC esté terminado
 
 ### 📢 META ADS
-- [ ] 🔒 Cerrar nicho = **Fitness** (decisión, no análisis — Fase 1 ya tiene los 5 productos)
+- [ ] [>] 9/12 — 🔒 Cerrar nicho = **Fitness** (decisión, no análisis — Fase 1 ya tiene los 5 productos)
 
 ### 🌱 HÁBITOS
 - [ ] 📚 Lectura diaria
@@ -38,9 +38,9 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 📅 MAÑANA — Jueves 10/12
+## 📅 MAÑANA — Viernes 11/12
 
-> Pendiente de End-of-Day.
+> 💈 Barbería ($50k, rápida ≤1h) + cierre semana 7. Pendiente de End-of-Day.
 
 ---
 
@@ -61,7 +61,7 @@ _ (sin registros — arranca 9/12)_
 | 1 | 🧱 Bloque Lun: CLI intermedio O FABRICATO — elegir UNO y cerrar | Lun 7 | Datacenter | ⏳ |
 | 2 | 🔧 Runbooks otros equipos — cerrar o descartar | Mar 8 | Datacenter | ⏳ |
 | 3 | 📢 Nicho Meta Ads — cierre o descarte definitivo | Mar 8 | Meta Ads | ⏳ |
-| 4 | 🤖 Ghost Trader — avanzar prototipo funcional | Mié 9 | Ghost Trader | ⏳ |
+| 4 | 🤖 Ghost Trader — avanzar prototipo funcional | Mié 9 | Ghost Trader | ⏳ ([>] no hecho Mié 9, arrastra Jue 10) |
 | 5 | 💈 Barbería ($50k, rápida ≤1h) | Vie 11 | Hogar | ⏳ |
 | 6 | 📚 Lectura ×5 + 💊 Creatina racha | Lun–Vie | Hábitos | ⏳ |
 
@@ -196,8 +196,8 @@ _ (sin registros — arranca 9/12)_
 
 | Hábito | Frecuencia | Último registro |
 |--------|------------|-----------------|
-| 📚 Lectura diaria | Diario | 21/11 ✅ *([>] no hechas 23–30/11, 1–7/12 — retoma 8/12)* |
-| 💊 Creatina 3-5g | Diario (noche) | ⏸️ pausada 8–25/11 *([>] no retomada 26–30/11, 1–7/12 — retoma 8/12)* |
+| 📚 Lectura diaria | Diario | 21/11 ✅ *([>] no hechas 23–30/11, 1–9/12 — retoma 10/12)* |
+| 💊 Creatina 3-5g | Diario (noche) | ⏸️ pausada 8–25/11 *([>] no retomada 26–30/11, 1–9/12 — retoma 10/12)* |
 | 🏋️ Gym | ⏸️ pausado | Pausado desde Sep — reevaluación **pendiente desde 1/11** |
 | 🔬 Prototipo X | ⏸️ pausado | Pausado — prioridad DC |
 
