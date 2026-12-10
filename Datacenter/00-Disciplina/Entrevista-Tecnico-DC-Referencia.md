@@ -48,6 +48,16 @@ tags: [datacenter, entrevista, cargo, referencia]
 
 ---
 
+## Simulacro 09/12 — resultado: 7/10 ✅
+
+- **Q1 PSU ámbar: 1.5/2** — ubicación, redundancia, contexto, monitoreo, ticket. Falta: evidencia foto/SEL + ventana explícita + DCIM.
+- **Q2 fibra calle→servidor: 1.5/2** — ruta real Envigado→Fabricato→MMR→troncales, honesto en gaps. Falta: hilos/conector de troncales.
+- **Q3 tubería: 2/2** — espuma no evita fugas, pruebas de presión, chaqueta = protección/incendio.
+- **Q4 PSU SYS-422GS: 1.5/2** — ticket, verificación física, EPP, avisos. Dudas honestas (cable, validación BMC). Falta: mencionar 2+2 vivo + foto/DCIM/seriales.
+- **Q5 retorno RMA: 0.5/2** — solo logística de recepción. Falta: verificar PN/serial, burn-in 2-4h, validación POST/SEL, cierre con evidencia.
+
+**Nivel: sólido (7/10)** — a un paso del nivel 3 años. Patrón: abres bien (ticket, verificación, avisos) y el gap está en el **cierre técnico**: validación post, burn-in, DCIM+seriales.
+
 ## Siguiente paso
 
 Simulacro de entrevista: yo pregunto, tú respondes en voz como si fuera el panel, yo califico **evidencia vs teoría**. Pídelo cuando quieras.
