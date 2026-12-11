@@ -101,10 +101,8 @@
 ![[fotos/IMG_6229.jpg]]
 - [V] Plano CONECTA: Sala B, NET-R-B01…B12, cotas de pasillo 1.17/1.56 m, marcas rojas 1/2 de montaje. B01 y B12 tramados = cabeceras/acometida.
 - [V] Pasillos white space: racks Legrand + In-Row Vertiv intercalados (Rack-Clima-Rack), RPP-NET-03-A/B, busway Legrand XLCS 200 A/418 V aéreo, bandeja amarilla + malla + EMT.
-- [V] 6229 HALLAZGO: troncales/cobre azul colgando sin peinar, conectores expuestos al polvo, sin etiqueta, invadiendo pasillo. Material de punch-list: foto del problema + foto de la corrección.
-- Estado: RACK 01/02/03 con cinta temporal — sin TIA-606 aún.
-- [?] Falta: qué significan los 1/2 rojos (¿orden de montaje?), fecha de corrección del tendido.
-- 6231: MEP en techo — tubería roja PCI + EMT con cajas abiertas y conductores sueltos (verde/blanco), sin tapas ni peinado. Fase obra gris.
+- [V] 6229 HALLAZGO: cobre azul colgando sin peinar, conectores expuestos al polvo, sin etiqueta, invadiendo pasillo. Material de punch-list: foto del problema 
+ tubería roja PCI + EMT con cajas abiertas y conductores sueltos (verde/blanco), sin tapas ni peinado. Fase obra gris.
 - 6232: canalización amarilla + malla con cobre azul en tendido (pulling), busway crema sobre la fila. Sin peinar ni certificar.
 - 6233: FiberGuide CommScope + doble busway A/B con whips naranja/azul bajando a cada rack, tudo vacío. Racks en film, sin TI.
 ![[fotos/IMG_6231.jpg]]
