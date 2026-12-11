@@ -10,7 +10,7 @@
 - Ubicación: [?] (material en mano, sin fondo que lo ubique — ¿white space o fila F?).
 - Foto: IMG_6305.
 ![[fotos/IMG_6305.jpg]]
-- [V] Kit nuevo de pigtails monomodo OS2 (amarillo = 9/125 µm), conectores verdes = APC 8°, tapones blancos puestos.
+- [V] Kit nuevo fibra  monomodo OS2 (amarillo = 9/125 µm), conectores verdes = MPO tapones blancos puestos.
 - Por qué importa: el APC devuelve menos reflexión que el UPC azul; en enlaces largos/WDM es la diferencia entre link estable y errores.
 - Regla: tapones puestos hasta insertar — polvo/grasa en férula = atenuación y retrabajo [aprendido por Mr. Jair 10/12].
 - Pendiente: formato exacto conector (¿LC o SC?), cantidad del kit, ODF/bandeja destino [?].
@@ -27,22 +27,15 @@
 - Para sellar en sitio: número de rack, contar hilos, ver conector, etiquetas TIA-606 [?].
 
 ## Ruta de origen de troncales (CONFIRMADA por Mr. Jair 10/12 + documentos)
-- [D] Carriers → MMR (piso 2): punto de entrada SOMOS + TERCEROS, 3 tubos IMC 2" (1 vacío reserva).
-- [D] MMR → Network Rooms: troncales 96H (`ODF MMR01 <> NR01`, `MMR01 <> NR02`, etc.), 2 por MMR en redundancia A/B.
+
+- [D] MMR → Network Rooms:  (`ODF MMR01 <> NR01`, `MMR01 <> NR02`, etc.), 2 por MMR en redundancia A/B.
 - [D] NR → fábricas: cada fila F se alimenta desde su NR (`ODF NETA01 <> NR01 / NR05` en F01/R01).
-- [D] Dentro de la fila: concentrador de spine (F01/R01 U45–46) → ODF propios por rack (U44–48: A/B, FE, CORE, LC).
+- [D] Dentro de la fila: concentrador de spine (F01/R01 U45–46) → ODF propios por rack (U44–48:, LC).
 - [?] Falta en sitio: esquina exacta de bajada por fábrica + etiqueta de origen de cada troncal.
 
-## Mapa F = fábrica (del layout)
-- F01 = fábrica 1 → SU1 Red: Core + HPS + gestión.
-- F02 = fábrica 2 → SU2 Red: Core + CP/DL + gestión.
-- F03 = fábrica 3 → leaf + spine.
-- W01–W03 = white space GPU (8 racks c/u). M01/M02 = piso 2 MMR.
-- ODF estándar: CommScope PPL-2U 2U MPO-12 (U47–48 de cada rack) [D].
-
 ## Tarjeta 3 — Interferencia anclaje vs tubería refrigerante [BORRADOR]
-- Ubicación: [?] / [?] / [?] / plénum bajo piso / Nivel 1 / [?] (confirmar sala con Mr. Jair).
-- Video: IMG_6191.MOV (fotograma 00:01). Plénum bajo piso técnico, 2 losetas levantadas.
+- Ubicación: [fabric 2] / [?] / [?] / loseta bajo piso / Nivel 1 / [?] (confirmar sala con Mr. Jair).
+- Video: IMG_6191.MOV (fotograma 00:01).  bajo piso técnico, 2 losetas levantadas.
 ![[fotos/frame_6191.jpg]]
 - [V] Tubería principal de acero aislado 6–8" con válvula de mariposa de palanca azul + acoples ranurados; derivaciones PPR azul/verde con válvulas rojas; cable de tierra de cobre desnudo; rejilla de fondo.
 - [V] La vertical de la pata del rack (marca amarilla) cae sobre el haz de tuberías: sin tiro libre hasta losa.
