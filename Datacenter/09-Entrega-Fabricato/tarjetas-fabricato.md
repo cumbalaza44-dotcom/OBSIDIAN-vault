@@ -90,7 +90,8 @@
 - Nuevos documentos 11/12: `APD_Fabricato_Rack_Layout` (Network_Room01/02 con ODFs a MMR1/2/3 + matriz de conexiones edge RTR/FW/ETB en 100G) + `Cierre_3SU` (BOM V12: cantidades pedidas vs requeridas).
 - [?] Falta: placa del rack (P/N, kW), ubicación final, foto frontal.
 
-## Tarjeta 6 — Bloque 07/12: fase mecánica y hallazgos de calidad [BORRADOR]
+## Tarjeta 6 — Bloque 07/12: fase mecánica FÁBRICA 2 [BORRADOR]
+- Ubicación: SU2 / Fábrica 2 / filas B (NET-R-B01…B12 s/plano) / Nivel 1. Corrección Mr. Jair 11/12: es fábrica 2, NO área blanca.
 - Fotos: IMG_6222 (plano FAB 02 Sala B en pared) → 6229 (tendido azul sin peinar).
 ![[fotos/IMG_6222.jpg]]
 ![[fotos/IMG_6223.jpg]]
