@@ -28,7 +28,7 @@
 ## Ruta de origen de troncales (CONFIRMADA por Mr. Jair 10/12 + documentos)
 - [D] Carriers → MMR (piso 2): punto de entrada SOMOS + TERCEROS, 3 tubos IMC 2" (1 vacío reserva).
 - [D] MMR → Network Rooms: troncales 96H (`ODF MMR01 <> NR01`, `MMR01 <> NR02`, etc.), 2 por MMR en redundancia A/B.
-- [D] Net → fábricas: cada fila F se alimenta desde su NR (`ODF NETA01 <> NR01 / NR05` en F01/R01).
+- [D] NR → fábricas: cada fila F se alimenta desde su NR (`ODF NETA01 <> NR01 / NR05` en F01/R01).
 - [D] Dentro de la fila: concentrador de spine (F01/R01 U45–46) → ODF propios por rack (U44–48: A/B, FE, CORE, LC).
 - [?] Falta en sitio: esquina exacta de bajada por fábrica + etiqueta de origen de cada troncal.
 
