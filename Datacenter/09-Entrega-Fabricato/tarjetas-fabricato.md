@@ -149,8 +149,8 @@
 - Ubicación: Network Room 1, cuadrante 1 / rack ODF bajo bajada amarilla / Nivel [?] (confirmar).
 - Foto: IMG_6247.
 ![[fotos/IMG_6247.jpg]]
-- [V] Mesa de fusión: maletín de fusionadora, isopropílico, sleeves 40/60 mm, Kimwipes, stripper, bandeja de empalme, planilla de hilos. Proceso: pelar → limpiar → sleeve → cleave 90° → arco ~2000 °C (meta <0.05 dB en OS2) → horno → peinar en bandeja → OTDR + registro.
-- Nota Mr. Jair 11/12: sin evidencia del circuito ni de resultados, NO se afirma qué feeder se fusionó ni con qué valores — el cruce APD queda como hipótesis [?], no como hecho.
+- [V] Mesa de fusión: maletín de fusionadora, isopropílico, , stripper, bandeja de empalme, planilla de hilos. Proceso: pelar → limpiar → arco ~2000 °C (meta <0.05 dB en OS2) → horno → peinar en bandeja → OTDR + registro.
+- e afirma qué feeder se fusionó ni con qué valores — el cruce APD queda como hipótesis [?], no como hecho.
 - Cruce APD [?] hipótesis: candidatos en NR01 = feeders SAT 288F / IPC-TIGO-MEDIA-MIDE 96F a ODF-P1-CJ01…CJ05. Verificar con planilla de empalmes de la mesa o etiqueta del feeder.
 - [V] Sala correcta: fibra amarilla separada de energía, trompetas con radio >30 mm, pasamuros a sala contigua (sellar cortafuego pendiente), mini-split + ventilador (clima sin balancear).
 - Pendiente: certificar OTDR, etiquetar TIA-606, sellar pasamuros, retirar plásticos.
@@ -203,7 +203,7 @@
 - [?] Falta: a qué zona sirve, refrigerante, placa, estado de bandeja de condensados.
 
 ## Tarjeta 15 — Baterías de litio AMPACE para UPS [BORRADOR]
-- Ubicación: sala eléctrica / cuarto UPS [?] (confirmar: ¿UPR?).
+- Ubicación: sala eléctrica / cuarto UPS [?] (confirmar: BTR).
 - Fotos: IMG_6292 (interior: 11 módulos + control), IMG_6294 (gabinete Ampace, cables en pulling).
 ![[fotos/IMG_6292.jpg]]
 ![[fotos/IMG_6294.jpg]]
