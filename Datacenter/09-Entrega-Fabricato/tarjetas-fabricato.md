@@ -134,7 +134,8 @@
 ![[fotos/IMG_6243.jpg]]
 - [V 6242] Tubería roja PCI 2–2½" con Victaulic, tramo vertical ABIERTO (niple roscado al aire, sin rociador ni tapón) = sistema fuera de servicio, en obra. Jamás PCI húmedo sobre racks sin pre-acción + drenaje.
 - [V 6243] Fila de armarios Legrand = RPP/PDU de fila: reciben trifásica del busway superior (400–800 A) y reparten a racks.
-- [V] Señalización: triángulo de alta tensión + etiqueta de arco en cada puerta; porta-etiquetas de circuito vacíos = sin etiquetado operativo aún.
+- [V] Señalización: triángulo de alta tensión + etiqueta de arco en cada puerta;
+- [ ] sin etiquetado 
 - Para dejarla viva: torque de barras → cubre-bornes → cerrar paneles → etiquetar circuitos as-built → aislamiento + termo → tensión y comisionado de medidores.
 - Qué es una RPP: Remote Power Panel — tablero de distribución final de la fila. Recibe trifásica del busway/UPS y la reparte en circuitos ramales con breaker + medición por ramal hacia cada rack.
 - Cómo fluye: acometida (busway 400–800 A o UPS) → barraje interno → breakers ramales (típ. 20–60 A 3F) → whips bajo piso o aéreo → PDU A/B del rack → fuentes de los equipos. Cada rack con doble cordón: A a una RPP (o sección A), B a otra — si cae un lado, el otro sostiene el 100%.
