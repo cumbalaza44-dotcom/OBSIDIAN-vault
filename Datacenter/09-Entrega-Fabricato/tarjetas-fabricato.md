@@ -16,7 +16,7 @@
 - Pendiente: formato exacto conector (¿LC o SC?), cantidad del kit, ODF/bandeja destino [?].
 
 ## Tarjeta 2 — Rack en montaje, reserva vs troncal [BORRADOR]
-- Ubicación: SU1 / Fábrica 1 / F01/R03–R04? / — / Nivel 1 / fila F (hipótesis Mr. Jair: entrando a fábrica 1, lado derecho, mitad — rack 3~6. Por confirmar con etiqueta).
+- Ubicación: SU1 / Fábrica 1 / F01/R03–R04? / — / Nivel 1
 - Foto: IMG_6303 (+ IMG_6304 misma zona, rack vacío con troncal embolsada en techo). Hipótesis: rack de fila F (fábrica), posible F01/R03–R04.
 - Ver también: tarjeta 11 (cómo se etiquetan las troncales de fábrica).
 ![[fotos/IMG_6303.jpg]]
