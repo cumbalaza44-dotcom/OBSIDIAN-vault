@@ -1,7 +1,8 @@
 # Plan Preparación 12–20 Dic — Exterior → Interior (ponderado a Hardware)
 
 > Objetivo: llegar al 21/12 dominando el DC de afuera hacia adentro, con el peso en TU función (hardware: despliegue, FRUs, diagnóstico, commissioning, inventarios).
-> Base: 15 tarjetas Fabricato existentes. Método: cada día = 1 capa + 1 entregable al vault.
+> Base: 15 tarjetas Fabricato + plataforma mapeada (racks y conexiones ya inventariados — no reinventar la rueda) + autoevaluación 7/10 del 09/12.
+> Método: cada día = 1 capa + 1 entregable al vault. Reconocimiento documental ↔ validación en sitio.
 
 ## Ponderación
 - **Exterior → Interior:** se avanza por capas, de lo general a lo específico.
