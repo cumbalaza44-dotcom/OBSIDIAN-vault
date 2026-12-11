@@ -646,3 +646,34 @@ Testear → Registrar (Flujo de Campaña) → Analizar → Aprender → Iterar
 `🦾 H.E.L.E.N. — De idea a campaña en 4 semanas.`
 
 </div>
+
+---
+
+## 🎥 ANTI SCRIPT 1 PAGE PLAN — Plantilla para grabar sin guion
+
+> **Guardado:** 10/12/2026 — de imagen enviada por Mr. Jair.
+> **Fuente:** The Natural Speaking System — "8 Weeks To On-Camera Freedom".
+> **Idea:** no memorizar texto, solo intro + 3 puntos. QUIÉN → QUÉ → CÓMO.
+
+### 1. A → B [QUIÉN]
+
+- **A)** ¿Quién es mi audiencia y con qué está luchando?
+- **B)** ¿Cuál es su meta y cuál es la transformación final?
+
+> Material para la intro: *"Si estás luchando con A, te voy a mostrar 3 pasos que me llevaron a B, y te van a ayudar a ti también."*
+
+Ejemplo: A = "te da pena hablar a cámara" → B = "hablas natural en 8 semanas".
+
+### 2. VALUE [QUÉ]
+
+¿Cómo los ayudo a pasar de A a B? Valor concreto y genuino para avanzar.
+
+Formatos (elegir UNO): tips, hacks, pasos, pilares, fundamentos, técnicas, cambios, procesos, sistemas, etc.
+
+### 3. DELIVER [CÓMO] — checklist antes de grabar
+
+- [ ] Intro y puntos principales ensayados (10–20 min, enfocado)
+- [ ] Contacto visual con la cámara
+- [ ] Cuerpo relajado
+- [ ] Sonreír y/o relajar la cara
+- [ ] Manos dentro del encuadre
