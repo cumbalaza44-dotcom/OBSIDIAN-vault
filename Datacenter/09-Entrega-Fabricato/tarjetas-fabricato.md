@@ -18,7 +18,7 @@
 ## Tarjeta 2 — Rack en montaje, reserva vs troncal [BORRADOR]
 - Ubicación: SU1 / Fábrica 1 / F01/R03–R04? / — / Nivel 1
 - Foto: IMG_6303 (+ IMG_6304 misma zona, rack vacío con troncal embolsada en techo). Hipótesis: rack de fila F (fábrica), posible F01/R03–R04.
-- Ver también: tarjeta 11 (cómo se etiquetan las troncales de fábrica).
+- Ver también: tarjeta 11 (cómo se etiquetan las troncales de fábrica — el plan de lo que va dentro de estos chasis vacíos).
 ![[fotos/IMG_6303.jpg]]
 ![[fotos/IMG_6304.jpg]]
 - [V] Rack 19" vacío, puertas desmontadas con film, 4 cajas blancas = probables chasis ODF vacíos sin conectores frontales.
@@ -100,7 +100,7 @@
 ![[fotos/IMG_6228.jpg]]
 ![[fotos/IMG_6229.jpg]]
 - [V] Plano CONECTA: Sala B, NET-R-B01…B12, cotas de pasillo 1.17/1.56 m, marcas rojas 1/2 de montaje. B01 y B12 tramados = cabeceras/acometida.
-- [V] Pasillos  fabrica: racks Legrand + In-Row Vertiv intercalados (Rack-Clima-Rack), RPP-NET-03-A/B, busway Legrand XLCS 200 A/418 V aéreo, bandeja amarilla + malla + EMT.
+- [V] Pasillos white space: racks Legrand + In-Row Vertiv intercalados (Rack-Clima-Rack), RPP-NET-03-A/B, busway Legrand XLCS 200 A/418 V aéreo, bandeja amarilla + malla + EMT.
 - [V] 6229 HALLAZGO: troncales/cobre azul colgando sin peinar, conectores expuestos al polvo, sin etiqueta, invadiendo pasillo. Material de punch-list: foto del problema + foto de la corrección.
 - Estado: RACK 01/02/03 con cinta temporal — sin TIA-606 aún.
 - [?] Falta: qué significan los 1/2 rojos (¿orden de montaje?), fecha de corrección del tendido.
@@ -140,6 +140,9 @@
 - [V 6243] Fila de armarios Legrand = RPP/PDU de fila: reciben trifásica del busway superior (400–800 A) y reparten a racks. Display apagado, un armario abierto con barras expuestas (no energizar así), canal amarilla vacía, latiguillo suelto en piso.
 - [V] Señalización: triángulo de alta tensión + etiqueta de arco en cada puerta; porta-etiquetas de circuito vacíos = sin etiquetado operativo aún.
 - Para dejarla viva: torque de barras → cubre-bornes → cerrar paneles → etiquetar circuitos as-built → aislamiento + termo → tensión y comisionado de medidores.
+- Qué es una RPP: Remote Power Panel — tablero de distribución final de la fila. Recibe trifásica del busway/UPS y la reparte en circuitos ramales con breaker + medición por ramal hacia cada rack.
+- Cómo fluye: acometida (busway 400–800 A o UPS) → barraje interno → breakers ramales (típ. 20–60 A 3F) → whips bajo piso o aéreo → PDU A/B del rack → fuentes de los equipos. Cada rack con doble cordón: A a una RPP (o sección A), B a otra — si cae un lado, el otro sostiene el 100%.
+- Tu parte (hardware): verificar porta-etiquetas = circuito real, reportar breaker disparado, nunca rearmar sin saber por qué cayó, medir carga por fase para balancear A/B.
 - Cruce plano 11/12 [D]: PLANTA_PRIMER_NIVEL muestra white spaces con corona perimetral montada y núcleo central VACÍO = filas GPU aún no montadas; galerías UPR/BTR adyacentes. La foto 6243 es la verificación en campo: potencia lista, centro esperando GPU. Mr. Jair tenía razón.
 
 ## Tarjeta 10 — Estación de fusión en Network Room 1 [BORRADOR]
@@ -163,9 +166,11 @@
 - [V] Enlaces: Fábrica↔NET1 y Fábrica↔NET2 en LC. Intercalado X01+X03 / X02+X04 para equilibrar; destinos simétricos N01 vs N02.
 - Regla de etiqueta: línea 1 = TRONCAL + PN + largo; línea 2 = U + cassettes origen → destino (sala/rack, U, cassettes).
 - Para verificar en campo: buscar TR193/TR194 físicas saliendo del ODF U47 del R12 y cotejar letra por letra.
+- Estado físico (ver tarjeta 2): los racks de fábrica llegan así — chasis ODF vacíos sin conectores + reserva embolsada en el techo esperando fusión. La chuleta es lo que va DENTRO cuando se vistan: troncales TR + cordones por la bajante derecha. Antes (T2) → plan (T11) → verificación física letra por letra.
 
 ## Tarjeta 12 — Frontal In-Row: fans, display y llave de obra [BORRADOR]
-- Ubicación: [?] / fila R46 rack 01 (etiqueta colgante `R46-01-...` [V]) / [?].
+- Ubicación: [?] / fila R46 rack 01 (etiqueta colgante `R46-01-...` [V]) / [?] (R46 NO aparece en los 3 layouts Excel — es numeración de replanteo de obra; falta mapear contra ID de layout).
+- Cruce con tarjeta 11 [? hipótesis]: la chuleta F02-R12 muestra la anatomía de una fila de fábrica (ODF en U47 + troncales a NET1/NET2). El In-Row R46-01 vive en ese mismo ecosistema: filas F con red arriba y clima intercalado (ver tarjeta 6: Rack-Clima-Rack). R46 podría ser numeración corrida de obra sobre varias filas F — verificar contra plano de replanteo.
 - Foto: IMG_6279 (girar 90°).
 ![[fotos/IMG_6279.jpg]]
 - [V] In-Row junto a rack Legrand en film. 5–6 fans EC tras la malla, detenidos, nuevos. Display táctil ~7" APAGADO con mica de fábrica + LED rojo apagado = sin energía, sin comisionar.
