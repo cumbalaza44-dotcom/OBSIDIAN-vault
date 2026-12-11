@@ -4,7 +4,15 @@
 > Base: 15 tarjetas Fabricato + plataforma mapeada (racks y conexiones ya inventariados — no reinventar la rueda) + autoevaluación 7/10 del 09/12.
 > Método: cada día = 1 capa + 1 entregable al vault. Reconocimiento documental ↔ validación en sitio.
 
-## Ponderación
+## Punto de partida (autoevaluación 09/12: 7/10)
+- Fortaleza: abres bien (ticket, verificación, avisos a equipos).
+- Gap: el CIERRE técnico — validación post, burn-in, DCIM+seriales, foto LED final.
+- Dirección de las vacaciones: cada día de estudio cierra con protocolo de cierre. El gap se ataca todos los días, no en un día.
+
+## Reconocimiento documental ↔ sitio
+- La plataforma ya tiene cada rack y cada conexión mapeados: úsala como fuente de verdad, no la repliques.
+- Método: plano/documento primero → validar en sitio después (o viceversa si ya estuviste ahí).
+- Durante vacaciones (sin acceso al despliegue): reconocimiento sobre documentos + plataforma. Al volver el 21: validación física de lo estudiado.
 - **Exterior → Interior:** se avanza por capas, de lo general a lo específico.
 - **Peso mayor (60%)** en capas 4–5: red física + cómputo (tu responsabilidad directa).
 - **Peso menor (40%)** en capas 1–3: contexto necesario para operar sin romper nada ajeno.
