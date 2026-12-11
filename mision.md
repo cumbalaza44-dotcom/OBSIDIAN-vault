@@ -40,7 +40,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 ## 📅 MAÑANA — Viernes 11/12
 
-> 💈 Barbería ($50k, rápida ≤1h) + cierre semana 7. Pendiente de End-of-Day.
+> 💈 Barbería ($50k, rápida ≤1h) ✅ hecha 10/12 + cierre semana 7. Pendiente de End-of-Day.
 
 ---
 
@@ -62,7 +62,7 @@ _ (sin registros — arranca 9/12)_
 | 2 | 🔧 Runbooks otros equipos — cerrar o descartar | Mar 8 | Datacenter | ⏳ |
 | 3 | 📢 Nicho Meta Ads — cierre o descarte definitivo | Mar 8 | Meta Ads | ⏳ |
 | 4 | 🤖 Ghost Trader — avanzar prototipo funcional | Mié 9 | Ghost Trader | ⏳ ([>] no hecho Mié 9, arrastra Jue 10) |
-| 5 | 💈 Barbería ($50k, rápida ≤1h) | Vie 11 | Hogar | ⏳ |
+| 5 | 💈 Barbería ($50k, rápida ≤1h) | Vie 11 | Hogar | ✅ hecha 10/12 |
 | 6 | 📚 Lectura ×5 + 💊 Creatina racha | Lun–Vie | Hábitos | ⏳ |
 
 > 💡 Patrón: 4 semanas arrastrando lo mismo — semana 7 no suma nada nuevo, solo cierra o descarta. Si Lun–Mar no cierra Datacenter/nicho, se archivan y se libera la carga.
