@@ -22,8 +22,8 @@
 ![[fotos/IMG_6303.jpg]]
 ![[fotos/IMG_6304.jpg]]
 - [V] Rack 19" vacío, puertas desmontadas con film, 4 cajas blancas = probables chasis ODF vacíos sin conectores frontales.
-- [V] Fibra amarilla monomodo embolsada en reserva sobre el riel, sujeción provisional con cinta. Cable negro cruzando sin gestión. Cartón = objeto extraño.
-- Corrección clave: NO hay troncal MPO terminada. Troncal MPO = cable pre-terminado con conector rectangular 12/24F ya pulido; esto es pigtail/reserva esperando fusión.
+- [V] Fibra amarilla monomodo embolsada en reserva sobre el riel, sujeción provisional con cinta. Cable negro cruzando  Cartón = objeto extraño.
+-
 - Para sellar en sitio: número de rack, contar hilos, ver conector, etiquetas TIA-606 [?].
 
 ## Ruta de origen de troncales (CONFIRMADA por Mr. Jair 10/12 + documentos)
