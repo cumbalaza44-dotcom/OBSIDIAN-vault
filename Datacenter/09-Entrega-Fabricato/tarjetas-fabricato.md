@@ -22,13 +22,13 @@
 ![[fotos/IMG_6304.jpg]]
 - [V] Rack 19" vacío, puertas desmontadas con film, 4 cajas blancas = probables chasis ODF vacíos sin conectores frontales.
 - [V] Fibra amarilla monomodo embolsada en reserva sobre el riel, sujeción provisional con cinta. Cable negro cruzando sin gestión. Cartón = objeto extraño.
-- Corrección clave: NO hay troncal MPO terminada. Troncal MPO = cable pre-terminado con conector rectangular 12/24F ya pulido; esto es pigtail/reserva esperando fusión.
+- Corrección clave: ; esto es pigtail/reserva esperando fusión.
 - Para sellar en sitio: número de rack, contar hilos, ver conector, etiquetas TIA-606 [?].
 
 ## Ruta de origen de troncales (CONFIRMADA por Mr. Jair 10/12 + documentos)
 - [D] Carriers → MMR (piso 2): punto de entrada SOMOS + TERCEROS, 3 tubos IMC 2" (1 vacío reserva).
 - [D] MMR → Network Rooms: troncales 96H (`ODF MMR01 <> NR01`, `MMR01 <> NR02`, etc.), 2 por MMR en redundancia A/B.
-- [D] NR → fábricas: cada fila F se alimenta desde su NR (`ODF NETA01 <> NR01 / NR05` en F01/R01).
+- [D] Net → fábricas: cada fila F se alimenta desde su NR (`ODF NETA01 <> NR01 / NR05` en F01/R01).
 - [D] Dentro de la fila: concentrador de spine (F01/R01 U45–46) → ODF propios por rack (U44–48: A/B, FE, CORE, LC).
 - [?] Falta en sitio: esquina exacta de bajada por fábrica + etiqueta de origen de cada troncal.
 
