@@ -37,10 +37,10 @@
 - Ubicación: [fabric 2] / [?] / [?] / loseta bajo piso / Nivel 1 / [?] (confirmar sala con Mr. Jair).
 - Video: IMG_6191.MOV (fotograma 00:01).  bajo piso técnico, 2 losetas levantadas.
 ![[fotos/frame_6191.jpg]]
-- [V] Tubería principal de acero aislado 6–8" con válvula de mariposa de palanca azul + acoples ranurados; derivaciones PPR azul/verde con válvulas rojas; cable de tierra de cobre desnudo; rejilla de fondo.
+- [V] Tubería principal  aislado 6–8" con jacket con válvula de mariposa de palanca azul + acoples ranurados; azul/verde con válvulas rojas; cable de tierra de cobre desnudo; rejilla de fondo.
 - [V] La vertical de la pata del rack (marca amarilla) cae sobre el haz de tuberías: sin tiro libre hasta losa.
 - Decisión tomada en campo: anular ese anclaje y sostener con los restantes.
-- Criterio técnico: anclaje típico 4 varillas 3/8"–1/2" a losa con taquete/químico; quitar 1 redistribuye carga en 3 — válido solo con aval de ingeniería y registro de desviación; alternativas: desplazar rack, puente de reparto, base sísmica superficial.
+- Criterio técnico: anclaje típico 4 varillas 3/8"–1/2" a losa con taquete/químico; quitar 1 redistribuye carga en 3 — válido solo con aval de ingeniería y registro de desviación; 
 - Riesgo que se evitó: perforar agua helada a presión = inundación de plénum + corto + parada de CRAHs.
 - Tubería verificada (norma + fabricante):
   - Tubo azul = PP-R (tipo aquatherm blue) para agua helada en circuito cerrado — el azul es el color propio del sistema para cooling/data centers, no pintura.
