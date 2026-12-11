@@ -6,14 +6,14 @@
 ## Formato de ubicación (obligatorio en cada tarjeta)
 `SU / Fábrica o White space / Fila-Rack / U / Nivel / Cuarto` — lo que no se sepa va con [?].
 
-## Tarjeta 1 — Pigtails OS2 + APC [SELLADA]
-- Ubicación: [?] (material en mano, sin fondo que lo ubique — ¿white space o fila F?).
+## Tarjeta 1 —troncal mpo  [SELLADA]
+- Ubicación: [fabrica 2] (material en mano, 
 - Foto: IMG_6305.
 ![[fotos/IMG_6305.jpg]]
 - [V] Kit nuevo fibra  monomodo OS2 (amarillo = 9/125 µm), conectores verdes = MPO tapones blancos puestos.
-- Por qué importa: el APC devuelve menos reflexión que el UPC azul; en enlaces largos/WDM es la diferencia entre link estable y errores.
+-
 - Regla: tapones puestos hasta insertar — polvo/grasa en férula = atenuación y retrabajo [aprendido por Mr. Jair 10/12].
-- Pendiente: formato exacto conector (¿LC o SC?), cantidad del kit, ODF/bandeja destino [?].
+- Pendiente: formato exacto conector, ODF/bandeja destino [?].
 
 ## Tarjeta 2 — Rack en montaje, reserva vs troncal [BORRADOR]
 - Ubicación: SU1 / Fábrica 1 / F01/R03–R04? / — / Nivel 1
