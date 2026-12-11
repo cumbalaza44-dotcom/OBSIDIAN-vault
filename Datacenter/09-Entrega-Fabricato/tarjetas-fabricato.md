@@ -9,6 +9,7 @@
 ## Tarjeta 1 — Pigtails OS2 + APC [SELLADA]
 - Ubicación: [?] (material en mano, sin fondo que lo ubique — ¿white space o fila F?).
 - Foto: IMG_6305.
+![[fotos/IMG_6305.jpg]]
 - [V] Kit nuevo de pigtails monomodo OS2 (amarillo = 9/125 µm), conectores verdes = APC 8°, tapones blancos puestos.
 - Por qué importa: el APC devuelve menos reflexión que el UPC azul; en enlaces largos/WDM es la diferencia entre link estable y errores.
 - Regla: tapones puestos hasta insertar — polvo/grasa en férula = atenuación y retrabajo [aprendido por Mr. Jair 10/12].
@@ -16,7 +17,9 @@
 
 ## Tarjeta 2 — Rack en montaje, reserva vs troncal [BORRADOR]
 - Ubicación: SU1 / Fábrica 1 / F01/R03–R04? / — / Nivel 1 / fila F (hipótesis Mr. Jair: entrando a fábrica 1, lado derecho, mitad — rack 3~6. Por confirmar con etiqueta).
-- Foto: IMG_6303. Hipótesis: rack de fila F (fábrica), posible F01/R02 [?].
+- Foto: IMG_6303 (+ IMG_6304 misma zona, rack vacío con troncal embolsada en techo). Hipótesis: rack de fila F (fábrica), posible F01/R03–R04.
+![[fotos/IMG_6303.jpg]]
+![[fotos/IMG_6304.jpg]]
 - [V] Rack 19" vacío, puertas desmontadas con film, 4 cajas blancas = probables chasis ODF vacíos sin conectores frontales.
 - [V] Fibra amarilla monomodo embolsada en reserva sobre el riel, sujeción provisional con cinta. Cable negro cruzando sin gestión. Cartón = objeto extraño.
 - Corrección clave: NO hay troncal MPO terminada. Troncal MPO = cable pre-terminado con conector rectangular 12/24F ya pulido; esto es pigtail/reserva esperando fusión.
@@ -39,6 +42,7 @@
 ## Tarjeta 3 — Interferencia anclaje vs tubería refrigerante [BORRADOR]
 - Ubicación: [?] / [?] / [?] / plénum bajo piso / Nivel 1 / [?] (confirmar sala con Mr. Jair).
 - Video: IMG_6191.MOV (fotograma 00:01). Plénum bajo piso técnico, 2 losetas levantadas.
+![[fotos/frame_6191.jpg]]
 - [V] Tubería principal de acero aislado 6–8" con válvula de mariposa de palanca azul + acoples ranurados; derivaciones PPR azul/verde con válvulas rojas; cable de tierra de cobre desnudo; rejilla de fondo.
 - [V] La vertical de la pata del rack (marca amarilla) cae sobre el haz de tuberías: sin tiro libre hasta losa.
 - Decisión tomada en campo: anular ese anclaje y sostener con los restantes.
@@ -56,6 +60,8 @@
 ## Tarjeta 4 — Refrigeración: gabinetes In-Row CRAH (arriba + abajo) [BORRADOR]
 - Ubicación: [?] / fábrica [?] / [?] — confirmar sala con Mr. Jair (fotos del 30/11, gabinetes por entrar).
 - Fotos: IMG_6193 (compartimento superior: eléctrica y control), IMG_6194 (trasera inferior: hidráulica).
+![[fotos/IMG_6193.jpg]]
+![[fotos/IMG_6194.jpg]]
 - Corrección Mr. Jair 11/12: NO es rear-door — son gabinetes In-Row vistos de arriba y de abajo antes de entrar.
 - [V 6193] Techo eléctrico en commissioning: borneras DIN, canaleta sin tapa, mazo suelto marcado a mano, batería cobre-aluminio de fondo.
 - [V 6194] Hidráulica: impulsión+retorno azul, válvula modulante con actuador proporcional, drenaje de condensados, canaleta de control, tarjetas naranjas de instalador.
@@ -74,6 +80,7 @@
 ## Tarjeta 5 — Rack alta densidad en staging (trasera) [BORRADOR]
 - Ubicación: [?] — zona de staging/almacén, no sala final (confirmar con Mr. Jair).
 - Foto: IMG_6196 (30/11). Trasera de rack de alta densidad con refrigeración líquida, aún embalado en film.
+![[fotos/IMG_6196.jpg]]
 - [V] 2× PDU inteligente KAILES ZD Series (A+B, tomas C13/C19 vacías, display + RJ45 de gestión en la inferior).
 - [V] 2× manifold inoxidable supply/return con quick-disconnects antiderrame, tapados, sin mangueras; toma principal 1–1.5" tapada.
 - [V] Sin servidores visibles, sin cables, sin CDU, sin placa legible.
@@ -85,6 +92,14 @@
 
 ## Tarjeta 6 — Bloque 07/12: fase mecánica y hallazgos de calidad [BORRADOR]
 - Fotos: IMG_6222 (plano FAB 02 Sala B en pared) → 6229 (tendido azul sin peinar).
+![[fotos/IMG_6222.jpg]]
+![[fotos/IMG_6223.jpg]]
+![[fotos/IMG_6224.jpg]]
+![[fotos/IMG_6225.jpg]]
+![[fotos/IMG_6226.jpg]]
+![[fotos/IMG_6227.jpg]]
+![[fotos/IMG_6228.jpg]]
+![[fotos/IMG_6229.jpg]]
 - [V] Plano CONECTA: Sala B, NET-R-B01…B12, cotas de pasillo 1.17/1.56 m, marcas rojas 1/2 de montaje. B01 y B12 tramados = cabeceras/acometida.
 - [V] Pasillos white space: racks Legrand + In-Row Vertiv intercalados (Rack-Clima-Rack), RPP-NET-03-A/B, busway Legrand XLCS 200 A/418 V aéreo, bandeja amarilla + malla + EMT.
 - [V] 6229 HALLAZGO: troncales/cobre azul colgando sin peinar, conectores expuestos al polvo, sin etiqueta, invadiendo pasillo. Material de punch-list: foto del problema + foto de la corrección.
