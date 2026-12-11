@@ -54,14 +54,9 @@
 - Fotos: IMG_6193 (techo eléctrico en commissioning), IMG_6194 (trasera hidráulica), IMG_6279 (frontal en fila R46, girar 90°).
 ![[fotos/IMG_6193.jpg]]
 ![[fotos/IMG_6194.jpg]]
-<<<<<<< HEAD
 ![[fotos/IMG_6279.jpg]]
 - Corrección Mr. Jair 11/12: NO es rear-door — son gabinetes In-Row vistos de arriba y de abajo antes de entrar.
 - Cruce con tarjeta 11 [? hipótesis]: la chuleta F02-R12 muestra la anatomía de una fila de fábrica (ODF en U47 + troncales a NET1/NET2). Estos In-Row viven en ese ecosistema: filas F con red arriba y clima intercalado (ver tarjeta 6: Rack-Clima-Rack). R46 podría ser numeración corrida de obra — verificar contra plano de replanteo.
-=======
-
-- Ver también: tarjeta 12 (frontal del mismo tipo de equipo, fila R46).
->>>>>>> a921fec8a1a2b592bedc02d21d129091a9f6cef9
 - [V 6193] Techo eléctrico en commissioning: borneras DIN, canaleta sin tapa, mazo suelto marcado a mano, batería cobre-aluminio de fondo.
 - [V 6194] Hidráulica: impulsión+retorno azul, válvula modulante con actuador proporcional, drenaje de condensados, canaleta de control, tarjetas naranjas de instalador.
 - [V 6279] Frontal: 5–6 fans EC detenidos, display ~7" apagado con mica + LED rojo apagado = sin energía, sin comisionar. Llave en su bolsita = entrega de obra. Cero tubería visible (normal: el agua entra por trasera/inferior/superior).
@@ -107,18 +102,12 @@
 ![[fotos/IMG_6229.jpg]]
 - [V] Plano CONECTA: Sala B, NET-R-B01…B12, cotas de pasillo 1.17/1.56 m, marcas rojas 1/2 de montaje. B01 y B12 tramados = cabeceras/acometida.
 - [V] Pasillos white space: racks Legrand + In-Row Vertiv intercalados (Rack-Clima-Rack), RPP-NET-03-A/B, busway Legrand XLCS 200 A/418 V aéreo, bandeja amarilla + malla + EMT.
-<<<<<<< HEAD
 - In-Row (ficha completa en tarjeta 4): gabinete entre racks, toma aire del pasillo caliente, lo cruza por batería de agua helada 7/12 °C y lo devuelve frío; fans EC + válvula modulante + drenaje; 12–58 kW por unidad.
 - [V] 6229 HALLAZGO: troncales/cobre azul colgando sin peinar, conectores expuestos al polvo, sin etiqueta, invadiendo pasillo. Material de punch-list: foto del problema + foto de la corrección.
 - Estado: RACK 01/02/03 con cinta temporal — sin TIA-606 aún.
 - [?] Falta: qué significan los 1/2 rojos (¿orden de montaje?), fecha de corrección del tendido.
 - 6231: MEP en techo — tubería roja PCI + EMT con cajas abiertas y conductores sueltos (verde/blanco), sin tapas ni peinado. Fase obra gris.
 - 6232: canalización amarilla + malla con cobre azul en tendido (pulling), busway crema sobre la fila. Sin peinar ni certificar.
-=======
-- [V] 6229 HALLAZGO: cobre azul colgando sin peinar, conectores expuestos al polvo, sin etiqueta, invadiendo pasillo. Material de punch-list: foto del problema 
- tubería roja PCI + EMT con cajas abiertas y conductores sueltos (verde/blanco), sin tapas ni peinado. Fase obra gris.
-- 6232: canalización amarilla + malla con cobre azul en tendido 
->>>>>>> a921fec8a1a2b592bedc02d21d129091a9f6cef9
 - 6233: FiberGuide CommScope + doble busway A/B con whips naranja/azul bajando a cada rack, tudo vacío. Racks en film, sin TI.
 ![[fotos/IMG_6231.jpg]]
 ![[fotos/IMG_6232.jpg]]
@@ -180,21 +169,6 @@
 - Para verificar en campo: buscar TR193/TR194 físicas saliendo del ODF U47 del R12 y cotejar letra por letra.
 - Estado físico (ver tarjeta 2): los racks de fábrica llegan así — chasis ODF vacíos sin conectores + reserva embolsada en el techo esperando fusión. La chuleta es lo que va DENTRO cuando se vistan: troncales TR + cordones por la bajante derecha. Antes (T2) → plan (T11) → verificación física letra por letra.
 
-<<<<<<< HEAD
-=======
-## Tarjeta 12 — Frontal In-Row: fans, display y llave de obra [BORRADOR]
-- Ubicación: [?] / fila R46 rack 01 (etiqueta colgante `R46-01-...` [V]) / [?] (R46 NO aparece en los 3 layouts Excel — es numeración de replanteo de obra; falta mapear contra ID de layout).
-- Cruce con tarjeta 11 [? hipótesis]: la chuleta F02-R12 muestra la anatomía de una fila de fábrica (ODF en U47 + troncales a NET1/NET2). El In-Row R46-01 vive en ese mismo ecosistema: filas F con red arriba y clima intercalado (ver tarjeta 6: Rack-Clima-Rack). R46 podría ser numeración corrida de obra sobre varias filas F — verificar contra plano de replanteo.
-- Foto: IMG_6279 (girar 90°).
-![[fotos/IMG_6279.jpg]]
-- [V] In-Row junto a rack Legrand en film. 5–6 fans EC tras la malla, detenidos, nuevos. Display táctil ~7" APAGADO con mica de fábrica + LED rojo apagado = sin energía, sin comisionar.
-- [V] Llave de la puerta aún en su bolsita colgando = entrega de obra, activo sin registrar.
-- [V] Cero tubería visible en frontal (normal: el agua entra por trasera/inferior/superior).
-- Circuito que describes, confirmado: agua helada de planta → (bajo loseta o aéreo) → conexiones traseras → batería → ventiladores cruzan aire del pasillo caliente y lo devuelven frío. La 6194 era la trasera de este mismo tipo de equipo.
-- Ver también: tarjeta 4 (trasera y ficha técnica del In-Row).
-- Pendiente: placa lateral (modelo/serial/DX o CW), pipetear + purga + estanqueidad, drenaje + bomba, energizar + setpoints, BMS/SNMP, retirar films, guardar llaves.
-
->>>>>>> a921fec8a1a2b592bedc02d21d129091a9f6cef9
 ## Tarjeta 13 — Área Blanca 2: estado actual y enchaquetado [BORRADOR]
 - Ubicación: Área Blanca 2 / piso técnico 600×600 / Nivel 1.
 - Foto: IMG_6282.
