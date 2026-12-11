@@ -41,15 +41,13 @@
 - [V] La vertical de la pata del rack (marca amarilla) cae sobre el haz de tuberías: sin tiro libre hasta losa.
 - Decisión tomada en campo: anular ese anclaje y sostener con los restantes.
 - Criterio técnico: anclaje típico 4 varillas 3/8"–1/2" a losa con taquete/químico; quitar 1 redistribuye carga en 3 — válido solo con aval de ingeniería y registro de desviación; 
-- Riesgo que se evitó: perforar agua helada a presión = inundación de plénum + corto + parada de CRAHs.
+- Riesgo que se evitó: perforar agua helada a presión
 - Tubería verificada (norma + fabricante):
   - Tubo azul = PP-R (tipo aquatherm blue) para agua helada en circuito cerrado — el azul es el color propio del sistema para cooling/data centers, no pintura.
   - Accesorios verdes = misma familia PP-R unida por termofusión (sin pegantes).
   - Tubo grande de acero con chaqueta plateada = red principal aislada; la chaqueta (aluminio/PVC) es protección mecánica + barrera de vapor (obligatoria bajo punto de rocío).
   - "Químico interno" = el agua helada lleva tratamiento (inhibidores/biocidas, a veces glicol); por eso perforarla contamina y corroe además de inundar.
-  - Manerales rojos = cierres locales; palanca azul = seccionamiento principal.
-  - Cómo confirmar en sitio: buscar etiqueta de tubería — agua helada = texto blanco sobre verde (ASME A13.1); si fuera rojo = red contra incendios, otro sistema.
-- [?] Falta: ¿cómo quedó la maniobra final? ¿torque aplicado? ¿acta de desviación firmada?
+
 
 ## Tarjeta 4 — Refrigeración: gabinetes In-Row CRAH (arriba + abajo) [BORRADOR]
 - Ubicación: [?] / fábrica [?] / [?] — confirmar sala con Mr. Jair (fotos del 30/11, gabinetes por entrar).
