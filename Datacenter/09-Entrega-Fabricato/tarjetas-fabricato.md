@@ -54,7 +54,7 @@
 - Fotos: IMG_6193 (compartimento superior: eléctrica y control), IMG_6194 (trasera inferior: hidráulica).
 ![[fotos/IMG_6193.jpg]]
 ![[fotos/IMG_6194.jpg]]
-- Corrección Mr. Jair 11/12: NO es rear-door — son gabinetes In-Row vistos de arriba y de abajo antes de entrar.
+
 - Ver también: tarjeta 12 (frontal del mismo tipo de equipo, fila R46).
 - [V 6193] Techo eléctrico en commissioning: borneras DIN, canaleta sin tapa, mazo suelto marcado a mano, batería cobre-aluminio de fondo.
 - [V 6194] Hidráulica: impulsión+retorno azul, válvula modulante con actuador proporcional, drenaje de condensados, canaleta de control, tarjetas naranjas de instalador.
