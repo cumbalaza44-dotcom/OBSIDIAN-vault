@@ -103,7 +103,7 @@
 - [V] Pasillos white space: racks Legrand + In-Row Vertiv intercalados (Rack-Clima-Rack), RPP-NET-03-A/B, busway Legrand XLCS 200 A/418 V aéreo, bandeja amarilla + malla + EMT.
 - [V] 6229 HALLAZGO: cobre azul colgando sin peinar, conectores expuestos al polvo, sin etiqueta, invadiendo pasillo. Material de punch-list: foto del problema 
  tubería roja PCI + EMT con cajas abiertas y conductores sueltos (verde/blanco), sin tapas ni peinado. Fase obra gris.
-- 6232: canalización amarilla + malla con cobre azul en tendido (pulling), busway crema sobre la fila. Sin peinar ni certificar.
+- 6232: canalización amarilla + malla con cobre azul en tendido 
 - 6233: FiberGuide CommScope + doble busway A/B con whips naranja/azul bajando a cada rack, tudo vacío. Racks en film, sin TI.
 ![[fotos/IMG_6231.jpg]]
 ![[fotos/IMG_6232.jpg]]
