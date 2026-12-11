@@ -226,3 +226,7 @@
 - [x] Revisar en 30 días si alimentación $400k aguanta en lugar nuevo buen balance 
 - [ ] Aprobar criterios 1–10
 - [ ] Viernes 11/12: llega ingreso extra → tapar primero los −$30.000 de Colchón y −$30.000 de Semillas (casco), antes de cualquier otro uso
+
+
+muy bien entonces vamos con esto ya los archivos multimedia  
+Esto es algo que casualmente pude documentar por casualidad Con intensidad durante el día de éstas son unas troncales. MPO que está antetedas en. La fabrica dos. No puedo recordar el rack ni tampoco el número de Cantidad de Romificaciones de la Troncal o del MPO Y desconozco Por ahora también Destino que me gustaría también de alguna manera deducirlo. Las unidades superiores se pueden observar. ODFS, que estoy pendiente por confirmar el modelo en el layuout
