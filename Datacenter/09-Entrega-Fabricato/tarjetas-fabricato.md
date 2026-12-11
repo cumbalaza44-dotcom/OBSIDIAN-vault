@@ -150,7 +150,7 @@
 - Foto: IMG_6247.
 ![[fotos/IMG_6247.jpg]]
 - [V] Mesa de fusión: maletín de fusionadora, isopropílico, , stripper, bandeja de empalme, planilla de hilos. Proceso: pelar → limpiar → arco ~2000 °C (meta <0.05 dB en OS2) → horno → peinar en bandeja → OTDR + registro.
-- e afirma qué feeder se fusionó ni con qué valores — el cruce APD queda como hipótesis [?], no como hecho.
+
 - Cruce APD [?] hipótesis: candidatos en NR01 = feeders SAT 288F / IPC-TIGO-MEDIA-MIDE 96F a ODF-P1-CJ01…CJ05. Verificar con planilla de empalmes de la mesa o etiqueta del feeder.
 - [V] Sala correcta: fibra amarilla separada de energía, trompetas con radio >30 mm, pasamuros a sala contigua (sellar cortafuego pendiente), mini-split + ventilador (clima sin balancear).
 - Pendiente: certificar OTDR, etiquetar TIA-606, sellar pasamuros, retirar plásticos.
