@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `12 Dic 2026 — 01:00 (Rollo auto — Semana 7)`
+### Última actualización: `13 Dic 2026 — 01:00 (Rollo auto — Semana 7/8)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
@@ -19,18 +19,18 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Sábado 12/12
-> 🎯 Semana 7 día 6 — arrastres Vie 11 + cierre semana 7.
+## 🔥 HOY — Domingo 13/12
+> 🎯 Semana 7 día 7 — cierre semana 7 / apertura semana 8. Arrastres Sáb 12 *(movido de ayer)*.
 
 ### 🤖 GHOST TRADER
-- [ ] [>] 11/12 — Avanzar prototipo funcional Ghost Trader (bloque único)
+- [ ] [>] 12/12 — Avanzar prototipo funcional Ghost Trader (bloque único)
 
 ### 🧱 DATACENTER — FABRICATO
-- [ ] [>] 11/12 — 📐 Arrancar documentación por cuarto — [[Protocolo-Documentacion-por-Cuarto]] · 1 cuarto por turno
-- [ ] [>] 11/12 — 🎯 Preparación post-construcción: a qué te vas a enfrentar cuando el DC esté terminado
+- [ ] [>] 12/12 — 📐 Arrancar documentación por cuarto — [[Protocolo-Documentacion-por-Cuarto]] · 1 cuarto por turno
+- [ ] [>] 12/12 — 🎯 Preparación post-construcción: a qué te vas a enfrentar cuando el DC esté terminado
 
 ### 📢 META ADS
-- [ ] [>] 11/12 — 🔒 Cerrar nicho = **Fitness** (decisión, no análisis — Fase 1 ya tiene los 5 productos)
+- [ ] [>] 12/12 — 🔒 Cerrar nicho = **Fitness** (decisión, no análisis — Fase 1 ya tiene los 5 productos)
 
 ### 🌱 HÁBITOS
 - [ ] 📚 Lectura diaria
@@ -38,9 +38,9 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 📅 MAÑANA — Domingo 13/12
+## 📅 MAÑANA — Lunes 14/12
 
-> Cierre semana 7 / apertura semana 8. Sin tareas programadas — se define en End-of-Day Sáb 12.
+> Apertura semana 8. Sin tareas programadas — se define en End-of-Day Dom 13.
 
 ---
 
