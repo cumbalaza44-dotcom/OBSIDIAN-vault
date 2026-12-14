@@ -78,11 +78,12 @@ frecuencia: 4x Lun/Mar/Jue/Vie (semana normal) · 3x Full-Body Lun/Mié/Vie (sem
 
 ## 📅 Sem 1 — Test (14–20 Dic, vacaciones, al 70%, RIR 3)
 
-- [ ] Lun 14: Torso A test — anotar peso x reps
-- [ ] Mar 15: Pierna A test — anotar peso x reps
+- [ ] Lun 14: Pierna A test — anotar peso x reps
+- [x] Dom 13: Torso libre (tren superior, sin registro — vale como sesión suelta)
+- [ ] Mar 15: Torso A test — anotar peso x reps
 - [ ] Mié 16: Medición punto cero (peso + cinta + fotos)
-- [ ] Jue 17: Torso B test — anotar peso x reps
-- [ ] Vie 18: Pierna B test — anotar peso x reps
+- [ ] Jue 17: Pierna B test — anotar peso x reps
+- [ ] Vie 18: Torso B test — anotar peso x reps
 
 ## 📓 Bitácora semanal (peso lunes ayunas)
 
@@ -104,10 +105,11 @@ frecuencia: 4x Lun/Mar/Jue/Vie (semana normal) · 3x Full-Body Lun/Mié/Vie (sem
 ## 📝 Sesiones (peso x reps real)
 
 ### Sem 1
-- Torso A 14/12: _..._
-- Pierna A 15/12: _..._
-- Torso B 17/12: _..._
-- Pierna B 18/12: _..._
+- Torso libre 13/12: sesión suelta tren superior (sin registro de valores)
+- Pierna A 14/12: _..._
+- Torso A 15/12: _..._
+- Pierna B 17/12: _..._
+- Torso B 18/12: _..._
 
 ---
 
