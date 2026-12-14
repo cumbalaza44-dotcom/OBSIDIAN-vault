@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `13 Dic 2026 — 01:00 (Rollo auto — Semana 7/8)`
+### Última actualización: `13 Dic 2026 — 20:00 (Weekly Planning — Semana 8/8)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
@@ -19,28 +19,24 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Domingo 13/12
-> 🎯 Semana 7 día 7 — cierre semana 7 / apertura semana 8. Arrastres Sáb 12 *(movido de ayer)*.
-
-### 🤖 GHOST TRADER
-- [ ] [>] 12/12 — Avanzar prototipo funcional Ghost Trader (bloque único)
+## 🔥 HOY — Lunes 14/12
+> 🎯 Semana 8 día 1 — arranque. Regla 2 semanas: lo que no cierre Mar se archiva.
 
 ### 🧱 DATACENTER — FABRICATO
-- [ ] [>] 12/12 — 📐 Arrancar documentación por cuarto — [[Protocolo-Documentacion-por-Cuarto]] · 1 cuarto por turno
-- [ ] [>] 12/12 — 🎯 Preparación post-construcción: a qué te vas a enfrentar cuando el DC esté terminado
-
-### 📢 META ADS
-- [ ] [>] 12/12 — 🔒 Cerrar nicho = **Fitness** (decisión, no análisis — Fase 1 ya tiene los 5 productos)
+- [ ] 📐 Documentar 1 cuarto — [[Protocolo-Documentacion-por-Cuarto]] (bloque único, cerrar o archivar resto)
 
 ### 🌱 HÁBITOS
 - [ ] 📚 Lectura diaria
-- [ ] 💊 Creatina — seguimiento racha
+- [ ] 💊 Creatina — racha semana 8 día 1
 
 ---
 
-## 📅 MAÑANA — Lunes 14/12
+## 📅 MAÑANA — Martes 15/12
 
-> Apertura semana 8. Sin tareas programadas — se define en End-of-Day Dom 13.
+> Día Meta Ads — cierre o descarte definitivo.
+
+- [ ] 📢 Nicho = Fitness — decisión final o se archiva Meta Ads Fase 1
+- [ ] 📚 Lectura + 💊 Creatina
 
 ---
 
@@ -50,6 +46,22 @@ source: "Mr. Jair — iOS / Telegram"
 > Formato: `DD/MM — nombrado: P_ | frase: sí/no | seg: _ | contacto: sí/no | efecto: _ | Vi: _`
 
 _ (sin registros — arranca 9/12)_
+
+---
+
+## 📋 PRIORIDADES SEMANA 8 (14–20 Dic) — CERRAR O ARCHIVAR (5 semanas de arrastre)
+> Semana 7 cerró 1/6 (Barbería ✅ 10/12; CLI ⏳, FABRICATO ⏳, otros equipos ⏳, nicho ⏳, Ghost ⏳, hábitos ⏳). Regla: lo que no cierre Lun–Mar se archiva y se libera carga.
+
+| # | Prioridad | Día | Proyecto | Estado |
+|---|-----------|-----|----------|--------|
+| 1 | 🧱 FABRICATO — documentar 1 cuarto (solo UNO, resto se archiva) | Lun 14 | Datacenter | ⏳ |
+| 2 | 📢 Nicho Fitness — decisión final o se archiva Fase 1 | Mar 15 | Meta Ads | ⏳ |
+| 3 | 🤖 Ghost Trader — bloque prototipo funcional | Mié 16 | Ghost | ⏳ |
+| 4 | 🔬 Prototipo X — decidir sensor o pausar formal | Mié 16 | Prototipo X | ⏳ |
+| 5 | 📚 Lectura ×5 + 💊 Creatina racha | Lun–Vie | Hábitos | ⏳ |
+| 6 | 🏠 Hogar rápida: lavar prendas + aceite de coco (≤1h) | Vie 18 | Hogar | ⏳ |
+
+> 💡 Patrón: 5 semanas arrastrando CLI/runbooks/nicho/sensor sin cerrar. Semana 8 no suma nada nuevo: 1 DC + 1 decisión + 1 build + hábitos + 1 rápida. CLI intermedio y runbooks otros equipos se archivan salvo que Lun los cierre.
 
 ---
 
