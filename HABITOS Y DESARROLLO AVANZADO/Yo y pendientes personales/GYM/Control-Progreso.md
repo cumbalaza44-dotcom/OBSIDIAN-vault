@@ -56,6 +56,16 @@ objetivo: +2 a 3 kg masa muscular
 - Torso: _..._
 - Pierna 14/12: _..._
 
+## Distribución base 4x (series efectivas, sin contar calentamiento)
+> Torso A + Pierna A + descanso + Torso B + Pierna B. 75 min. Compuestos 6-10 reps, aislados 10-15. Descanso 2-3 min compuestos, 60-90s aislados.
+
+- Torso A (20): pecho 6 (plano manc 4 + inclinado 2) · espalda 6 (jalón 4 + remo 2-3) · lateral 3 · bíceps 3 + tríceps 2
+- Torso B (20): pecho 6 (inclinado 3 + máquina/fondos 3) · espalda 6 (remo 4 + jalón neutro 2-3) · lateral 3 · tríceps 3 + bíceps 2
+- Pierna A quad (19): cuádriceps 7 (prensa 4 + hack/goblet 3) · femoral 4 (curl) · glúteo 3 (hip) · gemelo 3 · abs 2
+- Pierna B cadera (18): cuádriceps 5 (prensa 3 + extensión 2) · femoral 4 (rumano) · glúteo 4 (hip 3 + abducción 1) · gemelo 3 · abs 2
+- Total semana: pecho 12 · espalda 12 + arrastre · lateral 6 · bíceps/tríceps 5 directas + indirecto · quads 12 · femoral 8 · glúteo 7 · gemelo 6 · abs 4
+- Semana noche: quitar última serie de cada ejercicio (-30%). 5to día comodín solo tarde/oficina: brazos 6 + gemelo 3 + abs 2, 45 min.
+
 ## Reglas del ciclo
 
 1. Proteína ~2g x kg corporal, todos los días. Superávit ~300 kcal.
