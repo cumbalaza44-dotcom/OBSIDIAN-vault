@@ -102,7 +102,7 @@
 ![[fotos/IMG_6228.jpg]]
 ![[fotos/IMG_6229.jpg]]
 - [V] Plano CONECTA: Sala B, NET-R-B01…B12, cotas de pasillo 1.17/1.56 m, marcas rojas 1/2 de montaje. B01 y B12 tramados = cabeceras/acometida.
-- [V] Pasillos white space: racks Legrand + In-Row Vertiv intercalados (Rack-Clima-Rack), RPP-NET-03-A/B, busway Legrand XLCS 200 A/418 V aéreo, bandeja amarilla + malla + EMT.
+- [V] Pasillos fábrica 2: racks Legrand + In-Row Vertiv intercalados (Rack-Clima-Rack), RPP-NET-03-A/B, busway Legrand XLCS 200 A/418 V aéreo, bandeja amarilla + malla + EMT.
 - In-Row (ficha completa en tarjeta 4): gabinete entre racks, toma aire del pasillo caliente, lo cruza por batería de agua helada 7/12 °C y lo devuelve frío; fans EC + válvula modulante + drenaje; 12–58 kW por unidad.
 - [V] 6229 HALLAZGO: troncales/cobre azul colgando sin peinar, conectores expuestos al polvo, sin etiqueta, invadiendo pasillo. Material de punch-list: foto del problema + foto de la corrección.
 - Estado: RACK 01/02/03 con cinta temporal — sin TIA-606 aún.
