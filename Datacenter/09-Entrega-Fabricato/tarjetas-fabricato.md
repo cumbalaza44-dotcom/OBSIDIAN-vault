@@ -56,8 +56,7 @@
 ![[fotos/IMG_6194.jpg]]
 ![[fotos/IMG_6279.jpg]]
 - Corrección Mr. Jair 11/12: NO es rear-door — son gabinetes In-Row vistos de arriba y de abajo antes de entrar.
-- Cruce con tarjeta 10 [? hipótesis]: la chuleta F02-R12 muestra la anatomía de una fila de fábrica (ODF en U47 + troncales a NET1/NET2). Estos In-Row viven en ese ecosistema: filas F con red arriba y clima intercalado (ver tarjeta 6: Rack-Clima-Rack). R46 podría ser numeración corrida de obra — verificar contra plano de replanteo.
-- [V 6193] Techo eléctrico en commissioning: borneras DIN, canaleta sin tapa, mazo suelto marcado a mano, batería cobre-aluminio de fondo.
+- Cruce con tarjeta 10 [? hipótesis]: la chuleta F02-R12 muestra la anatomía de una fila de fábrica (ODF en U47 + troncales a NET1/NET2). Estos In-Row viven en ese ecosistema: filas F con red arriba y clima intercalado (ver tarjeta 6: Rack-Clima-Rack). 
 - [V 6194] Hidráulica: impulsión+retorno azul, válvula modulante con actuador proporcional, drenaje de condensados, canaleta de control, tarjetas naranjas de instalador.
 - [V 6279] Frontal: 5–6 fans EC detenidos, display ~7" apagado con mica + LED rojo apagado = sin energía, sin comisionar. Llave en su bolsita = entrega de obra. Cero tubería visible (normal: el agua entra por trasera/inferior/superior).
 - Circuito confirmado: agua helada de planta → conexiones traseras → batería → fans cruzan aire del pasillo caliente y lo devuelven frío.
