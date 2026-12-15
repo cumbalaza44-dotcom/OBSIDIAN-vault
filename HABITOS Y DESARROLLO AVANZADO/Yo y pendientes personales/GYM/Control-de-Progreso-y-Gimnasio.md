@@ -106,7 +106,7 @@ frecuencia: 4x Lun/Mar/Jue/Vie (semana normal) · 3x Full-Body Lun/Mié/Vie (sem
 
 ### Sem 1
 - Torso libre 13/12: sesión suelta tren superior (sin registro de valores)
-- Pierna A 14/12: prensa inclinada 15 kg/lado x _reps?_ · extensión cuádriceps ~40 kg x _reps?_ (máquina con desgaste, posible desmultiplicadora) · femoral 45 kg x _reps?_ — Bien entrenado 🦾
+- Pierna A 14/12: prensa inclinada 15 kg/lado 4x10 · extensión cuádriceps ~40 kg 4x10 (máquina con desgaste, posible desmultiplicadora) · femoral 45 kg 4x10 — Bien entrenado 🦾
 - Torso A 15/12: _..._
 - Pierna B 17/12: _..._
 - Torso B 18/12: _..._
