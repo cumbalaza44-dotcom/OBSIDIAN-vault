@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `13 Dic 2026 — 20:00 (Weekly Planning — Semana 8/8)`
+### Última actualización: `15 Dic 2026 — 01:00 (Rollo auto — Semana 8/8)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
@@ -19,23 +19,26 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Lunes 14/12
-> 🎯 Semana 8 día 1 — arranque. Regla 2 semanas: lo que no cierre Mar se archiva.
+## 🔥 HOY — Martes 15/12
+> 🎯 Semana 8 día 2 — Día Meta Ads. Regla 2 semanas: lo que no cierre hoy se archiva.
 
-### 🧱 DATACENTER — FABRICATO
-- [ ] 📐 Documentar 1 cuarto — [[Protocolo-Documentacion-por-Cuarto]] (bloque único, cerrar o archivar resto)
+> Arrastre Lun 14 ([>] no hecho 14/12): 🧱 FABRICATO documentar 1 cuarto, 📚 Lectura, 💊 Creatina.
+
+### 📢 META ADS — DECISIÓN FINAL
+- [ ] 📢 Nicho = Fitness — decisión final o se archiva Meta Ads Fase 1
 
 ### 🌱 HÁBITOS
 - [ ] 📚 Lectura diaria
-- [ ] 💊 Creatina — racha semana 8 día 1
+- [ ] 💊 Creatina — racha semana 8 día 2
 
 ---
 
-## 📅 MAÑANA — Martes 15/12
+## 📅 MAÑANA — Miércoles 16/12
 
-> Día Meta Ads — cierre o descarte definitivo.
+> Día Build — Ghost + Prototipo X.
 
-- [ ] 📢 Nicho = Fitness — decisión final o se archiva Meta Ads Fase 1
+- [ ] 🤖 Ghost Trader — bloque prototipo funcional
+- [ ] 🔬 Prototipo X — decidir sensor o pausar formal
 - [ ] 📚 Lectura + 💊 Creatina
 
 ---
@@ -54,7 +57,7 @@ _ (sin registros — arranca 9/12)_
 
 | # | Prioridad | Día | Proyecto | Estado |
 |---|-----------|-----|----------|--------|
-| 1 | 🧱 FABRICATO — documentar 1 cuarto (solo UNO, resto se archiva) | Lun 14 | Datacenter | ⏳ |
+| 1 | 🧱 FABRICATO — documentar 1 cuarto (solo UNO, resto se archiva) | Lun 14 | Datacenter | [>] no hecho Lun 14, arrastra |
 | 2 | 📢 Nicho Fitness — decisión final o se archiva Fase 1 | Mar 15 | Meta Ads | ⏳ |
 | 3 | 🤖 Ghost Trader — bloque prototipo funcional | Mié 16 | Ghost | ⏳ |
 | 4 | 🔬 Prototipo X — decidir sensor o pausar formal | Mié 16 | Prototipo X | ⏳ |
