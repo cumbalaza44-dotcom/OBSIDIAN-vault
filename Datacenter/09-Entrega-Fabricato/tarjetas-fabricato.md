@@ -204,9 +204,9 @@
 ## Pendientes generales
 ## Checklist de campo — próxima visita (una sola ida cierra todo)
 - [ ] Confirmar modelo ODF físico vs CommScope 760252003 del layout.
-- [~] Nomenclatura de campo: la chuleta usa F02-R12 / N01-N02 / R01 (F=fábrica, N=network). Falta mapear contra GR/NR/NW del XIO.
-- [~] Filas F = red (chuleta: ODF U47 + troncales LC a NET1/NET2). Falta: qué equipo con agua va en el rack de la 6196.
-- [ ] Anclaje tarjeta 3: ¿cómo quedó la maniobra final? ¿acta firmada?
+- [ ] Nomenclatura de campo: la chuleta usa F02-R12 / N01-N02 / R01 (F=fábrica, N=network). Falta mapear contra GR/NR/NW del XIO.
+- [ ] Filas Fabric = red (chuleta: ODF U47 + troncales LC a NET1/NET2). Falta: qué equipo con agua va en el rack de la 6196.
+- [x] Anclaje tarjeta 3: ¿cómo quedó la maniobra final? ¿acta firmada?
 - [ ] In-Row tarjeta 4: placa (modelo/serial), setpoints.
 - [ ] Conector troncal: ¿MPO-12 o MPO-24? ¿hilos por troncal?
-- [ ] Tubo VACÍO MMR3: ¿sigue vacío?
+
