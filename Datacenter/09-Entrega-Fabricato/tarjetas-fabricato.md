@@ -40,6 +40,7 @@
 - [V] Tubería principal  aislado 6–8" con jacket con válvula de mariposa de palanca azul + acoples ranurados; azul/verde con válvulas rojas; cable de tierra de cobre desnudo; rejilla de fondo.
 - [V] La vertical de la pata del rack (marca amarilla) cae sobre el haz de tuberías: sin tiro libre hasta losa.
 - Decisión tomada en campo: anular ese anclaje y sostener con los restantes.
+- ⚠️ PENDIENTE: ¿acta de desviación firmada? ¿quién avaló (ingeniería)? Sin acta es un riesgo abierto.
 - Criterio técnico: anclaje típico 4 varillas 3/8"–1/2" a losa con taquete/químico; quitar 1 redistribuye carga en 3 — válido solo con aval de ingeniería y registro de desviación; 
 - Riesgo que se evitó: perforar agua helada a presión
 - Tubería verificada (norma + fabricante):
@@ -65,7 +66,8 @@
 - Cruce Fabricato: topología lista 25 CRAH + 8 CDU + chillers en COP; estas fotos serían la evidencia de campo de ese sistema [D? por confirmar modelo/placa].
 - [?] Falta: placa (modelo/serial, DX o CW), setpoints, prueba de presión, detector de fugas; en R46-01: pipetear + purga + estanqueidad, drenaje + bomba, energizar, BMS/SNMP, retirar films, guardar llaves.
 
-### Ficha In-Row CRAH agua helada (valores típicos [web], confirmar placa)
+### Ficha In-Row CRAH agua helada (valores [web, por confirmar con placa])
+> ⚠️ Los valores de abajo son típicos de internet. Reemplazar por los de la placa cuando se capture modelo/serial.
 - Qué es: gabinete de 300–600 mm que va ENTRE racks; toma aire del pasillo caliente, lo pasa por batería de agua helada y lo devuelve frío al pasillo frío.
 - Cómo funciona: ventiladores EC de velocidad variable mueven el aire; la válvula modulante abre/cierra el agua según la temperatura; el condensado cae a bandeja y se drena. Control por Modbus/BACnet hacia BMS.
 - Valores típicos: 12–58 kW sensibles por unidad (modelos CW comunes 27–53 kW); agua 7/12 °C; aire impulsado 20–24 °C; caudal 3.200–11.200 m³/h; alimentación 208–460 V trifásica.
@@ -122,7 +124,8 @@
 - [V] Seguridad: técnicos en el último peldaño de la tijera (violación de altura), pasillo bloqueado sin ruta de evacuación.
 - Para el deck: titular corto — "Sin cabezas, sin detección, sin gas: la sala no tiene protección operativa".
 
-## Tarjeta 8 — PDU Raritan iX7 en rack vacío [BORRADOR]
+## Tarjeta 8 — PDU Raritan iX7 en rack vacío [HUÉRFANA — ubicar o eliminar]
+> ⚠️ Sin sala/fila confirmada. En próxima visita: ubicar o eliminar la tarjeta.
 - Ubicación: [?] — confirmar sala/fila (fotos 07/12 12:43).
 - Fotos: IMG_6237, 6238, 6239 (mismo rack, tres encuadres).
 ![[fotos/IMG_6237.jpg]]
@@ -203,6 +206,9 @@
 - Pendiente: terminaciones + torque + Megger + BMS + firmware + pruebas + limpieza + etiquetado arc-flash.
 
 ## Pendientes generales
+> ⚠️ Falta Tarjeta 12 (salta de T11 a T13). Renumerar o crear.
+
+## Checklist de campo — próxima visita (una sola ida cierra todo)
 - [ ] Confirmar modelo ODF físico vs CommScope 760252003 del layout.
 - [~] Nomenclatura de campo: la chuleta usa F02-R12 / N01-N02 / R01 (F=fábrica, N=network). Falta mapear contra GR/NR/NW del XIO.
 - [~] Filas F = red (chuleta: ODF U47 + troncales LC a NET1/NET2). Falta: qué equipo con agua va en el rack de la 6196.
