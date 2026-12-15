@@ -12,7 +12,7 @@
 ![[fotos/IMG_6305.jpg]]
 - [V] Kit nuevo fibra  monomodo OS2 (amarillo = 9/125 µm), conectores verdes = MPO tapones blancos puestos.
 -
-- Regla: tapones puestos hasta insertar — polvo/grasa en férula = atenuación y retrabajo [aprendido por Mr. Jair 10/12].
+- Regla: tapones puestos hasta insertar — polvo/grasa en férula = atenuación y retrabajo 
 - Pendiente: formato exacto conector, ODF/bandeja destino [?].
 
 ## Tarjeta 2 — Rack en montaje, reserva vs troncal [BORRADOR]
