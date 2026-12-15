@@ -78,12 +78,13 @@ frecuencia: 4x Lun/Mar/Jue/Vie (semana normal) · 3x Full-Body Lun/Mié/Vie (sem
 
 ## 📅 Sem 1 — Test (14–20 Dic, vacaciones, al 70%, RIR 3)
 
-- [ ] Lun 14: Pierna A test — anotar peso x reps
+- [x] Lun 14: Pierna A test — hecho 4x10 (prensa 15/lado, ext 40, femoral 45)
 - [x] Dom 13: Torso libre (tren superior, sin registro — vale como sesión suelta)
-- [ ] Mar 15: Torso A test — anotar peso x reps
-- [ ] Mié 16: Medición punto cero (peso + cinta + fotos)
-- [ ] Jue 17: Pierna B test — anotar peso x reps
-- [ ] Vie 18: Torso B test — anotar peso x reps
+- [ ] Mar 15: descanso
+- [ ] Mié 16: descanso + medición punto cero (peso + cinta + fotos)
+- [ ] Jue 17: Torso A test — anotar peso x reps
+- [ ] Vie 18: Pierna B test — anotar peso x reps
+- [ ] Sáb 19 (opcional): Torso B test si vienes fresco
 
 ## 📓 Bitácora semanal (peso lunes ayunas)
 
