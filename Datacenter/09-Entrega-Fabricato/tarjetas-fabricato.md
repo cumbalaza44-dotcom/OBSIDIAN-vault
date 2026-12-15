@@ -118,7 +118,7 @@
 - Ubicación: SU1 / Fábrica 1 / pasillo F01/R05 48U [V etiqueta] / Nivel 1.
 - Foto: IMG_6230.
 ![[fotos/IMG_6230.jpg]]
-- [V] Tubería roja = red de rociadores NFPA 13 en montaje, SIN cabezas; no se distingue húmedo vs pre-acción (válvula en cuarto aparte, fuera de encuadre). Cero detección (sin VESDA/detectores), cero agente limpio (sin cilindros ni nozzles: FM-200/Novec/Inergen son gases, no líquidos).
+- [V] ![[IMG_6242.jpg]]Tubería roja = red de rociadores NFPA 13 en montaje, SIN cabezas; no se distingue húmedo vs pre-acción (válvula en cuarto aparte, fuera de encuadre). Cero detección (sin VESDA/detectores), cero agente limpio (sin cilindros ni nozzles: FM-200/Novec/Inergen son gases, no líquidos).
 - [V] Paró el despliegue: red incompleta + contaminantes de obra (polvo de concreto y rebaba metálica) con racks ya plantados y film no hermético.
 - [V] Seguridad: técnicos en el último peldaño de la tijera (violación de altura), pasillo bloqueado sin ruta de evacuación.
 - Para el deck: titular corto — "Sin cabezas, sin detección, sin gas: la sala no tiene protección operativa".
@@ -126,7 +126,7 @@
 ## Tarjeta 8 — Galería eléctrica + PDU extremo rack [BORRADOR]
 - Ubicación: área blanca / galería de potencia / piso técnico 600×600 / [?] fila.
 - Fotos: IMG_6242 (techo: PCI en montaje), IMG_6243 (fila de armarios Legrand), IMG_6237/6238/6239 (PDU extremo rack, tres encuadres, sala por confirmar).
-![[fotos/IMG_6242.jpg]]
+
 ![[fotos/IMG_6243.jpg]]
 ![[fotos/IMG_6237.jpg]]
 ![[fotos/IMG_6238.jpg]]
