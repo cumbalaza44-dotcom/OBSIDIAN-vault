@@ -213,7 +213,7 @@ _ (sin registros — arranca 9/12)_
 |--------|------------|-----------------|
 | 📚 Lectura diaria | Diario | 21/11 ✅ *([>] no hechas 23–30/11, 1–12/12 — retoma 13/12)* |
 | 💊 Creatina 3-5g | Diario (noche) | ⏸️ pausada 8–25/11 *([>] no retomada 26–30/11, 1–12/12 — retoma 13/12)* |
-| 🏋️ Gym | ✅ retomado | Sesión Lun 14/12 ✅ (pausado desde Sep — vuelve) |
+| 🏋️ Gym | ✅ retomado | Sesión Lun 14/12 ✅ + Mar 15/12 ✅ (pausado desde Sep — vuelve) |
 | 🔬 Prototipo X | ⏸️ pausado | Pausado — prioridad DC |
 
 ### 📊 En Progreso
