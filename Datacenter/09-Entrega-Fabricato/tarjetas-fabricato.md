@@ -56,7 +56,7 @@
 ![[fotos/IMG_6194.jpg]]
 ![[fotos/IMG_6279.jpg]]
 - Corrección Mr. Jair 11/12: NO es rear-door — son gabinetes In-Row vistos de arriba y de abajo antes de entrar.
-- Cruce con tarjeta 11 [? hipótesis]: la chuleta F02-R12 muestra la anatomía de una fila de fábrica (ODF en U47 + troncales a NET1/NET2). Estos In-Row viven en ese ecosistema: filas F con red arriba y clima intercalado (ver tarjeta 6: Rack-Clima-Rack). R46 podría ser numeración corrida de obra — verificar contra plano de replanteo.
+- Cruce con tarjeta 10 [? hipótesis]: la chuleta F02-R12 muestra la anatomía de una fila de fábrica (ODF en U47 + troncales a NET1/NET2). Estos In-Row viven en ese ecosistema: filas F con red arriba y clima intercalado (ver tarjeta 6: Rack-Clima-Rack). R46 podría ser numeración corrida de obra — verificar contra plano de replanteo.
 - [V 6193] Techo eléctrico en commissioning: borneras DIN, canaleta sin tapa, mazo suelto marcado a mano, batería cobre-aluminio de fondo.
 - [V 6194] Hidráulica: impulsión+retorno azul, válvula modulante con actuador proporcional, drenaje de condensados, canaleta de control, tarjetas naranjas de instalador.
 - [V 6279] Frontal: 5–6 fans EC detenidos, display ~7" apagado con mica + LED rojo apagado = sin energía, sin comisionar. Llave en su bolsita = entrega de obra. Cero tubería visible (normal: el agua entra por trasera/inferior/superior).
@@ -76,7 +76,7 @@
 
 ## Tarjeta 5 — Rack alta densidad en staging (trasera) [BORRADOR]
 - Ubicación: [?] — zona de staging/almacén, no sala final (confirmar con Mr. Jair).
-- Ver también: tarjeta 11 (etiquetado de troncales en fábrica F02).
+- Ver también: tarjeta 10 (etiquetado de troncales en fábrica F02).
 - Foto: IMG_6196 (30/11). Trasera de rack de alta densidad con refrigeración líquida, aún embalado en film.
 ![[fotos/IMG_6196.jpg]]
 - [V] 2× PDU inteligente KAILES ZD Series (A+B, tomas C13/C19 vacías, display + RJ45 de gestión en la inferior).
@@ -123,21 +123,14 @@
 - [V] Seguridad: técnicos en el último peldaño de la tijera (violación de altura), pasillo bloqueado sin ruta de evacuación.
 - Para el deck: titular corto — "Sin cabezas, sin detección, sin gas: la sala no tiene protección operativa".
 
-## Tarjeta 8 — PDU Raritan iX7 en rack vacío [HUÉRFANA — ubicar o eliminar]
-> ⚠️ Sin sala/fila confirmada. En próxima visita: ubicar o eliminar la tarjeta.
-- Ubicación: [?] — confirmar sala/fila (fotos 07/12 12:43).
-- Fotos: IMG_6237, 6238, 6239 (mismo rack, tres encuadres).
+## Tarjeta 8 — Galería eléctrica + PDU extremo rack [BORRADOR]
+- Ubicación: área blanca / galería de potencia / piso técnico 600×600 / [?] fila.
+- Fotos: IMG_6242 (techo: PCI en montaje), IMG_6243 (fila de armarios Legrand), IMG_6237/6238/6239 (PDU extremo rack, tres encuadres, sala por confirmar).
+![[fotos/IMG_6242.jpg]]
+![[fotos/IMG_6243.jpg]]
 ![[fotos/IMG_6237.jpg]]
 ![[fotos/IMG_6238.jpg]]
 ![[fotos/IMG_6239.jpg]]
-- [V] Rack 19" vacío 0U ocupadas + 1× PDU vertical 0U Raritan iX7 (PX3/PX4): C13 10 A + C19 16 A, breakers 16 A por rama, display apagado, ETH/sensores vacíos.
-
-
-## Tarjeta 9 — Galería eléctrica del área blanca [BORRADOR]
-- Ubicación: área blanca / galería de potencia / piso técnico 600×600 / [?] fila.
-- Fotos: IMG_6242 (techo: PCI en montaje), IMG_6243 (fila de armarios Legrand).
-![[fotos/IMG_6242.jpg]]
-![[fotos/IMG_6243.jpg]]
 - [V 6242] Tubería roja PCI 2–2½" con Victaulic, tramo vertical ABIERTO (niple roscado al aire, sin rociador ni tapón) = sistema fuera de servicio, en obra. Jamás PCI húmedo sobre racks sin pre-acción + drenaje.
 - [V 6243] Fila de armarios Legrand = RPP/PDU de fila: reciben trifásica del busway superior (400–800 A) y reparten a racks.
 - [V] Señalización: triángulo de alta tensión + etiqueta de arco en cada puerta;
@@ -148,7 +141,11 @@
 - Tu parte (hardware): verificar porta-etiquetas = circuito real, reportar breaker disparado, nunca rearmar sin saber por qué cayó, medir carga por fase para balancear A/B.
 - Cruce plano 11/12 [D]: PLANTA_PRIMER_NIVEL muestra white spaces con corona perimetral montada y núcleo central VACÍO = filas GPU aún no montadas; galerías UPR/BTR adyacentes. La foto 6243 es la verificación en campo: potencia lista, centro esperando GPU. Mr. Jair tenía razón.
 
-## Tarjeta 10 — Estación de fusión en Network Room 1 [BORRADOR]
+### Extremo rack — PDU Raritan iX7 (fotos 6237/38/39, sala por confirmar)
+- [V] Rack 19" vacío 0U ocupadas + 1× PDU vertical 0U Raritan iX7 (PX3/PX4): C13 10 A + C19 16 A, breakers 16 A por rama, display apagado, ETH/sensores vacíos.
+- Cierre de la cadena: RPP (esta tarjeta) → whips → PDU A/B del rack → fuentes de los equipos. Esta PDU es la evidencia de campo del extremo final.
+
+## Tarjeta 9 — Estación de fusión en Network Room 1 [BORRADOR]
 - Ubicación: Network Room 1, cuadrante 1 / rack ODF bajo bajada amarilla / Nivel [?] (confirmar).
 - Foto: IMG_6247.
 ![[fotos/IMG_6247.jpg]]
@@ -159,7 +156,7 @@
 - Pendiente: certificar OTDR, etiquetar TIA-606, sellar pasamuros, retirar plásticos.
 - Seguridad: recortes de fibra = vidrio; contenedor anti-pinchazos, gafas, nunca soplar.
 
-## Tarjeta 11 — Chuleta de instalación F02-R12: TR193/TR194 [BORRADOR]
+## Tarjeta 10 — Chuleta de instalación F02-R12: TR193/TR194 [BORRADOR]
 - Ubicación: SU[?] / Fábrica F02 / FAR / rack R12 / ODF U47. Rack aún embalado — lo de la hoja es planificado, NO verificado en físico.
 - Foto: IMG_6273 (hoja bajo film, girar 90° para leer).
 ![[fotos/IMG_6273.jpg]]
@@ -171,7 +168,7 @@
 - Para verificar en campo: buscar TR193/TR194 físicas saliendo del ODF U47 del R12 y cotejar letra por letra.
 - Estado físico (ver tarjeta 2): los racks de fábrica llegan así — chasis ODF vacíos sin conectores + reserva embolsada en el techo esperando fusión. La chuleta es lo que va DENTRO cuando se vistan: troncales TR + cordones por la bajante derecha. Antes (T2) → plan (T11) → verificación física letra por letra.
 
-## Tarjeta 13 — Área Blanca 2: estado actual y enchaquetado [BORRADOR]
+## Tarjeta 11 — Área Blanca 2: estado actual y enchaquetado [BORRADOR]
 - Ubicación: Área Blanca 2 / piso técnico 600×600 / Nivel 1.
 - Foto: IMG_6282.
 ![[fotos/IMG_6282.jpg]]
@@ -185,7 +182,7 @@
 ![[fotos/IMG_6285.jpg]]
 - HALLAZGO: cartón como tapa provisional (prohibido en área blanca), basura/herramientas alrededor, sin delimitación. El tubo está bien; el entorno lo pone en riesgo (polvo a la cavidad, daño mecánico, barrera de vapor no verificable). Acción: delimitar → retirar cartón/basura → QA al jacket → limpieza profunda → tapa sanitaria definitiva. Sin eso, área blanca NO liberada.
 
-## Tarjeta 14 — Fan-coil DX: serpentín y filtro (interior) [BORRADOR]
+## Tarjeta 12 — Fan-coil DX: serpentín y filtro (interior) [BORRADOR]
 - Ubicación: [?] — interior de equipo, sin contexto de sala (foto cerrada con flash).
 - Foto: IMG_6290.
 ![[fotos/IMG_6290.jpg]]
@@ -193,7 +190,7 @@
 - Matiz importante: esto es clima de CONFORT (fan-coil DX), no de precisión de sala TI. Va al informe como evidencia de HVAC general, no como refrigeración de racks.
 - [?] Falta: a qué zona sirve, refrigerante, placa, estado de bandeja de condensados.
 
-## Tarjeta 15 — Baterías de litio AMPACE para UPS [BORRADOR]
+## Tarjeta 13 — Baterías de litio AMPACE para UPS [BORRADOR]
 - Ubicación: sala eléctrica / cuarto UPS [?] (confirmar: BTR).
 - Fotos: IMG_6292 (interior: 11 módulos + control), IMG_6294 (gabinete Ampace, cables en pulling).
 ![[fotos/IMG_6292.jpg]]
@@ -205,8 +202,6 @@
 - Pendiente: terminaciones + torque + Megger + BMS + firmware + pruebas + limpieza + etiquetado arc-flash.
 
 ## Pendientes generales
-> ⚠️ Falta Tarjeta 12 (salta de T11 a T13). Renumerar o crear.
-
 ## Checklist de campo — próxima visita (una sola ida cierra todo)
 - [ ] Confirmar modelo ODF físico vs CommScope 760252003 del layout.
 - [~] Nomenclatura de campo: la chuleta usa F02-R12 / N01-N02 / R01 (F=fábrica, N=network). Falta mapear contra GR/NR/NW del XIO.
