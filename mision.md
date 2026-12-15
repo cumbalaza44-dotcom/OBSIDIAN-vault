@@ -57,7 +57,7 @@ _ (sin registros — arranca 9/12)_
 
 | # | Prioridad | Día | Proyecto | Estado |
 |---|-----------|-----|----------|--------|
-| 1 | 🧱 FABRICATO — documentar 1 cuarto (solo UNO, resto se archiva) | Lun 14 | Datacenter | [>] no hecho Lun 14, arrastra |
+| 1 | 🧱 FABRICATO — documentar 1 cuarto (solo UNO, resto se archiva) | Lun 14 | Datacenter | ✅ cerrado 15/12 — tarjetas-fabricato.md (211 líneas, fotos + layout) |
 | 2 | 📢 Nicho Fitness — decisión final o se archiva Fase 1 | Mar 15 | Meta Ads | ⏳ |
 | 3 | 🤖 Ghost Trader — bloque prototipo funcional | Mié 16 | Ghost | ⏳ |
 | 4 | 🔬 Prototipo X — decidir sensor o pausar formal | Mié 16 | Prototipo X | ⏳ |
@@ -65,6 +65,8 @@ _ (sin registros — arranca 9/12)_
 | 6 | 🏠 Hogar rápida: lavar prendas + aceite de coco (≤1h) | Vie 18 | Hogar | ⏳ |
 
 > 💡 Patrón: 5 semanas arrastrando CLI/runbooks/nicho/sensor sin cerrar. Semana 8 no suma nada nuevo: 1 DC + 1 decisión + 1 build + hábitos + 1 rápida. CLI intermedio y runbooks otros equipos se archivan salvo que Lun los cierre.
+>
+> ✅ 15/12: Runbooks hard terminados. Runbooks Fabricato en elaboración — no se suben hasta que llegue el momento (en revisión doc hard).
 
 ---
 
