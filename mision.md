@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `15 Dic 2026 — 01:00 (Rollo auto — Semana 8/8)`
+### Última actualización: `16 Dic 2026 — 01:00 (Rollo auto — Semana 8/8)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
@@ -19,26 +19,28 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Martes 15/12
-> 🎯 Semana 8 día 2 — Día Meta Ads. Regla 2 semanas: lo que no cierre hoy se archiva.
+## 🔥 HOY — Miércoles 16/12
+> 🎯 Semana 8 día 3 — Día Build. Ghost + Prototipo X.
 
-> Arrastre Lun 14 ([>] no hecho 14/12): 🧱 FABRICATO documentar 1 cuarto, 📚 Lectura, 💊 Creatina.
+> Arrastre Mar 15 ([>] no hecho 15/12): 📢 Nicho Fitness decisión final, 📚 Lectura, 💊 Creatina.
 
-### 📢 META ADS — DECISIÓN FINAL
-- [ ] 📢 Nicho = Fitness — decisión final o se archiva Meta Ads Fase 1
+### 🤖 BUILD
+- [ ] 🤖 Ghost Trader — bloque prototipo funcional
+- [ ] 🔬 Prototipo X — decidir sensor o pausar formal
+- [ ] 📢 Nicho Fitness — decisión final ([>] no hecha 15/12, cierra o se archiva)
 
 ### 🌱 HÁBITOS
-- [ ] 📚 Lectura diaria
-- [ ] 💊 Creatina — racha semana 8 día 2
+- [ ] 📚 Lectura diaria ([>] no hecha 15/12)
+- [ ] 💊 Creatina — racha semana 8 día 3 ([>] no hecha 15/12)
 
 ---
 
-## 📅 MAÑANA — Miércoles 16/12
+## 📅 MAÑANA — Jueves 17/12
 
-> Día Build — Ghost + Prototipo X.
+> Día Cierre arrastres + hábitos.
 
-- [ ] 🤖 Ghost Trader — bloque prototipo funcional
-- [ ] 🔬 Prototipo X — decidir sensor o pausar formal
+- [ ] 📢 Nicho Fitness — cierre o archivo definitivo ([>] no hecha 15–16/12 si no cierra)
+- [ ] 🤖 Ghost / 🔬 Prototipo X — continuar o pausar formal según avance Mié 16
 - [ ] 📚 Lectura + 💊 Creatina
 
 ---
