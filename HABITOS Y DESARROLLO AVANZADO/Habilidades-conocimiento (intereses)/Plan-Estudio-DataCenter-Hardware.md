@@ -45,7 +45,7 @@
 - Auto-test: dibujar flujo de aire de memoria
 
 ### Mié 30 — Cableado cobre y fibra
-- [ ] Cat6A vs fibra OM4/OS2, cuándo usar cada uno
+- [x] Cat6A vs fibra OM4/OS2, cuándo usar cada uno
 - [ ] Patch panels, MPO, limpieza de conectores
 - [ ] Etiquetado TIA-606, colores estándar
 - Auto-test: etiquetar un enlace ficticio completo
