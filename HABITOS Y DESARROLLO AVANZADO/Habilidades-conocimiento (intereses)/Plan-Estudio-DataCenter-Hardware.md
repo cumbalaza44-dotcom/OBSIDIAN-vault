@@ -63,13 +63,13 @@
 
 ### Sáb 3 / Dom 4 — Simulacro + SSH + lectura
 - [x] Simulacro: rack con 2× DGX 8 kW en PDU 22 kW — ¿qué pasa si agregan un tercero?
-- [ ] 🔐 SSH a servidores: conexión, llaves, config/alias, hardening básico
+- [x] 🔐 SSH a servidores: conexión, llaves, config/alias, hardening básico
 - [x] Lectura diaria + planear semana 2
 
 ## Semana 2 (5 – 11 Oct) — FRUs y diagnóstico
 ### Lun 5 — Fuentes y ventiladores
-- [ ] PSU hot-swap 1+1/2+2, LEDs, validación post-reemplazo
-- [ ] Fans: zonas, reemplazo sin apagado, curvas
+- [x] PSU hot-swap 1+1/2+2, LEDs, validación post-reemplazo
+- [x] Fans: zonas, reemplazo sin apagado, curvas
 
 ### Mar 6 — RAM ECC y discos
 - [ ] ECC corregible vs no corregible, reseat, canales
