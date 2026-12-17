@@ -72,7 +72,7 @@
 - [x] Fans: zonas, reemplazo sin apagado, curvas
 
 ### Mar 6 — RAM ECC y discos
-- [ ] ECC corregible vs no corregible, reseat, canales
+- [x] ECC corregible vs no corregible, reseat, canales
 - [ ] NVMe/SAS/SATA, hot-swap, RAID 0/1/5/6/10 conceptual
 
 ### Mié 7 — NICs, GPUs, DPUs (identificación)
@@ -80,8 +80,8 @@
 - [ ] GPU vs DPU: qué hace cada una, cómo identificarlas físicamente
 
 ### Jue 8 — Aislamiento de falla
-- [ ] Flujo: síntoma → LED/post → SEL → swap mínimo → validar
-- [ ] BMC: iDRAC/iLO/IPMI, KVM, lectura de logs
+- [x] Flujo: síntoma → LED/post → SEL → swap mínimo → validar
+- [x] BMC: iDRAC/iLO/IPMI, KVM, lectura de logs
 
 ### Vie 9 — Checklist FRU propio + repaso
 - [ ] Checklist: apagar? ESD? foto pre? swap? validar? documentar? DCIM?
@@ -114,11 +114,11 @@
 > - ⚠️ Pendiente de confirmar con inventario real (28/10): qué SKU exacto trae cada sistema — CX-7 vs CX-8 varía por configuración; verificar por iDRAC/seriales.
 
 ## Semana 5 (26 Oct – 1 Nov) — DCIM, inventarios y red física
-- [ ] Lun: DCIM — altas/bajas/movimientos, ubicación U exacta
-- [ ] Mar: inventario — seriales, FRUs, spares, ciclo de vida
-- [ ] Mié: red física — ToR, agregación, MPO, OTDR conceptual
+- [x] Lun: DCIM — altas/bajas/movimientos, ubicación U exacta
+- [x] Mar: inventario — seriales, FRUs, spares, ciclo de vida
+- [x] Mié: red física — ToR, agregación, MPO, OTDR conceptual
 - [ ] Jue: coordinación — Network Ops, Physical Connectivity, Datacenter Ops
-- [ ] Vie: SOP/MOP, ventanas de mantenimiento, rollback
+- [x] Vie: SOP/MOP, ventanas de mantenimiento, rollback
 - [ ] Finde: auditar un rack ficticio y dejarlo cuadrado en formato DCIM
 
 ## Semana 6 (2 – 8 Nov) — Incidentes críticos y cierre
