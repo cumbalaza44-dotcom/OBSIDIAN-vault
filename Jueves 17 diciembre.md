@@ -6,4 +6,4 @@ Y aquí voy mejorando
 
 Entonces adiós cosas que nos roban tiempo y energía 
 Thc y redes sociales para ser 
-Justo ahora también recuerdo muchas cosas que también empecé a À hacer porque me gustaban y resulta y pasa que se pausaron sin motivos Talvez fue que la comodidad me invadió es decir lo hice me sentí cómodo y luego también se fue procrastonando y aplazando 
+Justo ahora también recuerdo muchas cosas que también empecé a À hacer porque me gustaban y resulta y pasa que se pausaron sin motivos Talvez fue que la comodidad me invadió es decir lo hice me sentí cómodo y luego también se fue procrastonando y aplazando  y aunque no lo creas eso es lo ms extraño porque ahora que lo pienso esa esa cosa que me gustaba realmente eds 
