@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `16 Dic 2026 — 01:00 (Rollo auto — Semana 8/8)`
+### Última actualización: `17 Dic 2026 — 01:00 (Rollo auto — Semana 8/8)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
@@ -19,29 +19,41 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Miércoles 16/12
-> 🎯 Semana 8 día 3 — Día Build. Ghost + Prototipo X.
+## 🔥 HOY — Jueves 17/12
+> 🎯 Semana 8 día 4 — Día Cierre arrastres + hábitos.
 
-> Arrastre Mar 15 ([>] no hecho 15/12): 📢 Nicho Fitness decisión final, 📚 Lectura, 💊 Creatina.
+> Arrastre Mié 16 ([>] no hecho 16/12): 🤖 Ghost Trader — bloque prototipo funcional, 🔬 Prototipo X — decidir sensor o pausar formal, 📢 Nicho Fitness — decisión final, 📚 Lectura diaria, 💊 Creatina.
 
 ### 🤖 BUILD
-- [ ] 🤖 Ghost Trader — bloque prototipo funcional
-- [ ] 🔬 Prototipo X — decidir sensor o pausar formal
-- [ ] 📢 Nicho Fitness — decisión final ([>] no hecha 15/12, cierra o se archiva)
+- [ ] 🤖 Ghost Trader — continuar o pausar formal según avance Mié 16 ([>] no hecha 16/12)
+- [ ] 🔬 Prototipo X — decidir sensor o pausar formal ([>] no hecha 16/12)
+
+### 📢 META ADS
+- [ ] 📢 Nicho Fitness — cierre o archivo definitivo ([>] no hecha 15–16/12 si no cierra) ([>] no hecha 16/12)
 
 ### 🌱 HÁBITOS
-- [ ] 📚 Lectura diaria ([>] no hecha 15/12)
-- [ ] 💊 Creatina — racha semana 8 día 3 ([>] no hecha 15/12)
+- [ ] 📚 Lectura diaria ([>] no hecha 16/12)
+- [ ] 💊 Creatina — racha semana 8 día 4 ([>] no hecha 16/12)
 
 ---
 
-## 📅 MAÑANA — Jueves 17/12
+## 📅 MAÑANA — Viernes 18/12
 
-> Día Cierre arrastres + hábitos.
+> Viernes 18/12 — Hogar rápida (SEMANA 8) + arrastres Mié 16.
 
-- [ ] 📢 Nicho Fitness — cierre o archivo definitivo ([>] no hecha 15–16/12 si no cierra)
-- [ ] 🤖 Ghost / 🔬 Prototipo X — continuar o pausar formal según avance Mié 16
-- [ ] 📚 Lectura + 💊 Creatina
+### 🏠 HOGAR/ADMIN
+- [ ] 🏠 Hogar rápida: lavar prendas + aceite de coco (≤1h)
+
+### 🤖 BUILD (arrastres Mié 16)
+- [ ] 🤖 Ghost Trader — bloque prototipo funcional *(movido de ayer)*
+- [ ] 🔬 Prototipo X — decidir sensor o pausar formal *(movido de ayer)*
+
+### 📢 META ADS (arrastres Mié 16)
+- [ ] 📢 Nicho Fitness — decisión final *(movido de ayer)*
+
+### 🌱 HÁBITOS (arrastres Mié 16)
+- [ ] 📚 Lectura diaria *(movido de ayer)*
+- [ ] 💊 Creatina *(movido de ayer)*
 
 ---
 
