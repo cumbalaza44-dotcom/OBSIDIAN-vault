@@ -200,6 +200,20 @@
 - Ante falla: estos strings sostienen la carga en milisegundos hasta que entran los gensets del FSR.
 - Pendiente: terminaciones + torque + Megger + BMS + firmware + pruebas + limpieza + etiquetado arc-flash.
 
+## Tarjeta 14 — Troncales MPO atestadas en Fábrica 2 [BORRADOR]
+- Ubicación: SU[?] / Fábrica 2 / rack [?] / U [?] / Nivel [?] — sin confirmar en sitio.
+- Fotos: [PENDIENTE — no llegaron con el mensaje 17/12; reenviar]
+- [D Mr. Jair 17/12]: documentación casual del día. Troncales MPO **atestadas** (terminadas) en Fábrica 2. No recuerda: número de rack, número de ramificaciones/hilos de la troncal MPO, ni destino.
+- [V Mr. Jair 17/12]: unidades superiores se observan ODFs.
+- [?] Destino por deducir — método abajo.
+- Pendiente: confirmar modelo ODF vs layout (CommScope 760252003 / Propel PPL-2U).
+
+### Cómo deducir destino y # de hilos (con la foto en mano)
+1. **Etiqueta de la troncal** (regla T10): línea 1 = TRONCAL + PN + largo; línea 2 = U + cassettes origen → destino (sala/rack, U, cassettes).
+2. **Candidatos T10:** TR193 (UNGLULUCH-JAM020, 20 m, 2 ramas: U47 X01+X03 → N02/R01 U41-42 X03+X06) y TR194 (UNGLULUCH-JAM012, 12 m, 2 ramas: U47 X02+X04 → N01/R01 U41-42 X03+X06). Si la etiqueta calza → confirmado.
+3. **Si no hay etiqueta:** contar hilos de la troncal + ver qué ODF de las U superiores está atestado → cruzar con APD_Fabricato_Rack_Layout / Cierre_3SU (BOM: troncales MPO8 APC 144F + jumpers MPO8).
+4. **Fotos que faltan (macro):** etiqueta legible · U exacta del ODF origen · contador de hilos · destino visible.
+
 ## Pendientes generales
 ## Checklist de campo — próxima visita (una sola ida cierra todo)
 - [ ] Confirmar modelo ODF físico vs CommScope 760252003 del layout.
@@ -208,4 +222,5 @@
 - [x] Anclaje tarjeta 3: ¿cómo quedó la maniobra final? ¿acta firmada?
 - [ ] In-Row tarjeta 4: placa (modelo/serial), setpoints.
 - [ ] Conector troncal: ¿MPO-12 o MPO-24? ¿hilos por troncal?
+- [ ] Troncal MPO Fábrica 2 (tarjeta 14): rack, # ramificaciones/hilos, destino — fotos pendientes de reenvío.
 
