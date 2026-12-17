@@ -40,8 +40,8 @@
 
 ### Mar 29 — Clima y airflow
 - [x] Pasillo frío/caliente, CFM, blanks en U vacíos
-- [ ] Sensores temp/humedad, umbrales, alertas
-- [ ] Throttling térmico en GPU, consecuencias
+- [x] Sensores temp/humedad, umbrales, alertas
+- [x] Throttling térmico en GPU, consecuencias
 - Auto-test: dibujar flujo de aire de memoria
 
 ### Mié 30 — Cableado cobre y fibra
@@ -51,7 +51,7 @@
 - Auto-test: etiquetar un enlace ficticio completo
 
 ### Jue 1 — Seguridad física y ESD
-- [ ] ESD: pulsera, tapete, empaque antiestático
+- [x] ESD: pulsera, tapete, empaque antiestático
 - [ ] EPO, extinción por gas, bitácora de acceso
 - [ ] SOP/MOP: qué son, cuándo aplican
 - Auto-test: checklist ESD antes de tocar un server
