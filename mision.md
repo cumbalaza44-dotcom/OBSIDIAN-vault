@@ -24,7 +24,8 @@ source: "Mr. Jair — iOS / Telegram"
 
 ### 🚶 DILIGENCIAS (ventana de horario comercial — primero)
 - [ ] 🧰 Reclamar dotación *(confirmar horario de entrega antes de salir)*
-- [ ] 💵 Colsubsidio — trámite líquido barras moto
+- [ ] 💊 Colsubsidio — reclamo de medicamento *(llevar orden médica vigente + documento)*
+- [ ] 🔧 Mantenimiento moto — barras/suspensión *(¿deja la moto en taller? define quién hace la ruta)*
 - [ ] 📺 Fábricato — comprar televisor *(llevar medida del espacio + tope de precio)*
 
 ### 💪 CUERPO
