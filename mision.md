@@ -23,10 +23,12 @@ source: "Mr. Jair — iOS / Telegram"
 > 🎯 Día de diligencias + cierre administrativo. 8 frentes declarados por Jair a las 09:42.
 
 ### 🚶 DILIGENCIAS (ventana de horario comercial — primero)
-- [ ] 🧰 Reclamar dotación *(confirmar horario de entrega antes de salir)*
-- [ ] 💊 Colsubsidio — reclamo de medicamento *(llevar orden médica vigente + documento)*
+- [x] 🧰 Reclamar dotación ✅ 18/12
+- [ ] 💊 Colsubsidio — reclamar medicamento en sede Aranjuez *(orden ya emitida)*
 - [ ] 🔧 Mantenimiento moto — barras/suspensión *(¿deja la moto en taller? define quién hace la ruta)*
 - [ ] 📺 Fábricato — comprar televisor *(llevar medida del espacio + tope de precio)*
+
+> ✅ 18/12 mediodía: dotación recogida · gestión medicamento hecha (orden en mano, falta reclamo en Aranjuez) · detalle a excompañeros enviado (pizzas a domicilio).
 
 ### 💪 CUERPO
 - [ ] 🏋️ Gimnasio
