@@ -17,3 +17,4 @@ entonces no puedo creer que realmente el tiempo pase super rapido hace un par de
 
 eso me recuerda que tambien debo mejorar mucho mi argumentacion y mi criterio 
  y la dedicacion a las cosas que realmente me importan como mis proyectos y esa es una realida mas dura aun ya que yo recuerdo 
+tambien noto resisitencia fisiologica para empezar a hacer cosas nuevas jajaja raro nop ? 
