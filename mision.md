@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `17 Dic 2026 — 01:00 (Rollo auto — Semana 8/8)`
+### Última actualización: `18 Dic 2026 — 01:00 (Rollo auto — Semana 8/8)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
@@ -19,41 +19,40 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Jueves 17/12
-> 🎯 Semana 8 día 4 — Día Cierre arrastres + hábitos.
-
-> Arrastre Mié 16 ([>] no hecho 16/12): 🤖 Ghost Trader — bloque prototipo funcional, 🔬 Prototipo X — decidir sensor o pausar formal, 📢 Nicho Fitness — decisión final, 📚 Lectura diaria, 💊 Creatina.
-
-### 🤖 BUILD
-- [ ] 🤖 Ghost Trader — continuar o pausar formal según avance Mié 16 ([>] no hecha 16/12)
-- [ ] 🔬 Prototipo X — decidir sensor o pausar formal ([>] no hecha 16/12)
-
-### 📢 META ADS
-- [ ] 📢 Nicho Fitness — cierre o archivo definitivo ([>] no hecha 15–16/12 si no cierra) ([>] no hecha 16/12)
-
-### 🌱 HÁBITOS
-- [ ] 📚 Lectura diaria ([>] no hecha 16/12)
-- [ ] 💊 Creatina — racha semana 8 día 4 ([>] no hecha 16/12)
-
----
-
-## 📅 MAÑANA — Viernes 18/12
-
-> Viernes 18/12 — Hogar rápida (SEMANA 8) + arrastres Mié 16.
+## 🔥 HOY — Viernes 18/12
+> 🎯 Semana 8 día 5 — Hogar rápida + arrastres Mié 16. Cierre semana 8.
 
 ### 🏠 HOGAR/ADMIN
 - [ ] 🏠 Hogar rápida: lavar prendas + aceite de coco (≤1h)
 
 ### 🤖 BUILD (arrastres Mié 16)
-- [ ] 🤖 Ghost Trader — bloque prototipo funcional *(movido de ayer)*
-- [ ] 🔬 Prototipo X — decidir sensor o pausar formal *(movido de ayer)*
+- [ ] 🤖 Ghost Trader — bloque prototipo funcional *(movido de ayer)* ([>] no hecha 17/12)
+- [ ] 🔬 Prototipo X — decidir sensor o pausar formal *(movido de ayer)* ([>] no hecha 17/12)
 
 ### 📢 META ADS (arrastres Mié 16)
-- [ ] 📢 Nicho Fitness — decisión final *(movido de ayer)*
+- [ ] 📢 Nicho Fitness — decisión final *(movido de ayer)* ([>] no hecha 17/12)
 
 ### 🌱 HÁBITOS (arrastres Mié 16)
-- [ ] 📚 Lectura diaria *(movido de ayer)*
-- [ ] 💊 Creatina *(movido de ayer)*
+- [ ] 📚 Lectura diaria *(movido de ayer)* ([>] no hecha 17/12)
+- [ ] 💊 Creatina *(movido de ayer)* ([>] no hecha 17/12)
+
+---
+
+## 📅 MAÑANA — Sábado 19/12
+
+> Sábado 19/12 — Arrastes pendientes Viernes 18/12 + semana 8 cierre.
+
+### 🤖 BUILD (arrastres Viernes 18)
+- [ ] 🤖 Ghost Trader — bloque prototipo funcional *(arrastre Viernes 18)*
+- [ ] 🔬 Prototipo X — decidir sensor o pausar formal *(arrastre Viernes 18)*
+
+### 📢 META ADS (arrastres Viernes 18)
+- [ ] 📢 Nicho Fitness — decisión final *(arrastre Viernes 18)*
+
+### 🌱 HÁBITOS (arrastres Viernes 18)
+- [ ] 📚 Lectura diaria *(arrastre Viernes 18)*
+- [ ] 💊 Creatina *(arrastre Viernes 18)*
+- [ ] 🏠 Hogar rápida: lavar prendas + aceite de coco (≤1h) *(arrastre Viernes 18 si no se hace)*
 
 ---
 
@@ -72,11 +71,11 @@ _ (sin registros — arranca 9/12)_
 | # | Prioridad | Día | Proyecto | Estado |
 |---|-----------|-----|----------|--------|
 | 1 | 🧱 FABRICATO — documentar 1 cuarto (solo UNO, resto se archiva) | Lun 14 | Datacenter | ✅ cerrado 15/12 — tarjetas-fabricato.md (211 líneas, fotos + layout) |
-| 2 | 📢 Nicho Fitness — decisión final o se archiva Fase 1 | Mar 15 | Meta Ads | ⏳ |
-| 3 | 🤖 Ghost Trader — bloque prototipo funcional | Mié 16 | Ghost | ⏳ |
-| 4 | 🔬 Prototipo X — decidir sensor o pausar formal | Mié 16 | Prototipo X | ⏳ |
-| 5 | 📚 Lectura ×5 + 💊 Creatina racha | Lun–Vie | Hábitos | ⏳ |
-| 6 | 🏠 Hogar rápida: lavar prendas + aceite de coco (≤1h) | Vie 18 | Hogar | ⏳ |
+| 2 | 📢 Nicho Fitness — decisión final o se archiva Fase 1 | Mar 15 | Meta Ads | 📦 archivada 18/12 — no cerró Lun–Mar, libera carga |
+| 3 | 🤖 Ghost Trader — bloque prototipo funcional | Mié 16 | Ghost | 📦 archivada 18/12 — no cerró Mié, libera carga |
+| 4 | 🔬 Prototipo X — decidir sensor o pausar formal | Mié 16 | Prototipo X | 📦 archivada 18/12 — no cerró Mié, libera carga |
+| 5 | 📚 Lectura ×5 + 💊 Creatina racha | Lun–Vie | Hábitos | 🟡 parcial — Gym Lun/Mar ✅, Lectura/Creatina ⏳ Mié–Jue |
+| 6 | 🏠 Hogar rápida: lavar prendas + aceite de coco (≤1h) | Vie 18 | Hogar | ⏳ pendiente hoy |
 
 > 💡 Patrón: 5 semanas arrastrando CLI/runbooks/nicho/sensor sin cerrar. Semana 8 no suma nada nuevo: 1 DC + 1 decisión + 1 build + hábitos + 1 rápida. CLI intermedio y runbooks otros equipos se archivan salvo que Lun los cierre.
 >
@@ -227,9 +226,9 @@ _ (sin registros — arranca 9/12)_
 
 | Hábito | Frecuencia | Último registro |
 |--------|------------|-----------------|
-| 📚 Lectura diaria | Diario | 21/11 ✅ *([>] no hechas 23–30/11, 1–12/12 — retoma 13/12)* |
-| 💊 Creatina 3-5g | Diario (noche) | ⏸️ pausada 8–25/11 *([>] no retomada 26–30/11, 1–12/12 — retoma 13/12)* |
-| 🏋️ Gym | ✅ retomado | Sesión Lun 14/12 ✅ + Mar 15/12 ✅ (pausado desde Sep — vuelve) |
+| 📚 Lectura diaria | Diario | 21/11 ✅ *([>] no hechas 23–30/11, 1–12/12, 13–17/12 — retoma 18/12)* |
+| 💊 Creatina 3-5g | Diario (noche) | ⏸️ pausada 8–25/11 *([>] no retomada 26–30/11, 1–12/12, 13–17/12 — retoma 18/12)* |
+| 🏋️ Gym | ✅ retomado | Sesión Lun 14/12 ✅ + Mar 15/12 ✅ + Mié 16/12 ⏳ + Jue 17/12 ⏳ + Vie 18/12 ⏳ |
 | 🔬 Prototipo X | ⏸️ pausado | Pausado — prioridad DC |
 
 ### 📊 En Progreso
