@@ -20,7 +20,21 @@ source: "Mr. Jair — iOS / Telegram"
 ---
 
 ## 🔥 HOY — Viernes 18/12
-> 🎯 Semana 8 día 5 — Hogar rápida + arrastres Mié 16. Cierre semana 8.
+> 🎯 Día de diligencias + cierre administrativo. 8 frentes declarados por Jair a las 09:42.
+
+### 🚶 DILIGENCIAS (ventana de horario comercial — primero)
+- [ ] 🧰 Reclamar dotación *(confirmar horario de entrega antes de salir)*
+- [ ] 💵 Colsubsidio — trámite líquido barras moto
+- [ ] 📺 Fábricato — comprar televisor *(llevar medida del espacio + tope de precio)*
+
+### 💪 CUERPO
+- [ ] 🏋️ Gimnasio
+
+### 🧠 CIERRE ADMIN (bloque tarde/noche)
+- [ ] 💰 Presupuesto — actualizar [[Presupuesto y Control Finanzas Personales]]
+- [ ] 🗂️ Notas Fabricato — cerrar los 5 pendientes de [[tarjetas-fabricato]]
+- [ ] 📁 Organizar proyectos — estado 1 línea por proyecto activo
+- [ ] 🗣️ Comunicación/argumentación — 20 min práctica deliberada
 
 ### 🏠 HOGAR/ADMIN
 - [ ] 🏠 Hogar rápida: lavar prendas + aceite de coco (≤1h)
