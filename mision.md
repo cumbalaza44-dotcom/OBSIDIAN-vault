@@ -48,33 +48,32 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 📅 MAÑANA — Sábado 19/12
+## 📅 MAÑANA — Domingo 20/12
 
-> Sábado 19/12 — día completo. Bloque AM: administración y notas técnicas (cabeza fresca). Bloque PM: cuerpo y moto.
+> Domingo 20/12 — Arrastes pendientes Sábado 19/12 + semana 8 cierre.
 
-### 🧠 AM — ADMIN (09:00–12:00)
-- [ ] 💰 Presupuesto — cerrar bolsillo del TV + registrar pizzas y moto
-- [ ] 🗂️ Notas Fabricato — los 5 pendientes de [[tarjetas-fabricato]] (con planos al frente)
-- [ ] 📁 Organizar proyectos — estado 1 línea por proyecto (definir si Ghost v3 manda sobre v2.2)
-- [ ] 🗣️ Comunicación/argumentación — 20 min práctica deliberada
+### 🧠 AM — ADMIN (arrastres Sábado 19)
+- [ ] 💰 Presupuesto — cerrar bolsillo del TV + registrar pizzas y moto *(arrastre Sábado 19)*
+- [ ] 🗂️ Notas Fabricato — los 5 pendientes de [[tarjetas-fabricato]] (con planos al frente) *(arrastre Sábado 19)*
+- [ ] 📁 Organizar proyectos — estado 1 línea por proyecto (definir si Ghost v3 manda sobre v2.2) *(arrastre Sábado 19)*
+- [ ] 🗣️ Comunicación/argumentación — 20 min práctica deliberada *(arrastre Sábado 19)*
 
 ### 🔧 MEDIODÍA — MOTO
-- [ ] 🔧 Mantenimiento moto — barras/suspensión *(arrastre 18/12)*
+- [ ] 🔧 Mantenimiento moto — barras/suspensión *(arrastre Sábado 19)*
 
 ### 💪 CUERPO
-- [ ] 🏋️ Gimnasio *(arrastre 18/12)*
+- [ ] 🏋️ Gimnasio *(arrastre Sábado 19)*
 
-### 🤖 BUILD (arrastres Viernes 18)
-- [ ] 🤖 Ghost Trader — bloque prototipo funcional *(arrastre Viernes 18)*
-- [ ] 🔬 Prototipo X — decidir sensor o pausar formal *(arrastre Viernes 18)*
+### 🤖 BUILD (arrastres Sábado 19)
+- [ ] 🤖 Ghost Trader — bloque prototipo funcional *(arrastre Sábado 19)*
+- [ ] 🔬 Prototipo X — decidir sensor o pausar formal *(arrastre Sábado 19)*
 
-### 📢 META ADS (arrastres Viernes 18)
-- [ ] 📢 Nicho Fitness — decisión final *(arrastre Viernes 18)*
+### 📢 META ADS (arrastres Sábado 19)
+- [ ] 📢 Nicho Fitness — decisión final *(arrastre Sábado 19)*
 
-### 🌱 HÁBITOS (arrastres Viernes 18)
-- [ ] 📚 Lectura diaria *(arrastre Viernes 18)*
-- [ ] 💊 Creatina *(arrastre Viernes 18)*
-- [ ] 🏠 Hogar rápida: lavar prendas + aceite de coco (≤1h) *(arrastre Viernes 18 si no se hace)*
+### 🌱 HÁBITOS (arrastres Sábado 19)
+- [ ] 📚 Lectura diaria *(arrastre Sábado 19)*
+- [ ] 💊 Creatina *(arrastre Sábado 19)*
 
 ---
 
