@@ -19,42 +19,32 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Viernes 18/12
-> 🎯 Día de diligencias + cierre administrativo. 8 frentes declarados por Jair a las 09:42.
+## 🔥 HOY — Sábado 19/12
+> 🎯 Sábado 19/12 — día completo. Bloque AM: administración y notas técnicas (cabeza fresca). Bloque PM: cuerpo y moto.
 
 ### 🚶 DILIGENCIAS (ventana de horario comercial — primero)
-- [x] 🧰 Reclamar dotación ✅ 18/12
-- [x] 💊 Colsubsidio — medicamento reclamado en sede Aranjuez ✅ 18/12 (objetivo 100%)
-- [ ] 💊 **SEGUIMIENTO** — autorización de nuevo ciclo de medicamento *(próximos días — no dejar vencer)*
-- [ ] 🔧 Mantenimiento moto — barras/suspensión *(¿deja la moto en taller? define quién hace la ruta)*
-- [x] 📺 Fábricato — comprar televisor ✅ 18/12 ($1.500.000, en casa)
-
-> ✅ 18/12 mediodía: dotación recogida · gestión medicamento hecha (orden en mano, falta reclamo en Aranjuez) · detalle a excompañeros enviado (pizzas a domicilio).
+- [ ] 💊 **SEGUIMIENTO** — autorización de nuevo ciclo de medicamento *(próximos días — no dejar vencer)* *(movido de ayer)*
+- [ ] 🔧 Mantenimiento moto — barras/suspensión *(arrastre 18/12)* ([>] no hecha 18/12)
 
 ### 💪 CUERPO
-- [>] 🏋️ Gimnasio → *movido a Sábado 19*
+- [ ] 🏋️ Gimnasio *(arrastre 18/12)* ([>] no hecha 18/12)
 
-### 🧠 CIERRE ADMIN → *movido a Sábado 19*
-- [>] 💰 Presupuesto — actualizar [[Presupuesto y Control Finanzas Personales]]
-- [>] 🗂️ Notas Fabricato — cerrar los 5 pendientes de [[tarjetas-fabricato]]
-- [>] 📁 Organizar proyectos — estado 1 línea por proyecto activo
-- [>] 🗣️ Comunicación/argumentación — 20 min práctica deliberada
+### 🧠 AM — ADMIN (09:00–12:00)
+- [>] 💰 Presupuesto — cerrar bolsillo del TV + registrar pizzas y moto *(movido de ayer)*
+- [>] 🗂️ Notas Fabricato — cerrar los 5 pendientes de [[tarjetas-fabricato]] (con planos al frente) *(movido de ayer)*
+- [>] 📁 Organizar proyectos — estado 1 línea por proyecto (definir si Ghost v3 manda sobre v2.2) *(movido de ayer)*
+- [>] 🗣️ Comunicación/argumentación — 20 min práctica deliberada *(movido de ayer)*
 
-> ⚠️ 18/12 cierre: día consumido por el frente de medicamentos. Cerrado: dotación, TV, hogar. Todo lo demás pasa a sábado 19 sin culpa — el día se defendió donde importaba.
+### 🤖 BUILD (arrastres Viernes 18)
+- [ ] 🤖 Ghost Trader — bloque prototipo funcional *(arrastre Viernes 18)* ([>] no hecha 18/12)
+- [ ] 🔬 Prototipo X — decidir sensor o pausar formal *(arrastre Viernes 18)* ([>] no hecha 18/12)
 
-### 🏠 HOGAR/ADMIN
-- [x] 🏠 Hogar rápida: lavar prendas + aceite de coco (≤1h) ✅ 2026-12-18
+### 📢 META ADS (arrastres Viernes 18)
+- [ ] 📢 Nicho Fitness — decisión final *(arrastre Viernes 18)* ([>] no hecha 18/12)
 
-### 🤖 BUILD (arrastres Mié 16)
-- [ ] 🤖 Ghost Trader — bloque prototipo funcional *(movido de ayer)* ([>] no hecha 17/12)
-- [ ] 🔬 Prototipo X — decidir sensor o pausar formal *(movido de ayer)* ([>] no hecha 17/12)
-
-### 📢 META ADS (arrastres Mié 16)
-- [ ] 📢 Nicho Fitness — decisión final *(movido de ayer)* ([>] no hecha 17/12)
-
-### 🌱 HÁBITOS (arrastres Mié 16)
-- [ ] 📚 Lectura diaria *(movido de ayer)* ([>] no hecha 17/12)
-- [ ] 💊 Creatina *(movido de ayer)* ([>] no hecha 17/12)
+### 🌱 HÁBITOS (arrastres Viernes 18)
+- [ ] 📚 Lectura diaria *(arrastre Viernes 18)* ([>] no hecha 18/12)
+- [ ] 💊 Creatina *(arrastre Viernes 18)* ([>] no hecha 18/12)
 
 ---
 
