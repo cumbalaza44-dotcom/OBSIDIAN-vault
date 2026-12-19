@@ -24,7 +24,8 @@ source: "Mr. Jair — iOS / Telegram"
 
 ### 🚶 DILIGENCIAS (ventana de horario comercial — primero)
 - [x] 🧰 Reclamar dotación ✅ 18/12
-- [x] 💊 Colsubsidio — reclamar medicamento en sede Aranjuez *(orden ya emitida)* ✅ 2026-12-18
+- [x] 💊 Colsubsidio — medicamento reclamado en sede Aranjuez ✅ 18/12 (objetivo 100%)
+- [ ] 💊 **SEGUIMIENTO** — autorización de nuevo ciclo de medicamento *(próximos días — no dejar vencer)*
 - [ ] 🔧 Mantenimiento moto — barras/suspensión *(¿deja la moto en taller? define quién hace la ruta)*
 - [x] 📺 Fábricato — comprar televisor ✅ 18/12 ($1.500.000, en casa)
 
