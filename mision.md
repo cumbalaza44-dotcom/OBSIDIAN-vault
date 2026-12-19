@@ -26,7 +26,7 @@ source: "Mr. Jair — iOS / Telegram"
 - [x] 🧰 Reclamar dotación ✅ 18/12
 - [x] 💊 Colsubsidio — reclamar medicamento en sede Aranjuez *(orden ya emitida)* ✅ 2026-12-18
 - [ ] 🔧 Mantenimiento moto — barras/suspensión *(¿deja la moto en taller? define quién hace la ruta)*
-- [x] 📺 Fábricato — comprar televisor *(llevar medida del espacio + tope de precio)* ✅ 2026-12-18
+- [x] 📺 Fábricato — comprar televisor ✅ 18/12 ($1.500.000, en casa)
 
 > ✅ 18/12 mediodía: dotación recogida · gestión medicamento hecha (orden en mano, falta reclamo en Aranjuez) · detalle a excompañeros enviado (pizzas a domicilio).
 

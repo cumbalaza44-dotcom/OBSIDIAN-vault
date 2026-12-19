@@ -25,7 +25,7 @@ _Entretenimiento, salidas, hobbies, suscripciones._
 
 | Item | Costo | Adquirido | Notas |
 |------|-------|-----------|-------|
-| TV 55" TCL 55A400PRO — 4K QD-MiniLED, 144Hz, Google TV (Alkosto) | $2.999.900 | ⏳ 18/12 | Precio verificado 18/12/2026 · retiro en tienda ≤5h gratis · alternativa 50" QLED ~$1.8–2.2M si el tope es menor |
+| TV hogar (modelo económico elegido) | $1.500.000 | ✅ 18/12 | Comprado y en casa. Registrado en presupuesto ciclo Nov–Dic |
 
 ---
 
