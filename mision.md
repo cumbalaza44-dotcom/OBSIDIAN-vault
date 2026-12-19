@@ -31,13 +31,15 @@ source: "Mr. Jair — iOS / Telegram"
 > ✅ 18/12 mediodía: dotación recogida · gestión medicamento hecha (orden en mano, falta reclamo en Aranjuez) · detalle a excompañeros enviado (pizzas a domicilio).
 
 ### 💪 CUERPO
-- [ ] 🏋️ Gimnasio
+- [>] 🏋️ Gimnasio → *movido a Sábado 19*
 
-### 🧠 CIERRE ADMIN (bloque tarde/noche)
-- [ ] 💰 Presupuesto — actualizar [[Presupuesto y Control Finanzas Personales]]
-- [ ] 🗂️ Notas Fabricato — cerrar los 5 pendientes de [[tarjetas-fabricato]]
-- [ ] 📁 Organizar proyectos — estado 1 línea por proyecto activo
-- [ ] 🗣️ Comunicación/argumentación — 20 min práctica deliberada
+### 🧠 CIERRE ADMIN → *movido a Sábado 19*
+- [>] 💰 Presupuesto — actualizar [[Presupuesto y Control Finanzas Personales]]
+- [>] 🗂️ Notas Fabricato — cerrar los 5 pendientes de [[tarjetas-fabricato]]
+- [>] 📁 Organizar proyectos — estado 1 línea por proyecto activo
+- [>] 🗣️ Comunicación/argumentación — 20 min práctica deliberada
+
+> ⚠️ 18/12 cierre: día consumido por el frente de medicamentos. Cerrado: dotación, TV, hogar. Todo lo demás pasa a sábado 19 sin culpa — el día se defendió donde importaba.
 
 ### 🏠 HOGAR/ADMIN
 - [x] 🏠 Hogar rápida: lavar prendas + aceite de coco (≤1h) ✅ 2026-12-18
@@ -57,7 +59,19 @@ source: "Mr. Jair — iOS / Telegram"
 
 ## 📅 MAÑANA — Sábado 19/12
 
-> Sábado 19/12 — Arrastes pendientes Viernes 18/12 + semana 8 cierre.
+> Sábado 19/12 — día completo. Bloque AM: administración y notas técnicas (cabeza fresca). Bloque PM: cuerpo y moto.
+
+### 🧠 AM — ADMIN (09:00–12:00)
+- [ ] 💰 Presupuesto — cerrar bolsillo del TV + registrar pizzas y moto
+- [ ] 🗂️ Notas Fabricato — los 5 pendientes de [[tarjetas-fabricato]] (con planos al frente)
+- [ ] 📁 Organizar proyectos — estado 1 línea por proyecto (definir si Ghost v3 manda sobre v2.2)
+- [ ] 🗣️ Comunicación/argumentación — 20 min práctica deliberada
+
+### 🔧 MEDIODÍA — MOTO
+- [ ] 🔧 Mantenimiento moto — barras/suspensión *(arrastre 18/12)*
+
+### 💪 CUERPO
+- [ ] 🏋️ Gimnasio *(arrastre 18/12)*
 
 ### 🤖 BUILD (arrastres Viernes 18)
 - [ ] 🤖 Ghost Trader — bloque prototipo funcional *(arrastre Viernes 18)*
