@@ -24,9 +24,9 @@ source: "Mr. Jair — iOS / Telegram"
 
 ### 🚶 DILIGENCIAS (ventana de horario comercial — primero)
 - [x] 🧰 Reclamar dotación ✅ 18/12
-- [ ] 💊 Colsubsidio — reclamar medicamento en sede Aranjuez *(orden ya emitida)*
+- [x] 💊 Colsubsidio — reclamar medicamento en sede Aranjuez *(orden ya emitida)* ✅ 2026-12-18
 - [ ] 🔧 Mantenimiento moto — barras/suspensión *(¿deja la moto en taller? define quién hace la ruta)*
-- [ ] 📺 Fábricato — comprar televisor *(llevar medida del espacio + tope de precio)*
+- [x] 📺 Fábricato — comprar televisor *(llevar medida del espacio + tope de precio)* ✅ 2026-12-18
 
 > ✅ 18/12 mediodía: dotación recogida · gestión medicamento hecha (orden en mano, falta reclamo en Aranjuez) · detalle a excompañeros enviado (pizzas a domicilio).
 
@@ -40,7 +40,7 @@ source: "Mr. Jair — iOS / Telegram"
 - [ ] 🗣️ Comunicación/argumentación — 20 min práctica deliberada
 
 ### 🏠 HOGAR/ADMIN
-- [ ] 🏠 Hogar rápida: lavar prendas + aceite de coco (≤1h)
+- [x] 🏠 Hogar rápida: lavar prendas + aceite de coco (≤1h) ✅ 2026-12-18
 
 ### 🤖 BUILD (arrastres Mié 16)
 - [ ] 🤖 Ghost Trader — bloque prototipo funcional *(movido de ayer)* ([>] no hecha 17/12)
