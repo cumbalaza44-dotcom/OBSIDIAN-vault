@@ -23,7 +23,7 @@ source: "Mr. Jair — iOS / Telegram"
 > 🎯 Sábado 19/12 — día completo. Bloque AM: administración y notas técnicas (cabeza fresca). Bloque PM: cuerpo y moto.
 
 ### 🚶 DILIGENCIAS (ventana de horario comercial — primero)
-- [ ] 💊 **SEGUIMIENTO** — autorización de nuevo ciclo de medicamento *(próximos días — no dejar vencer)* *(movido de ayer)*
+- [x] 💊 **SEGUIMIENTO** — autorización de nuevo ciclo de medicamento — cubierto (19/12), reclamo en días siguientes
 - [ ] 🔧 Mantenimiento moto — barras/suspensión *(arrastre 18/12)* ([>] no hecha 18/12)
 
 ### 💪 CUERPO
