@@ -30,7 +30,7 @@ source: "Mr. Jair — iOS / Telegram"
 - [ ] 🏋️ Gimnasio *(arrastre 18/12)* ([>] no hecha 18/12)
 
 ### 🧠 AM — ADMIN (09:00–12:00)
-- [>] 💰 Presupuesto — cerrar bolsillo del TV + registrar pizzas y moto *(movido de ayer)*
+- [ ] 💰 Presupuesto — cerrar bolsillo del TV + registrar pizzas y moto *(movido de ayer)*
 - [>] 🗂️ Notas Fabricato — cerrar los 5 pendientes de [[tarjetas-fabricato]] (con planos al frente) *(movido de ayer)*
 - [>] 📁 Organizar proyectos — estado 1 línea por proyecto (definir si Ghost v3 manda sobre v2.2) *(movido de ayer)*
 - [>] 🗣️ Comunicación/argumentación — 20 min práctica deliberada *(movido de ayer)*
