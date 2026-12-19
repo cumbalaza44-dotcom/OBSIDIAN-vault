@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `18 Dic 2026 — 01:00 (Rollo auto — Semana 8/8)`
+### Última actualización: `19 Dic 2026 — 01:00 (Rollo auto — Semana 8/8)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
