@@ -95,8 +95,8 @@ _ (sin registros — arranca 9/12)_
 | 2 | 📢 Nicho Fitness — decisión final o se archiva Fase 1 | Mar 15 | Meta Ads | 📦 archivada 18/12 — no cerró Lun–Mar, libera carga |
 | 3 | 🤖 Ghost Trader — bloque prototipo funcional | Mié 16 | Ghost | 📦 archivada 18/12 — no cerró Mié, libera carga |
 | 4 | 🔬 Prototipo X — decidir sensor o pausar formal | Mié 16 | Prototipo X | 📦 archivada 18/12 — no cerró Mié, libera carga |
-| 5 | 📚 Lectura ×5 + 💊 Creatina racha | Lun–Vie | Hábitos | 🟡 parcial — Gym Lun/Mar ✅, Lectura/Creatina ⏳ Mié–Jue |
-| 6 | 🏠 Hogar rápida: lavar prendas + aceite de coco (≤1h) | Vie 18 | Hogar | ⏳ pendiente hoy |
+| 5 | 📚 Lectura ×5 + 💊 Creatina racha | Lun–Vie | Hábitos | 🟡 parcial — Gym Lun/Mar ✅, Lectura/Creatina ⏳ Mié–Vie |
+| 6 | 🏠 Hogar rápida: lavar prendas + aceite de coco (≤1h) | Vie 18 | Hogar | ✅ hecha 18/12 |
 
 > 💡 Patrón: 5 semanas arrastrando CLI/runbooks/nicho/sensor sin cerrar. Semana 8 no suma nada nuevo: 1 DC + 1 decisión + 1 build + hábitos + 1 rápida. CLI intermedio y runbooks otros equipos se archivan salvo que Lun los cierre.
 >
