@@ -53,6 +53,12 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
+## 📅 MIÉRCOLES 23/12
+
+- [ ] 📱 SIM Card — gestión y comparación de operadores (prepago, cobertura, velocidad): evaluar Tigo, Claro, Movistar vs. alternativas y elegir la que más convenga
+
+---
+
 ## 🔁 TELEMETRÍA — Patrón del Ser
 
 > Una línea por día. La escribe el End-of-Day (23:55). Fuente: [[Patron del Ser - Base]] §10.
