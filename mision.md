@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `19 Dic 2026 — 01:00 (Rollo auto — Semana 8/8)`
+### Última actualización: `20 Dic 2026 — 01:00 (Rollo auto — Semana 8/8)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
@@ -19,61 +19,37 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Sábado 19/12
-> 🎯 Sábado 19/12 — día completo. Bloque AM: administración y notas técnicas (cabeza fresca). Bloque PM: cuerpo y moto.
+## 🔥 HOY — Domingo 20/12
+> 🎯 Domingo 20/12 — cierre Semana 8. Bloque AM: administración y notas técnicas (cabeza fresca). Bloque PM: cuerpo y moto.
 
-### 🚶 DILIGENCIAS (ventana de horario comercial — primero)
-- [x] 💊 **SEGUIMIENTO** — autorización de nuevo ciclo de medicamento — cubierto (19/12), reclamo en días siguientes
-- [ ] 🔧 Mantenimiento moto — barras/suspensión *(arrastre 18/12)* ([>] no hecha 18/12)
+### 🧠 AM — ADMIN (arrastres Sábado 19)
+- [>] 💰 Presupuesto — cerrar bolsillo del TV + registrar pizzas y moto *(arrastre Sábado 19)*
+- [>] 🗂️ Notas Fabricato — los 5 pendientes de [[tarjetas-fabricato]] (con planos al frente) *(arrastre Sábado 19)*
+- [>] 📁 Organizar proyectos — estado 1 línea por proyecto (definir si Ghost v3 manda sobre v2.2) *(arrastre Sábado 19)*
+- [>] 🗣️ Comunicación/argumentación — 20 min práctica deliberada *(arrastre Sábado 19)*
+
+### 🔧 MEDIODÍA — MOTO
+- [>] 🔧 Mantenimiento moto — barras/suspensión *(arrastre Sábado 19)*
 
 ### 💪 CUERPO
-- [ ] 🏋️ Gimnasio *(arrastre 18/12)* ([>] no hecha 18/12)
+- [>] 🏋️ Gimnasio *(arrastre Sábado 19)*
 
-### 🧠 AM — ADMIN (09:00–12:00)
-- [ ] 💰 Presupuesto — cerrar bolsillo del TV + registrar pizzas y moto *(movido de ayer)*
-- [>] 🗂️ Notas Fabricato — cerrar los 5 pendientes de [[tarjetas-fabricato]] (con planos al frente) *(movido de ayer)*
-- [>] 📁 Organizar proyectos — estado 1 línea por proyecto (definir si Ghost v3 manda sobre v2.2) *(movido de ayer)*
-- [>] 🗣️ Comunicación/argumentación — 20 min práctica deliberada *(movido de ayer)*
+### 🤖 BUILD (arrastres Sábado 19)
+- [>] 🤖 Ghost Trader — bloque prototipo funcional *(arrastre Sábado 19)*
+- [>] 🔬 Prototipo X — decidir sensor o pausar formal *(arrastre Sábado 19)*
 
-### 🤖 BUILD (arrastres Viernes 18)
-- [ ] 🤖 Ghost Trader — bloque prototipo funcional *(arrastre Viernes 18)* ([>] no hecha 18/12)
-- [ ] 🔬 Prototipo X — decidir sensor o pausar formal *(arrastre Viernes 18)* ([>] no hecha 18/12)
+### 📢 META ADS (arrastres Sábado 19)
+- [>] 📢 Nicho Fitness — decisión final *(arrastre Sábado 19)*
 
-### 📢 META ADS (arrastres Viernes 18)
-- [ ] 📢 Nicho Fitness — decisión final *(arrastre Viernes 18)* ([>] no hecha 18/12)
-
-### 🌱 HÁBITOS (arrastres Viernes 18)
-- [ ] 📚 Lectura diaria *(arrastre Viernes 18)* ([>] no hecha 18/12)
-- [ ] 💊 Creatina *(arrastre Viernes 18)* ([>] no hecha 18/12)
+### 🌱 HÁBITOS (arrastres Sábado 19)
+- [>] 📚 Lectura diaria *(arrastre Sábado 19)*
+- [>] 💊 Creatina *(arrastre Sábado 19)
 
 ---
 
-## 📅 MAÑANA — Domingo 20/12
+## 📅 MAÑANA — Lunes 21/12
 
-> Domingo 20/12 — Arrastes pendientes Sábado 19/12 + semana 8 cierre.
-
-### 🧠 AM — ADMIN (arrastres Sábado 19)
-- [ ] 💰 Presupuesto — cerrar bolsillo del TV + registrar pizzas y moto *(arrastre Sábado 19)*
-- [ ] 🗂️ Notas Fabricato — los 5 pendientes de [[tarjetas-fabricato]] (con planos al frente) *(arrastre Sábado 19)*
-- [ ] 📁 Organizar proyectos — estado 1 línea por proyecto (definir si Ghost v3 manda sobre v2.2) *(arrastre Sábado 19)*
-- [ ] 🗣️ Comunicación/argumentación — 20 min práctica deliberada *(arrastre Sábado 19)*
-
-### 🔧 MEDIODÍA — MOTO
-- [ ] 🔧 Mantenimiento moto — barras/suspensión *(arrastre Sábado 19)*
-
-### 💪 CUERPO
-- [ ] 🏋️ Gimnasio *(arrastre Sábado 19)*
-
-### 🤖 BUILD (arrastres Sábado 19)
-- [ ] 🤖 Ghost Trader — bloque prototipo funcional *(arrastre Sábado 19)*
-- [ ] 🔬 Prototipo X — decidir sensor o pausar formal *(arrastre Sábado 19)*
-
-### 📢 META ADS (arrastres Sábado 19)
-- [ ] 📢 Nicho Fitness — decisión final *(arrastre Sábado 19)*
-
-### 🌱 HÁBITOS (arrastres Sábado 19)
-- [ ] 📚 Lectura diaria *(arrastre Sábado 19)*
-- [ ] 💊 Creatina *(arrastre Sábado 19)*
+> Lunes 21/12 — Semana 9: prioridad del día + arrastres pendientes (se definen al cierre de hoy).
 
 ---
 
