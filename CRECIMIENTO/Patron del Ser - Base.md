@@ -191,37 +191,59 @@ Repetido a diario, en 3 meses pone un paso adelante. El que ve lo obvio que otro
 - *Antídoto:* P4 (mente en blanco en sala) y P5 (menú completo antes de actuar). La estructura de 3 frases sustituye al bucle previo.
 - *Progresión:* semana 1 saludar → semana 2 una frase en reunión → semana 3 hablarle a alguien nuevo sin guion. Pequeño → mediano → grande, nunca al revés.
 
-### VEO → QUE → HAGO — el operador propio de atención (instalado 20/12)
+### VEO → QUE → SUELTO — el operador de 3 tiempos, de dentro hacia afuera (v2, 20/12)
 
-> Nace de la ARGUMENTACIÓN de arriba, pero llevada hacia adentro: ya no es frases para decir en sala, es el asignador de atención propio. **No es componente nuevo** (R3): es el ciclo de 3 tiempos comprimido en una frase — VEO = UMBRAL, QUE = lectura de CRITERIO, HAGO = GESTO ÚNICO. Genealogía: CÓMO/PARA QUÉ/POR QUÉ → +QUÉ (18/11) → fusiones 3 tiempos (19/11) → CRITERIO/ARGUMENTACIÓN (07/12) → este operador (20/12).
+> v2 del operador. v1 cerraba en la cabeza ("hago"); v2 cierra en el mundo ("suelto": digo o hago). Mismo ciclo de 3 tiempos (UMBRAL → GESTO ÚNICO → INTEGRAR), con el **canal de salida abierto**: radar fuerte + transmisión fuerte. No es componente nuevo (R3). Genealogía: CÓMO/PARA QUÉ/POR QUÉ → +QUÉ (18/11) → fusiones 3 tiempos (19/11) → CRITERIO/ARGUMENTACIÓN (07/12) → VEO→QUE→HAGO (20/12) → VEO→QUE→SUELTO (20/12).
 
-1. **VEO — dato con borde, no contemplación (≤6 s).** Observar = producir un dato nombrable; contemplar = mirar sin nombrar. Test: ¿un técnico frío señalaría lo mismo? Si no hay sustantivo → estás contemplando. *Ej:* no "observo la situación" sino "veo que el switch del rack 3 no levanta".
-2. **QUE — la lectura: comparo contra lo normal y extraigo la dependencia (1 frase).** "Esto me dice que…" — ¿qué depende de qué? ¿cuál es el punto por mejorar? Regla dura: el QUE debe **cambiar algo** (una dependencia, una mejora, una decisión). Si no cambia nada que ya sabías → fue comentario, no criterio.
-3. **HAGO — efecto tangible con acción barata (≤2 min o siguiente paso con el cuerpo).** Sin HAGO, VEO+QUE es P5 con vocabulario de observación. R-C4: ≥1 efecto tangible al día.
+**1. VEO — tres lentes en una sola mirada (≤6 s).**
+- **Mundo:** un dato con borde — lo que HAY, no lo que creo. *"Veo que el switch del rack 3 no levanta."*
+- **Otro:** ¿hacia dónde apunta? — su para qué: qué busca, qué le importa, qué le falta. *"Veo que lleva 10 min mirando el mismo tablero."*
+- **Yo:** ¿qué corre en mí? — bucle, prisa, miedo, cansancio. Solo dato, sin juicio. *"Veo que estoy a punto de darle vueltas al mensaje."*
+Test: ¿un técnico frío señalaría lo mismo? Si no hay sustantivo → contemplación, no VEO.
 
-**Las 3 escalas — cada una con su ventana:**
+**2. QUE — la lectura que cambia algo (1 frase).**
+- "Esto me dice que…" — ¿qué depende de qué? ¿cuál es el punto a mejorar? ¿qué quiere el otro?
+- Regla dura: el QUE debe **cambiar algo** (una dependencia, una mejora, una decisión). Si no cambia nada que ya sabías → comentario, no criterio.
+- **Es también la primera mitad de tu frase:** lo que lees es lo que vas a decir.
 
-| Escala | Ejemplo | Ventana | HAGO |
-|--------|---------|---------|------|
-| **VEO en vivo** (el mundo) | rack, mensaje, precio | UMBRAL, segundos | inmediato, acción barata |
-| **VEO de sistema** (dependencias/mejoras) | "X depende de Y, Y es el punto a mejorar" | mirador/bifurcación — **nunca en medio del vuelo** | UN objeto con fecha, no una intención |
-| **VEO de patrón** (a mí mismo) | "me atrapó el bucle otra vez" | INTEGRAR, ventana de cierre, con datos de acción propia (R-C3) | ajuste para mañana |
+**3. SUELTO — lo que sale del cuerpo (≤2 min).** Dos canales; al menos uno obligatorio:
+- **DIGO:** una frase, una pregunta o una propuesta. La pregunta es el gesto más barato y el que más despierta: *"¿qué es esto?"*, *"¿cómo funciona?"*, *"¿hacia dónde va?"*. En sala: las 3 frases — *"Veo que… / Esto me dice que… / Propongo…"*.
+- **HAGO:** un movimiento con efecto tangible (R-C4).
+- **Regla de oro:** si no salió del cuerpo, no hubo loop. Lo que no se dice, no existe; lo que no se hace, no pasó.
+
+**Disparadores — cuándo corre (4):**
+1. **Entrar a un lugar** → ancla 30 s: 3 respiraciones, 5 cosas que ves, 1 pregunta: *"¿qué hay aquí que ayer no estaba?"*
+2. **Ver algo raro/distinto** → VEO en vivo, SUELTO inmediato.
+3. **Alguien habla o hay silencio** → tu primera frase ya está escrita: es tu VEO. Dilo.
+4. **Cierre del día** → VEO de patrón: ¿qué vi, qué dije, qué hice?
+
+**Ritmo — 3 escalas:**
+
+| Escala | Cuándo | Qué produce |
+|--------|--------|-------------|
+| Micro (segundos) | en vivo | 1 dato → 1 frase o 1 movimiento |
+| Turno (arranque) | antes de entrar | 1 pregunta de observación |
+| Día (cierre) | 23:55 | `Vi: … | Dije: … | Hice: …` |
 
 **Tabla if-then:**
 
-- Si llevo >6 s mirando sin nombrar → estás contemplando → nombro el objeto más cercano o acciono barato.
+- Si llevo >6 s mirando sin nombrar → contemplando → nombro o pregunto.
 - Si el QUE suena a opinión sin dato → vuelvo al VEO: ¿qué HAY exactamente?
-- Si veo y leo pero no hago → el VEO fue espectáculo: 1 efecto tangible ahora o no cuenta.
+- Si veo y leo pero no suelto → el VEO fue espectáculo → 1 frase o 1 movimiento ahora.
+- Si no sé qué decir → pregunto lo que veo: *"¿qué es esto?"* — la pregunta es SUELTO válido.
+- Si estoy en grupo y me quedo callado → 1 frase con la estructura de 3.
 - Si veo solo afuera → VEO de patrón en el cierre: ¿qué vi de mí hoy?
 
-**Sobre la atención:** el que sabe a qué darle atención dirige su realidad. El VEO es quien decide **a qué apuntar**; el QUE le da significado; el HAGO lo convierte en efecto. Atención sin VEO se dispersa; VEO sin HAGO se evapora; QUE sin dato es opinión.
+**Lo que entrena (el 1000x):** no más componentes — el **canal de salida**. v1 cerraba en la cabeza; v2 cierra en el mundo. Cada loop deja rastro: 1 Vi + 1 Dije + 1 Hice. 30 días = 30 miradas, 30 frases, 30 movimientos — criterio propio que nadie te puede quitar. El que nombra primero, dirige.
 
-**Telemetría:** campo **Vi:** ampliado → `Vi: dato → lectura → efecto`.
+**Sobre la atención:** el que sabe a qué darle atención dirige su realidad. El VEO decide a qué apuntar (mundo, otro, yo); el QUE le da significado; el SUELTO lo convierte en voz y en efecto. Atención sin VEO se dispersa; VEO sin SUELTO se evapora; QUE sin dato es opinión.
+
+**Telemetría:** `Vi: dato → lectura | Dije: _ | Hice: _`.
 
 ## 10. Medición y telemetría
 
 - **Casa del registro:** sección `## 🔁 TELEMETRÍA` en `mision.md`. La escribe el **End-of-Day (23:55)**, automática. Una línea por día:
-  `DD/MM — nombrado: P_ | frase: sí/no | seg: _ | contacto: sí/no | efecto: _ | Vi: _`
+  `DD/MM — nombrado: P_ | frase: sí/no | seg: _ | contacto: sí/no | efecto: _ | Vi: _ | Dije: _ | Hice: _`
 - **Indicador duro:** 2 días seguidos sin telemetría = P1 corriendo sin frenar.
 - **Métrica del pilar HACER:** ≥1 efecto tangible diario (R-C4).
 - **Reevaluación de 15 ítems:** **vencida** el 16-nov-2026, sin ejecutar. Se corre al cierre de la semana 7 con la telemetría acumulada; no se reprograma sin fecha concreta.
