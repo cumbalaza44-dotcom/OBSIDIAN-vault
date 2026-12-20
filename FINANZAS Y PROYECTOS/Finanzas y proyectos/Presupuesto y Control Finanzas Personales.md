@@ -14,10 +14,10 @@ tags: [finanzas, presupuesto, bolsillos]
 ## ⚡ Estado hoy — 20/12 (ciclo 25 Nov–25 Dic, faltan 5 días)
 
 - **Ingreso base:** $3.300.000 (+ ingreso extra 11/12: monto por confirmar)
-- **Gastado:** $3.775.400 → **114% del ingreso** · sobregiro $475.400 (lo explica el TV $1.500.000)
-- **Sin TV:** $2.275.400 (69% del ingreso)
+- **Gastado:** $2.275.400 → **69% del ingreso** · disponible $1.024.600
 - **🔴 Bolsillos pasados:** Variables $680.900 / $200.000 (340%)
-- **Pendiente:** asignar bolsillo al TV · registrar pizzas y moto · cruce vs saldo real
+- **Fuera del presupuesto:** TV hogar $1.500.000 (18/12) — pagado por tercero para beneficio del hogar, no se registra aquí
+- **Pendiente:** registrar pizzas y moto · cruce vs saldo real
 
 ---
 
@@ -55,8 +55,7 @@ tags: [finanzas, presupuesto, bolsillos]
 | Buffer hogar | $65.000 | $0 | $65.000 | 0% | 🟢 |
 | Formación | $50.000 | $0 | $50.000 | 0% | 🟢 |
 | **Subtotal crecimiento** | **$1.375.000** | **$1.310.900** | **$64.100** | **95%** | 🟡 |
-| ⚠️ TV (sin bolsillo) | — | $1.500.000 | — | — | ⚠️ |
-| **TOTAL** | **$3.300.000** | **$3.775.400** | **−$475.400** | **114%** | 🔴 |
+| **TOTAL** | **$3.300.000** | **$2.275.400** | **$1.024.600** | **69%** | 🟢 |
 
 ---
 
@@ -95,9 +94,10 @@ tags: [finanzas, presupuesto, bolsillos]
 | 09/12 | OpenRouter modelos IA | Hetzner + OpenRouter | $21.000 |
 | 09/12 | Comida calle | Variables | $21.000 |
 | 09/12 | Casco nuevo (reposición) | Colchón $315.000 + Semillas $315.000 | $630.000 |
-| 18/12 | TV hogar | ⚠️ sin bolsillo | $1.500.000 |
 
-**Total del ciclo: $3.775.400** (Nov 25–30: $1.051.400 · Dic 1–18: $2.724.000)
+**Total del ciclo: $2.275.400** (Nov 25–30: $1.051.400 · Dic 1–18: $1.224.000)
+
+> ⚠️ **Excluido:** TV hogar $1.500.000 (18/12) — compra pagada por un tercero para beneficio común de la casa; no es plata de Mr. Jair y no entra en este presupuesto.
 
 ---
 
@@ -134,6 +134,7 @@ tags: [finanzas, presupuesto, bolsillos]
 8. **Turnos rotativos:** 100% a Semillas hasta promediar 3 meses.
 9. **Deuda:** solo cuota $450.000/mes hasta completar colchón; luego evaluar abono extra con extracto.
 10. **Método:** sobres el día 25. Semillas primero; lo no separado no existe para gastar.
+11. **Fuera de presupuesto:** gastos pagados por terceros para beneficio del hogar (ej. TV $1.500.000 del 18/12) no se registran ni cuentan en el ciclo.
 
 ---
 
@@ -165,7 +166,6 @@ tags: [finanzas, presupuesto, bolsillos]
 
 ## ⏭️ Pendientes
 
-- [ ] Asignar bolsillo al TV ($1.500.000) — hoy figura sin bolsillo y por eso el total pasa al ingreso
 - [ ] Registrar pizzas y moto (gastos 18–20/12) y confirmar monto/destino del ingreso extra 11/12
 - [ ] Confirmar cuotas restantes de la deuda + tasa
 - [ ] Primer promedio de turnos rotativos (cuando lleguen)
