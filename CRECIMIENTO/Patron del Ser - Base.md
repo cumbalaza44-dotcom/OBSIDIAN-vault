@@ -191,6 +191,33 @@ Repetido a diario, en 3 meses pone un paso adelante. El que ve lo obvio que otro
 - *Antídoto:* P4 (mente en blanco en sala) y P5 (menú completo antes de actuar). La estructura de 3 frases sustituye al bucle previo.
 - *Progresión:* semana 1 saludar → semana 2 una frase en reunión → semana 3 hablarle a alguien nuevo sin guion. Pequeño → mediano → grande, nunca al revés.
 
+### VEO → QUE → HAGO — el operador propio de atención (instalado 20/12)
+
+> Nace de la ARGUMENTACIÓN de arriba, pero llevada hacia adentro: ya no es frases para decir en sala, es el asignador de atención propio. **No es componente nuevo** (R3): es el ciclo de 3 tiempos comprimido en una frase — VEO = UMBRAL, QUE = lectura de CRITERIO, HAGO = GESTO ÚNICO. Genealogía: CÓMO/PARA QUÉ/POR QUÉ → +QUÉ (18/11) → fusiones 3 tiempos (19/11) → CRITERIO/ARGUMENTACIÓN (07/12) → este operador (20/12).
+
+1. **VEO — dato con borde, no contemplación (≤6 s).** Observar = producir un dato nombrable; contemplar = mirar sin nombrar. Test: ¿un técnico frío señalaría lo mismo? Si no hay sustantivo → estás contemplando. *Ej:* no "observo la situación" sino "veo que el switch del rack 3 no levanta".
+2. **QUE — la lectura: comparo contra lo normal y extraigo la dependencia (1 frase).** "Esto me dice que…" — ¿qué depende de qué? ¿cuál es el punto por mejorar? Regla dura: el QUE debe **cambiar algo** (una dependencia, una mejora, una decisión). Si no cambia nada que ya sabías → fue comentario, no criterio.
+3. **HAGO — efecto tangible con acción barata (≤2 min o siguiente paso con el cuerpo).** Sin HAGO, VEO+QUE es P5 con vocabulario de observación. R-C4: ≥1 efecto tangible al día.
+
+**Las 3 escalas — cada una con su ventana:**
+
+| Escala | Ejemplo | Ventana | HAGO |
+|--------|---------|---------|------|
+| **VEO en vivo** (el mundo) | rack, mensaje, precio | UMBRAL, segundos | inmediato, acción barata |
+| **VEO de sistema** (dependencias/mejoras) | "X depende de Y, Y es el punto a mejorar" | mirador/bifurcación — **nunca en medio del vuelo** | UN objeto con fecha, no una intención |
+| **VEO de patrón** (a mí mismo) | "me atrapó el bucle otra vez" | INTEGRAR, ventana de cierre, con datos de acción propia (R-C3) | ajuste para mañana |
+
+**Tabla if-then:**
+
+- Si llevo >6 s mirando sin nombrar → estás contemplando → nombro el objeto más cercano o acciono barato.
+- Si el QUE suena a opinión sin dato → vuelvo al VEO: ¿qué HAY exactamente?
+- Si veo y leo pero no hago → el VEO fue espectáculo: 1 efecto tangible ahora o no cuenta.
+- Si veo solo afuera → VEO de patrón en el cierre: ¿qué vi de mí hoy?
+
+**Sobre la atención:** el que sabe a qué darle atención dirige su realidad. El VEO es quien decide **a qué apuntar**; el QUE le da significado; el HAGO lo convierte en efecto. Atención sin VEO se dispersa; VEO sin HAGO se evapora; QUE sin dato es opinión.
+
+**Telemetría:** campo **Vi:** ampliado → `Vi: dato → lectura → efecto`.
+
 ## 10. Medición y telemetría
 
 - **Casa del registro:** sección `## 🔁 TELEMETRÍA` en `mision.md`. La escribe el **End-of-Day (23:55)**, automática. Una línea por día:
