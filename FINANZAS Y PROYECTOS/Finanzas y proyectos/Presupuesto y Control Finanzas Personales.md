@@ -106,25 +106,25 @@ tags: [finanzas, presupuesto, bolsillos]
 1. **Reporte:** fecha + concepto + monto (+ categoría si la sabe) → se anota el mismo día en la tabla del ciclo. Todo gasto con dinero real queda registrado; lo no registrado no existe para el cruce.
 2. **Mapa categoría → bolsillo** (fijo, no se improvisa):
 
-| Si el gasto es… | Va al bolsillo |
-|---|---|
-| Arriendo mensual | Arriendo |
-| Mercado, carnes, pollo, comida casa | Alimentación |
-| Comida calle, antojos, salidas, Spotify, gaseosa, postre | Variables |
-| Agua, luz, gas, internet, 4x1000, banco | Servicios |
-| Gasolina, mantenimiento moto, repuestos, casco, aceite | Variables |
-| Cuota deuda madre, cuota moto, préstamo | Deuda |
-| Mensualidad gym, suplementos | Gym |
-| Recarga, plan móvil | Móvil |
-| VPS, APIs, dominios, IA | Hetzner + OpenRouter |
-| Corte, barba | Barbería |
-| Aporte mensual seguridad | Colchón |
-| Capital trading, ads, negocio, herramientas productivas | Semillas |
-| Curso, libro, certificación, examen | Formación |
-| Ajuste hogar nuevo (2–3 meses) | Buffer hogar |
-| Préstamo a tercero / gasto por otro | Variables + nota `préstamo — retorno esperado DD/MM` |
-| Ducha, cable, imprevisto casa | Variables |
-| Duda → Variables + nota, se reclasifica en conciliación dominical | |
+| Si el gasto es…                                                   | Va al bolsillo                                       |
+| ----------------------------------------------------------------- | ---------------------------------------------------- |
+| Arriendo mensual                                                  | Arriendo                                             |
+| Mercado, carnes, pollo, comida casa                               | Alimentación                                         |
+| Comida calle, antojos, salidas, Spotify, gaseosa, postre          | Variables                                            |
+| Agua, luz, gas, internet, 4x1000, banco                           | Servicios                                            |
+| Gasolina, mantenimiento moto, repuestos, casco, aceite            | Variables                                            |
+| Cuota deuda madre, cuota moto,                                    | Deuda                                                |
+| Mensualidad gym, suplementos                                      | Gym                                                  |
+| Recarga, plan móvil                                               | Móvil                                                |
+| VPS, APIs, dominios, IA                                           | Hetzner + OpenRouter                                 |
+| Corte, barba                                                      | Barbería                                             |
+| Aporte mensual seguridad                                          | Colchón                                              |
+| Capital trading, ads, negocio, herramientas productivas           | Semillas                                             |
+| Curso, libro, certificación, examen                               | Formación                                            |
+| Ajuste hogar nuevo (2–3 meses)                                    | Buffer hogar                                         |
+| Préstamo a tercero / gasto por otro                               | Variables + nota `préstamo — retorno esperado DD/MM` |
+| Ducha, cable, imprevisto casa                                     | Variables                                            |
+| Duda → Variables + nota, se reclasifica en conciliación dominical |                                                      |
 
 3. **Descuento automático por gasto:** sumar a Gastado → restar de Disponible → recalcular % → actualizar semáforo → actualizar total. Disponible ≤ $0 = 🔴 y aviso inmediato.
 4. **Prohibiciones:** no mover plata entre bolsillos sin orden explícita · Semillas y Colchón nunca financian Variables · Variables agotado = no más variables hasta el 25 (salvo orden con bolsillo origen) · no borrar filas de ciclos cerrados (corrección = fila nueva `ajuste +/−`).
