@@ -162,19 +162,19 @@
 
 ## 📅 Dic 2026
 
-| Fecha | Concepto           | Categoría | Monto    |
-| ----- | ------------------ | --------- | -------- |
-| 01/12 | casco seguridad    | variables | 40.000   |
-| 01/12 | comida calle       | variables | 17.000   |
-| 02/12 | comida calle       | variables | 6.000    |
-| 03/12 | barberia           | barberia  | 22.000   |
-| 03/12 | Mantenimiento moto | Variables | $100.000 |
-| 03/12 | Comida calle       | Variables | $67.000  |
-| 04/12 | mercado            | mercado   | $300.000 |
-| 09/12 | OpenRouter modelos IA | Hetzner+OpenRouter | $21.000 |
-| 09/12 | comida calle       | variables | 21.000   |
-| 09/12 | casco nuevo (reposición, pérdida anterior) | Colchón $315k + Semillas $315k | $630.000 |
-| 18/12 | Televisor hogar (compra completada) | **por definir bolsillo** | $1.500.000 |
+| Fecha | Concepto                                   | Categoría                      | Monto      |
+| ----- | ------------------------------------------ | ------------------------------ | ---------- |
+| 01/12 | casco seguridad                            | variables                      | 40.000     |
+| 01/12 | comida calle                               | variables                      | 17.000     |
+| 02/12 | comida calle                               | variables                      | 6.000      |
+| 03/12 | barberia                                   | barberia                       | 22.000     |
+| 03/12 | Mantenimiento moto                         | Variables                      | $100.000   |
+| 03/12 | Comida calle                               | Variables                      | $67.000    |
+| 04/12 | mercado                                    | mercado                        | $300.000   |
+| 09/12 | OpenRouter modelos IA                      | Hetzner+OpenRouter             | $21.000    |
+| 09/12 | comida calle                               | variables                      | 21.000     |
+| 09/12 | casco nuevo (reposición, pérdida anterior) | Colchón $315k + Semillas $315k | $630.000   |
+
 
 **Gastado fijos Dic:** $21.000 / $1.925.000
 **Colchón:** $315.000 / $400.000 🔴 | **Semillas:** $315.000 / $660.000 🔴 | **Variables:** $251.000 / $250.000 🔴 | **Buffer:** $0 / $125.000 | **Barbería:** $22.000 | **Mercado/Alimentación:** $300.000
