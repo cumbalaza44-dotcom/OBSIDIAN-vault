@@ -42,7 +42,7 @@ tags: [finanzas, presupuesto, bolsillos]
 | 11/12 | Prima laboral | $1.390.000 |
 | | **Total** | **$4.690.000** |
 
-**Aplicación de la prima (dictado 20/12):** cubrió los sobregiros de Variables y Servicios ($1.060.000); el resto quedó así — **$830.000 en cuenta** y **$50.000 gym · $50.000 formación · $50.000 hetzner** en bolsillos; el resto de bolsillos vacíos.
+**Cierre del dictado 20/12:** ingresos $4.690.000 − gastos $3.710.000 = **$980.000**. La prima ($1.390.000) absorbe los sobregiros de Variables y Servicios ($1.060.000). Queda: **$830.000 en cuenta** + **$50.000 gym · $50.000 formación · $50.000 hetzner** en bolsillos; el resto de bolsillos vacíos según Mr. Jair.
 
 ---
 
@@ -119,7 +119,7 @@ tags: [finanzas, presupuesto, bolsillos]
 | 12/12 | Preservativos | Variables | $12.000 |
 | 12/12 | Comida panadería | Variables | $12.000 |
 | 12/12 | Buñuelos | Variables | $10.000 |
-| 12/12 | Gimnasio | Gym | $80.000 ⚠️ |
+| 12/12 | Gimnasio | Gym | $80.000 |
 | 13/12 | Repuesto cauchos de campana | Variables | $24.000 |
 | 13/12 | Kit de rastra moto (sin montar) | Variables | $120.000 |
 | 15/12 | Mano de obra mecánico (cauchos campana + vainera) | Variables | $40.000 |
@@ -140,7 +140,7 @@ tags: [finanzas, presupuesto, bolsillos]
 
 **Total del ciclo: $3.710.000** (Nov 25–30: $1.051.400 · Dic 1–20: $2.658.600)
 
-> ⚠️ **Inferidos** (no dictados; deducidos del cierre de saldos): Gimnasio $80.000 (para que quede $50.000 en el bolsillo de $130.000) e Internet hogar $55.400 (para que el saldo cuadre en $980.000).
+> ⚠️ **Inferido** (no dictado; deducido del cierre de saldos): Internet hogar $55.400 — es la única cifra que hace cuadrar el saldo de $980.000.
 > ⚠️ **Excluido:** TV hogar $1.500.000 (18/12) — compra pagada por un tercero para beneficio común de la casa; no es plata de Mr. Jair y no entra en este presupuesto.
 
 ---
@@ -211,8 +211,9 @@ tags: [finanzas, presupuesto, bolsillos]
 
 ## ⏭️ Pendientes
 
-- [ ] Confirmar inferidos: gym $80.000 · internet hogar $55.400
+- [ ] Confirmar inferido: internet hogar $55.400 (10/12)
 - [ ] Confirmar descuadres del dictado: Hetzner ($50.000 dicho vs $27.000 libro) · Barbería ($50.000 dicho vs $47.000 libro)
+- [ ] Confirmar: el libro deja nominalmente $345.000 en Semillas, $85.000 en Colchón y $65.000 en Buffer, pero el dictado dice que el resto de bolsillos quedó vacío — definir si se gastaron o quedaron apartados
 - [ ] Confirmar cuotas restantes de la deuda + tasa
 - [ ] Primer promedio de turnos rotativos (cuando lleguen)
 - [ ] Abrir contador de avance de las metas: 300M acumulado · Cámara
