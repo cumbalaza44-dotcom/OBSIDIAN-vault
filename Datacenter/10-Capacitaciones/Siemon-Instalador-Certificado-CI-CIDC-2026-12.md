@@ -80,6 +80,14 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 - **Water Cooled** — *Thermal Conduction Modules* (TCM): placa fría/líquido conductor montada directamente sobre el chip.
 - Relación con la diapositiva anterior: a 132 kW/bastidor ya se justifica agua; a 303–819 kW el aire no alcanza. `[? conexión hecha por mí]`
 
+#### Liquid cooling server `[V: diapositiva 8, día 1]`
+
+![[fotos/dia1-04-liquid-cooling-server.png]]
+
+- **85–90% del calor se elimina con enfriamiento por agua**; el resto se maneja con aire acondicionado estándar de la sala de IT. `[V: diapositiva]`
+- Temperaturas de entrada permitidas para el agua: **hasta 45 °C (113 °F)**. A esa temperatura, en muchos casos el agua se enfría con aire ambiente y/o agua fría (chilled water) **sin necesidad de intercambiador de calor**. `[V: diapositiva]`
+- Lo que se ve en la foto: bandeja de servidor con bloques fríos (cold plates) y tubería de agua/manifold sobre los componentes.
+
 ### Notas sueltas / preguntas al instructor
 - **Fibra externa en zona interna: máximo 15 m** `[? dato dictado en clase — falta contexto: ¿aplica a AOC/DAC activos, jumpers o fibra troncal dentro del cuarto?]`
   - Texto literal del apunte: "tengo datos de fibra externa máximo 15 mts en zona interna". Por ampliar con el instructor.
