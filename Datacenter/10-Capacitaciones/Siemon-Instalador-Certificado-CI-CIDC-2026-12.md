@@ -245,12 +245,12 @@ Fuente: *NVIDIA Interconnect Cabling Requirements for InfiniBand NDR/XDR and 400
 
 **Ejemplo de presupuesto** `[cálculo propio sobre los datos de la lámina]`:
 
-| Canal | Fibra | 2 pares ULL | Total | Margen sobre 2 dB |
-|---|---|---|---|---|
-| MPO MM 50 m (3 dB/km) | 0.15 dB | 0.60 dB | **0.75 dB** | 1.25 dB |
-| MPO SM 500 m (0.4 dB/km) | 0.20 dB | 0.60 dB | **0.80 dB** | 1.20 dB |
-| LC SM 2 km (0.4 dB/km) | 0.80 dB | 0.40 dB | **1.20 dB** | 0.80 dB |
-| LC SM 2 km con LC estándar (0.60 dB) | 0.80 dB | 1.20 dB | **2.00 dB** | 0.00 dB ← sin margen |
+| Canal                                | Fibra   | 2 pares ULL | Total       | Margen sobre 2 dB    |
+| ------------------------------------ | ------- | ----------- | ----------- | -------------------- |
+| MPO MM 50 m (3 dB/km)                | 0.15 dB | 0.60 dB     | **0.75 dB** | 1.25 dB              |
+| MPO SM 500 m (0.4 dB/km)             | 0.20 dB | 0.60 dB     | **0.80 dB** | 1.20 dB              |
+| LC SM 2 km (0.4 dB/km)               | 0.80 dB | 0.40 dB     | **1.20 dB** | 0.80 dB              |
+| LC SM 2 km con LC estándar (0.60 dB) | 0.80 dB | 1.20 dB     | **2.00 dB** | 0.00 dB ← sin margen |
 
 - Lectura: con **ULL** hay margen de sobra (0.8–1.25 dB), y con componentes estándar en LC a 2 km se **consume todo el presupuesto** (2.00 dB). Cada panel extra (par mated) o cada conector standard se come el margen → por eso NVIDIA exige ≤2 pares mated y por eso ULL no es opcional en IA.
 
