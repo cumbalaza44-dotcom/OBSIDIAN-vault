@@ -117,6 +117,22 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 - **APC (Angled Physical Contact)**: pulido **angulado, típicamente 8°**; se usa en conectores **monomodo** en **telecomunicaciones, video, PON y DAS** para mejorar el **RL (Return Loss / pérdida por retorno)**. Housing típico **verde**.
 - **Todo conector MTP monomodo viene pulido APC** (dato de examen).
 
+#### 🎯 Código de colores de conectores (NOTA DE EXAMEN) `[V: diapositiva 25, día 1]`
+
+> 🎯 **Nota de examen:** color del housing = tipo de fibra + pulido.
+
+![[fotos/dia1-22-codigo-colores-conectores.png]]
+
+- **Multimodo**
+  - **Beige** → OM1 / OM2
+  - **Aqua** → OM3 / OM4
+  - **Erica Violet** → OM4
+  - **Verde Lima** → OM5
+- **Monomodo PC & UPC** → **Azul**
+- **Monomodo APC** → **Verde**
+
+(Fig. 2-12: LC connectors codificados por color.)
+
 #### Especificaciones de Fibra Óptica (ficha técnica) `[V: diapositiva 22, día 1]`
 
 ![[fotos/dia1-19-especificaciones-fibra-optica.png]]
@@ -431,6 +447,7 @@ Fuente: *NVIDIA Interconnect Cabling Requirements for InfiniBand NDR/XDR and 400
 - **Longitudes de canal:** 100 m (328 pies) Cat 5e–7A; **Cat 8.1/8.2 → 30 m**.
 - **IL máx. canal NVIDIA: 2 dB**, máx. 4 interfaces (2 pares mated), largos MM 50 m / MPO SM 500 m / LC SM 2 km.
 - **Largos DAC/ACC/AOC (200G/lane):** DAC 1.5 m, ACC 3 m, AOC >30 m.
+- **Código de colores (housing):** Multimodo → **Beige** OM1/OM2 · **Aqua** OM3/OM4 · **Erica Violet** OM4 · **Verde Lima** OM5. Monomodo → **Azul** PC/UPC · **Verde** APC.
 
 ## 🗂️ Glosario rápido
 - **RCDD:** Registered Communications Distribution Designer
