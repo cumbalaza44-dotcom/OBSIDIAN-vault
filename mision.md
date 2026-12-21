@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `20 Dic 2026 — 01:00 (Rollo auto — Semana 8/8)`
+### Última actualización: `21 Dic 2026 — 20:00 (Plan Semana 9 — 21–27 Dic)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
@@ -19,37 +19,21 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Domingo 20/12
-> 🎯 Domingo 20/12 — cierre Semana 8. Bloque AM: administración y notas técnicas (cabeza fresca). Bloque PM: cuerpo y moto.
+## 🔥 HOY — Lunes 21/12
+> 🎯 Lunes 21/12 — Semana 9: arranque. Cierre de arrastres administrativos y datacenter.
 
-### 🧠 AM — ADMIN (arrastres Sábado 19)
-- [>] 💰 Presupuesto — cerrar bolsillo del TV + registrar pizzas y moto *(arrastre Sábado 19)*
-- [>] 🗂️ Notas Fabricato — los 5 pendientes de [[tarjetas-fabricato]] (con planos al frente) *(arrastre Sábado 19)*
-- [>] 📁 Organizar proyectos — estado 1 línea por proyecto (definir si Ghost v3 manda sobre v2.2) *(arrastre Sábado 19)*
-- [>] 🗣️ Comunicación/argumentación — 20 min práctica deliberada *(arrastre Sábado 19)*
-
-### 🔧 MEDIODÍA — MOTO
-- [>] 🔧 Mantenimiento moto — barras/suspensión *(arrastre Sábado 19)*
-
-### 💪 CUERPO
-- [>] 🏋️ Gimnasio *(arrastre Sábado 19)*
-
-### 🤖 BUILD (arrastres Sábado 19)
-- [>] 🤖 Ghost Trader — bloque prototipo funcional *(arrastre Sábado 19)*
-- [>] 🔬 Prototipo X — decidir sensor o pausar formal *(arrastre Sábado 19)*
-
-### 📢 META ADS (arrastres Sábado 19)
-- [>] 📢 Nicho Fitness — decisión final *(arrastre Sábado 19)*
-
-### 🌱 HÁBITOS (arrastres Sábado 19)
-- [>] 📚 Lectura diaria *(arrastre Sábado 19)*
-- [>] 💊 Creatina *(arrastre Sábado 19)
+### 🧠 AM — ADMIN
+- [ ] 💰 Presupuesto — cerrar bolsillo del TV + registrar pizzas y moto
+- [ ] 🗂️ Notas Fabricato — los 5 pendientes de [[tarjetas-fabricato]] (con planos al frente)
 
 ---
 
-## 📅 MAÑANA — Lunes 21/12
+## 📅 MAÑANA — Martes 22/12
 
-> Lunes 21/12 — Semana 9: prioridad del día + arrastres pendientes (se definen al cierre de hoy).
+> Martes 22/12 — Meta Ads: nicho Fitness decisión final.
+
+### 📢 META ADS
+- [ ] 📢 Nicho Fitness — decisión final o archivar Fase 1
 
 ---
 
@@ -83,6 +67,20 @@ _ (sin registros — arranca 9/12)_
 > 💡 Patrón: 5 semanas arrastrando CLI/runbooks/nicho/sensor sin cerrar. Semana 8 no suma nada nuevo: 1 DC + 1 decisión + 1 build + hábitos + 1 rápida. CLI intermedio y runbooks otros equipos se archivan salvo que Lun los cierre.
 >
 > ✅ 15/12: Runbooks hard terminados. Runbooks Fabricato en elaboración — no se suben hasta que llegue el momento (en revisión doc hard).
+
+## 📋 PRIORIDADES SEMANA 9 (21–27 Dic) — CIERRE ARRASTRES + SIN NUEVAS CARGAS
+> Semana 8 cerró 4/6 (FABRICATO ✅, Nicho 📦, Ghost 📦, Prototipo X 📦, Hogar ✅, Hábitos 🟡 parcial). Regla: lo que no cierre Lun–Mar se archiva.
+
+| # | Prioridad | Día | Proyecto | Estado |
+|---|-----------|-----|----------|--------|
+| 1 | 💰 Presupuesto — cerrar bolsillo TV + registrar pizzas y moto | Lun 21 | Admin/Hogar | |
+| 2 | 🗂️ Notas Fabricato — 5 pendientes tarjetas-fabricato | Lun 21 | Datacenter | |
+| 3 | 📢 Meta Ads — Nicho Fitness: decisión final o archivar | Mar 22 | Meta Ads | |
+| 4 | 🔬 Prototipo X — decidir sensor o pausar formal | Mié 23 | Prototipo X |
+| 5 | 🏋️📚💊 Hábitos — Gimnasio + Lectura + Creatina | Vie 25 | Hábitos |
+| 6 | 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 | Sáb 26 | General | |
+
+> 💡 Máximo 1 tarea nueva por proyecto. Si Lunes–Martes no cierra Presupuesto/Fabricato/nicho, se archivan y se libera carga.
 
 ---
 
