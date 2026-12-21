@@ -15,10 +15,10 @@ tags: [finanzas, presupuesto, bolsillos]
 
 - **Ingresos del ciclo:** $3.300.000 base + $1.390.000 prima (11/12) = **$4.690.000**
 - **Gastado:** $3.717.600 → **113% del presupuesto base** · saldo teórico **$972.400**
-- **Saldo según dictado (20/12):** $830.000 en cuenta + $150.000 en bolsillos (50 gym · 50 formación · 50 hetzner) = $980.000 → faltan $7.600 por cuadrar
+- **Saldo según dictado (20/12):** $830.000 en cuenta + $150.000 en bolsillos (50 gym · 50 formación · 50 hetzner) = $980.000; los $7.600 de diferencia = impuestos chicos no registrados (cuadra)
 - **🔴 Bolsillos pasados:** Variables $1.197.100 / $200.000 (599%) · Servicios $178.500 / $130.000 (137%)
-- **Sobregiros cubiertos por la prima:** $1.045.600 (Variables $997.100 + Servicios $48.500)
-- **Por confirmar:** Hetzner ($50.000 dicho vs $39.000 libro) · Semillas/Colchón/Buffer vacíos vs remanentes del libro · $7.600 del cuadre
+- **Sobregiros brutos:** $1.045.600 (Variables $997.100 + Servicios $48.500) − $628.000 sin usar en otros bolsillos = **faltante neto $417.600**, cubierto por la prima
+- **Por confirmar:** Hetzner ($50.000 dicho vs $39.000 libro) · Semillas/Colchón/Buffer vacíos vs remanentes del libro
 
 ---
 
@@ -42,7 +42,7 @@ tags: [finanzas, presupuesto, bolsillos]
 | 11/12 | Prima laboral | $1.390.000 |
 | | **Total** | **$4.690.000** |
 
-**Cierre del dictado 20/12:** ingresos $4.690.000 − gastos $3.717.600 = **$972.400** (teórico). La prima ($1.390.000) absorbe los sobregiros de Variables y Servicios ($1.045.600). Queda: **$830.000 en cuenta** + **$50.000 gym · $50.000 formación · $50.000 hetzner** en bolsillos; el resto de bolsillos vacíos según Mr. Jair.
+**Cierre del dictado 20/12:** ingresos $4.690.000 − gastos $3.717.600 = **$972.400** (teórico) + $7.600 de impuestos chicos sin registrar = **$980.000** (lo reportado). La prima ($1.390.000) cubre el faltante neto de $417.600 (sobregiros brutos $1.045.600 compensados con $628.000 sin usar en otros bolsillos). Queda: **$830.000 en cuenta** + **$50.000 gym · $50.000 formación · $50.000 hetzner** en bolsillos; el resto de bolsillos vacíos según Mr. Jair.
 
 ---
 
@@ -97,7 +97,7 @@ tags: [finanzas, presupuesto, bolsillos]
 | 28/11 | Comida calle | Variables | $12.000 |
 | 29/11 | Comida calle | Variables | $10.000 |
 | 29/11 | Ducha eléctrica | Variables | $80.000 |
-| 29/11 | Telefonía | Móvil | $20.000 |
+| 29/11 | Telefonía | Telefonía móvil | $20.000 |
 | 25–29/11 | Impuesto 4x1000 | Servicios | $1.500 |
 | 30/11 | Comida calle | Variables | $9.000 |
 | 30/11 | Comida calle | Variables | $7.900 |
