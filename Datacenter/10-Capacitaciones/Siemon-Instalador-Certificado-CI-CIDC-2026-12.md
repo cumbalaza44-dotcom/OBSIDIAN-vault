@@ -223,6 +223,37 @@ Esquema izquierdo (dos casos de interconexión):
 
 **Siglas**: `IHS` = Integrated Heatsink · `RHS` = Riding Heatsink (Flat Top).
 
+### Requisitos de cableado de interconexión NVIDIA — Max Channel IL = 2 dB `[V: diapositiva 16, día 1]`
+
+![[fotos/dia1-13-requisitos-cableado-interconexion-nvidia-max-il-2db.png]]
+
+Fuente: *NVIDIA Interconnect Cabling Requirements for InfiniBand NDR/XDR and 400/800G ETH Solutions, June 2025*.
+
+**Qué significa:** NVIDIA especifica que el **canal óptico completo** (de transceptor a transceptor) no puede pasar de **2 dB de pérdida de inserción (IL)** para NDR/XDR y 400/800G. Es un presupuesto (budget) que se reparte entre fibra + todas las conexiones.
+
+**Requisitos NVIDIA end-to-end:**
+
+| Parámetro | MPO MM Patch/Trunk | MPO SM Patch/Trunk | LC SM Patch/Trunk |
+|---|---|---|---|
+| Máx. interfaces (conectores) en el enlace | 4 → **2 pares mated MPO** | 4 → **2 pares mated MPO** | 4 → **2 pares mated LC** |
+| Adaptador MPO/MTP (patch panel) | **Type A (Key Up – Key Down)**, GR-1435 | **Type A (Key Up – Key Down)**, GR-1435 | A-B per TIA-568 |
+| Largo máximo | **50 m** | **500 m** | **2 km** |
+| IL máx. del canal | **2 dB** | **2 dB** | **2 dB** |
+
+- **"4 interfaces = 2 pares mated"**: cada par mated (un adaptador/panel o un acople de troncales) suma 2 conectores. 4 interfaces = 2 acoples en todo el tramo → el diseño admite **dos puntos de conexión** (p. ej. panel + panel), no más.
+- **Nuevos límites máximos de canales**; **Siemon Ultra-Low-Loss proporciona margen**.
+
+**Ejemplo de presupuesto** `[cálculo propio sobre los datos de la lámina]`:
+
+| Canal | Fibra | 2 pares ULL | Total | Margen sobre 2 dB |
+|---|---|---|---|---|
+| MPO MM 50 m (3 dB/km) | 0.15 dB | 0.60 dB | **0.75 dB** | 1.25 dB |
+| MPO SM 500 m (0.4 dB/km) | 0.20 dB | 0.60 dB | **0.80 dB** | 1.20 dB |
+| LC SM 2 km (0.4 dB/km) | 0.80 dB | 0.40 dB | **1.20 dB** | 0.80 dB |
+| LC SM 2 km con LC estándar (0.60 dB) | 0.80 dB | 1.20 dB | **2.00 dB** | 0.00 dB ← sin margen |
+
+- Lectura: con **ULL** hay margen de sobra (0.8–1.25 dB), y con componentes estándar en LC a 2 km se **consume todo el presupuesto** (2.00 dB). Cada panel extra (par mated) o cada conector standard se come el margen → por eso NVIDIA exige ≤2 pares mated y por eso ULL no es opcional en IA.
+
 ### Notas sueltas / preguntas al instructor
 - **Fibra externa en zona interna: máximo 15 m** `[? dato dictado en clase — falta contexto: ¿aplica a AOC/DAC activos, jumpers o fibra troncal dentro del cuarto?]`
   - Texto literal del apunte: "tengo datos de fibra externa máximo 15 mts en zona interna". Por ampliar con el instructor.
