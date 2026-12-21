@@ -98,6 +98,32 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 - **Idea del tramo:** la pérdida total del enlace es la **sumatoria** de todas las conexiones y empalmes a lo largo del canal (jumper + trunk + módulo + adaptadores, ida y vuelta). Cada 0.05–0.10 dB que ahorra un conector se multiplica por el número de puntos → la ganancia real está a nivel de **presupuesto de enlace (link loss budget)**. `[V: clase]`
 - Lectura: en ULL Siemon va **0.05–0.10 dB mejor por conexión** que el competidor (LC 0.20 vs 0.25; MPO 0.30 vs 0.35; módulo 0.50 vs 0.60). En un tramo con ~6–8 conexiones la diferencia suma ~0.5–0.8 dB. `[? cálculo de ejemplo]`
 
+#### Especificaciones de Fibra Óptica (ficha técnica) `[V: diapositiva 22, día 1]`
+
+![[fotos/dia1-19-especificaciones-fibra-optica.png]]
+
+| Categoría | Long. onda (nm) | Atenuación máx. (dB/km) | Ancho de banda modal sobrecargado mín. (MHz·km) | Ancho de banda modal efectivo mín. (MHz·km) |
+|---|---|---|---|---|
+| **Multimodo OM1** 62.5/125 µm | 850 | 3.5 | 200 | No requerido |
+| | 1300 | 1.5 | 500 | No requerido |
+| **Multimodo OM2** 50/125 µm | 850 | 3.5 | 500 | No requerido |
+| | 1300 | 1.5 | 500 | No requerido |
+| **Multimodo OM3** 50/125 µm | 850 | 3.5 | 1500 | 2000 |
+| | 1300 | 1.5 | 500 | No requerido |
+| **Multimodo OM4** 50/125 µm | 850 | 3.5 | 3500 | 4700 |
+| | 1300 | 1.5 | 500 | No requerido |
+| **Multimodo OM5** 50/125 µm | 850 | 3.0 | 3500 | 4700 |
+| | 953 | 2.3 | 1850 | 2470 |
+| | 1300 | 1.5 | 500 | No requerido |
+| **Monomodo OS1a** | 1310 | 1.0 | — | — |
+| | 1550 | 1.0 | — | — |
+| **Monomodo OS2** | 1310 | 0.4 | — | — |
+| | 1383 | 0.4 | — | — |
+| | 1550 | 0.4 | — | — |
+
+- Lecturas clave: MM **850 nm** es la ventana de trabajo (3.5 dB/km; OM5 nuevo 3.0 dB/km y **953 nm** extra para WDM); SM **1310/1550 nm a 0.4 dB/km** (OS2) vs OS1a 1.0 dB/km → de ahí el presupuesto de 2 km en LC SM.
+- OM3→OM4→OM5 sube el ancho de banda efectivo (2000 → 4700 MHz·km); OM1/OM2 no declaran ancho efectivo.
+
 ### Energía y refrigeración — KW máx. por bastidor (chips NVIDIA) `[V: diapositiva 6, día 1]`
 
 ![[fotos/dia1-02-kw-max-por-bastidor-nvidia.png]]
