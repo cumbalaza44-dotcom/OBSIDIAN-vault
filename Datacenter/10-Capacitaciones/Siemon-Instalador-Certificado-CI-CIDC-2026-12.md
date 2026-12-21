@@ -10,6 +10,19 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 > Nota viva del curso. Los apuntes se van agregando día a día.
 > Marcas: `[V]` visto/escuchado en clase · `[D]` dicho por el instructor · `[?]` por confirmar.
 
+## Introducción — ¿Qué tienen de diferente las redes de IA? `[V: diapositiva 1, día 1]`
+
+![[fotos/dia1-01-redes-de-ia-que-tienen-de-diferente.png]]
+
+- **Consumo de energía mucho mayor**
+  - Efecto: los gabinetes de servidores multiplican su potencia y requieren espacios diferentes → más EoR/MoR frente a TOR.
+- **Requisitos de ancho de banda muy altos: ¡100G, 200G, 400G y 800G en el servidor!**
+  - Efecto: cantidades muy altas de fibra o nuevos factores de forma AOC/DAC, además de mayor uso de MTP/APC.
+  - Utilización de protocolos **InfiniBand** (frente a "únicamente Ethernet").
+  - Efecto: el cableado de fibra es el mismo que Ethernet, pero los DAC/AOC deben ser **IBTA**.
+- **Requisitos de baja latencia**
+  - Efecto: los DAC/AOC son buenas opciones y usar fibra **ULL** (Ultra Low Loss).
+
 ## Datos del curso
 - **Dicta:** The Siemon Company — Nelson Farfán, Siemon: Manager LATAM, RCDD, ATS DCDC/CDCD `[D: flyer]`
 - **Fechas:** 21, 22 y 23 de diciembre de 2026 (3 días) `[D: flyer]`
