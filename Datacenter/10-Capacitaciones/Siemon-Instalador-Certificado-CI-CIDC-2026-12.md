@@ -107,6 +107,16 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 - **MPO/MTP Connector** (Fig. 2-9): conector **multi-fibra** rectangular con pestillo y housing **verde (APC)**; una sola férula para 8/12/16/24 fibras; el MTP es la versión mejorada de US Conec/Siemon del MPO.
 - Detalle por confirmar: en la foto el SC/LC son **SM azul = UPC** (no APC verde) — coherencia con la tabla de requisitos `[?]`.
 
+#### 🎯 Tipos/Métodos de Pulido — puntas de conectores (NOTA DE EXAMEN) `[V: diapositiva 24, día 1]`
+
+> 🎯 **Nota de examen:** distinguir PC/UPC vs APC y el ángulo de 8°.
+
+![[fotos/dia1-21-tipos-metodos-pulido.png]]
+
+- **PC (Physical Contact)** y **UPC (Ultra Physical Contact)**: pulido plano; se usan ampliamente en conectores **multimodo y monomodo**. Housing típico **azul**.
+- **APC (Angled Physical Contact)**: pulido **angulado, típicamente 8°**; se usa en conectores **monomodo** en **telecomunicaciones, video, PON y DAS** para mejorar el **RL (Return Loss / pérdida por retorno)**. Housing típico **verde**.
+- **Todo conector MTP monomodo viene pulido APC** (dato de examen).
+
 #### Especificaciones de Fibra Óptica (ficha técnica) `[V: diapositiva 22, día 1]`
 
 ![[fotos/dia1-19-especificaciones-fibra-optica.png]]
@@ -413,6 +423,14 @@ Fuente: *NVIDIA Interconnect Cabling Requirements for InfiniBand NDR/XDR and 400
 - [ ] 
 
 ---
+
+## 🎯 Notas para el examen
+> Puntos marcados como `🎯` en las secciones; esta lista es el repaso rápido.
+
+- **Puntas de conectores / pulido:** PC y UPC = plano (multimodo y monomodo, housing azul); **APC = 8°**, monomodo, telecom/video/PON/DAS, mejora **RL (pérdida por retorno)**, housing verde; **todo MTP monomodo es APC**.
+- **Longitudes de canal:** 100 m (328 pies) Cat 5e–7A; **Cat 8.1/8.2 → 30 m**.
+- **IL máx. canal NVIDIA: 2 dB**, máx. 4 interfaces (2 pares mated), largos MM 50 m / MPO SM 500 m / LC SM 2 km.
+- **Largos DAC/ACC/AOC (200G/lane):** DAC 1.5 m, ACC 3 m, AOC >30 m.
 
 ## 🗂️ Glosario rápido
 - **RCDD:** Registered Communications Distribution Designer
