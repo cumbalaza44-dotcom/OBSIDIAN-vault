@@ -112,6 +112,19 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 - Se ve la cara frontal con la guía de alineación y el cuerpo con el pestillo para bloquear en el adaptador; el cable es un multi-fibra (troncal).
 - Por confirmar: número de fibras del conector (12/24) y si es MTP (marca Siemon/US Conec) vs MPO genérico `[?]`.
 
+#### Topología e interconexiones — Redes front-end y back-end: 4 cuadrantes `[V: diapositiva 10, día 1]`
+
+![[fotos/dia1-07-redes-front-end-back-end-4-cuadrantes.png]]
+
+- **Front-end tradicional** (Spine-Leaf, tráfico **North-South**): spine 400G → nivel medio 200/400G → leaf 100/200G → servidores **CPU-Based** y **Storage Array**. `[V: diapositiva]`
+- **Back-end de IA** (Spine-Leaf, tráfico **East-West**): spine **800G** (4 switches) → nivel 800G/400G → **GPU-Based Nodes (8x GPU)** agrupados en **Pod**. `[V: diapositiva]`
+- Los **4 cuadrantes** de interconexión (leyenda al pie de la lámina):
+  1. Front-end **switches a switches** (spine↔leaf)
+  2. Front-end → servidores / storage
+  3. Back-end **switches a switches** (spine↔leaf)
+  4. Back-end → **GPU nodes**
+- Punto clave: el enlace rojo entre los dos dominios muestra el cruce front-end ↔ back-end; el back-end de IA usa 800G y es donde más fibra/alta densidad se consume.
+
 ### Notas sueltas / preguntas al instructor
 - **Fibra externa en zona interna: máximo 15 m** `[? dato dictado en clase — falta contexto: ¿aplica a AOC/DAC activos, jumpers o fibra troncal dentro del cuarto?]`
   - Texto literal del apunte: "tengo datos de fibra externa máximo 15 mts en zona interna". Por ampliar con el instructor.
