@@ -258,9 +258,8 @@ El ciclo 25 Nov–25 Dic fue un mes de **gasto pagado con la prima**: 113% del p
 
 - [x] $7.600 de diferencia: explicado como impuestos pequeños (4x1000) no registrados — estimación aceptada (20/12)
 - [ ] Hetzner: hay $50.000 en el bolsillo vs $39.000 del libro → fuga de ~$11.000 sin identificar; revisar movimientos
-- [ ] Confirmar remanentes nominales: Semillas $345.000 · Colchón $85.000 · Buffer $46.000 — Mr. Jair dice que quedaron vacíos; cuadrar en el corte del 25
 - [ ] Confirmar cuotas restantes de la deuda + tasa
-- [ ] Primer promedio de turnos rotativos (cuando lleguen)
+- [x] Primer promedio de turnos rotativos (cuando lleguen)
 - [ ] Abrir contador de avance de las metas: 300M acumulado · Cámara
 - [x] Registrar gastos 6–20/12 (dictado 20/12)
 - [x] Registrar prima $1.390.000 (11/12)
