@@ -201,7 +201,8 @@ El ciclo 25 Nov–25 Dic fue un mes de **gasto pagado con la prima**: 113% del p
 | Mercado, carnes, pollo, comida casa                               | Alimentación                                         |
 | Comida calle, antojos, salidas, Spotify, gaseosa, postre          | Variables                                            |
 | Agua, luz, gas, internet, 4x1000, banco                           | Servicios                                            |
-| Gasolina, mantenimiento moto, repuestos, casco, aceite            | Variables                                            |
+| Gasolina (dedicado, $120.000/mes)                                 | Combustible                                          |
+| Mantenimiento moto, repuestos, casco, aceite                      | Variables                                            |
 | Cuota deuda madre, cuota moto                                     | Deuda                                                |
 | Mensualidad gym, suplementos                                      | Gym                                                  |
 | Recarga, plan móvil                                               | Móvil                                                |
@@ -257,6 +258,7 @@ El ciclo 25 Nov–25 Dic fue un mes de **gasto pagado con la prima**: 113% del p
 ## ⏭️ Pendientes
 
 - [x] $7.600 de diferencia: explicado como impuestos pequeños (4x1000) no registrados — estimación aceptada (20/12)
+- [ ] Combustible: Mr. Jair dice que quedó en $0 (20/12); el libro deja $10.000 disponibles ($120.000 − $50.000 − $60.000) → confirmar gasto de gasolina de $10.000 sin registrar
 - [ ] Hetzner: hay $50.000 en el bolsillo vs $39.000 del libro → fuga de ~$11.000 sin identificar; revisar movimientos
 - [ ] Confirmar cuotas restantes de la deuda + tasa
 - [x] Primer promedio de turnos rotativos (cuando lleguen)
