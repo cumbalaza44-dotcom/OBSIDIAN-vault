@@ -267,9 +267,22 @@ Fuente: *NVIDIA Interconnect Cabling Requirements for InfiniBand NDR/XDR and 400
   - ¿Y si falla el switch/plano completo? Cada tray tiene presencia en 4 planos distintos → sobrevive con los otros 3 planos.
 - Nota de la lámina: *"everything from the same GPU will be on the same switch 'Rail'"* → los dos puertos CX-9 de una misma GPU van al mismo rail.
 
-### Notas sueltas / preguntas al instructor
+### Notas sueltas
 - **Fibra externa en zona interna: máximo 15 m** `[? dato dictado en clase — falta contexto: ¿aplica a AOC/DAC activos, jumpers o fibra troncal dentro del cuarto?]`
   - Texto literal del apunte: "tengo datos de fibra externa máximo 15 mts en zona interna". Por ampliar con el instructor.
+
+### ❓ Preguntas — Día 1
+> Se nutre con cada diapositiva agregada. Marcar con ✅ cuando se responda.
+- [ ] ¿Qué significan exactamente **ENI** y **EDA** en la terminología Siemon? (diapositiva 9)
+- [ ] Fibra externa en zona interna máximo **15 m** — ¿aplica a AOC/DAC activos, jumpers o fibra troncal? (dictado en clase)
+- [ ] Muestra MPO/MTP: ¿cuántas fibras (12/24) y es **MTP** o MPO genérico? (diapositiva fotos)
+- [ ] En el esquema P&P (diapositiva 13): ¿cuál es la longitud exacta de los trunks y qué significa "trunk cable length 40 m, self-contained"?
+- [ ] Confirmar part numbers de la lámina 14: `LVM3-MPO-DN-A` y `C2P2FF-xx-B`.
+- [ ] Roadmap HIS: los 1.6T (cobre H1-2026, fibra H2-2026) están **TBD** — ¿qué fechas maneja Siemon/NVIDIA?
+- [ ] Los 200 G/lane PAM4: ¿aplica igual a Ethernet y a XDR (NVLink)?
+- [ ] 3 tipos de interconexión SFP: ¿regla práctica de cuándo usar DAC vs AOC vs transceptor+jumper (alcance, costo, consumo)?
+- [ ] IL máx. canal 2 dB: ¿el mismo límite rige para XDR y para 800G Ethernet?
+
 
 ---
 
@@ -291,6 +304,10 @@ Fuente: *NVIDIA Interconnect Cabling Requirements for InfiniBand NDR/XDR and 400
 ### Notas sueltas
 - 
 
+### ❓ Preguntas — Día 2
+> Se nutre con cada diapositiva agregada. Marcar con ✅ cuando se responda.
+- [ ] 
+
 ---
 
 ## 📝 Día 3 — Miércoles 23/12
@@ -306,6 +323,10 @@ Fuente: *NVIDIA Interconnect Cabling Requirements for InfiniBand NDR/XDR and 400
 
 ### Cierre / examen / certificado
 - 
+
+### ❓ Preguntas — Día 3
+> Se nutre con cada diapositiva agregada. Marcar con ✅ cuando se responda.
+- [ ] 
 
 ---
 
