@@ -566,6 +566,28 @@ Tipos de cable soportados por el Sistema de Cableado Siemon en **backbone**:
 - **Transceptores:** el presupuesto lo fija NVIDIA/el estándar: **≤2 dB por canal**, ≤4 interfaces (2 pares mated), MM 50 m / MPO SM 500 m / LC SM 2 km.
 - **Pendiente de ver en clase:** distancias máximas propias del backbone (ED→FD, FD→BD) y requisitos de backbone en fibra de un solo modo `[?]`.
 
+### Cableado SPE para edificios inteligentes (Single Pair Ethernet) `[D: normas — ampliación]`
+
+**Qué es:** Ethernet sobre **un solo par trenzado** (en vez de 4 pares). Permite **datos + alimentación (PoDL)** por el mismo par, con cable y conector más pequeños → ideal para sensores y dispositivos de edificio.
+
+**Estándares base** `[D]`
+- **IEEE 802.3bw — 100BASE-T1** (100 Mb/s, corto alcance ~15 m) · **802.3bp — 1000BASE-T1** (1 Gb/s, hasta ~40 m).
+- **IEEE 802.3cg — 10BASE-T1L** (10 Mb/s, **hasta 1000 m**) y **10BASE-T1S** (bus multipunto).
+- **IEEE 802.3bu — PoDL** (Power over Data Lines): potencia por el mismo par.
+- **ANSI/TIA-568.5** (feb-2022): canales **SP1-1000** (AWG18, 1000 m) y **SP1-400** (AWG23, 400 m), 0.1–20 MHz; también en **ISO/IEC 11801-1 AMD1**.
+- **ISO/IEC 11801-6** (servicios distribuidos del edificio): iluminación, CCTV, control de acceso, DAS, alarmas.
+
+**Aplicaciones del edificio inteligente (las que nombró el instructor)** `[V: dictado]`
+- **Iluminación PoE** — luminarias alimentadas por el mismo par (DALI/0-10V + PoDL).
+- **CCTV** — cámaras IP con datos + energía por un par.
+- **Control de acceso y puertas** — cerraduras electromagnéticas, lectores, controladoras.
+- **Detección/evacuación y alarma contra incendios** — sensores y estaciones (segmentos de bajo consumo).
+- **DAS (sistema de antena distribuida)** — remotos de antena en el edificio.
+- **LAN** — puntos de red de baja velocidad (10BASE-T1L/T1S, 100BASE-T1).
+- **Sistemas de localización** — RTLS, sensores de presencia/ocupación.
+
+- Ventaja de diseño: unificas servicios del edificio en **cableado estructurado de 1 par** (más barato, más delgado, longitudes largas con T1L) en vez de buses propietarios; `[?]` pendiente que el instructor pase la lámina de SPE para marcarla `[V]` y agregarla al repaso.
+
 ### Notas sueltas
 - **Fibra externa en zona interna: máximo 15 m** `[? dato dictado en clase — falta contexto: ¿aplica a AOC/DAC activos, jumpers o fibra troncal dentro del cuarto?]`
   - Texto literal del apunte: "tengo datos de fibra externa máximo 15 mts en zona interna". Por ampliar con el instructor.
