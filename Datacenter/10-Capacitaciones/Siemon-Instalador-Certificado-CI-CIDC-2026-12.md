@@ -56,7 +56,37 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 - 
 
 ### Terminaciones de fibra óptica
-- 
+
+#### Pérdidas y sumatoria por todo el tramo — single-mode (Siemon vs competencia) `[V: diapositiva 11, día 1]`
+
+![[fotos/dia1-08-perdidas-single-mode-siemon-vs-competencia.png]]
+
+**LC Jumper Connector** (dB por conector)
+
+| Clase | Siemon | Competidor 1 | Competidor 2 | Competidor 3 |
+|---|---|---|---|---|
+| Standard | 0.60 | 0.67 | N/A | N/A |
+| Low Loss | N/A | 0.45 | 0.75 | 0.75 |
+| Ultra Low Loss (ULL) | **0.20** | 0.25 | 0.25 | 0.50 |
+
+**MPO Trunk Connector**
+
+| Clase | Siemon | Competidor 1 | Competidor 2 | Competidor 3 |
+|---|---|---|---|---|
+| Standard | 0.60 | 0.67 | N/A | N/A |
+| Low Loss | N/A | 0.45 | 0.75 | 0.75 |
+| Ultra Low Loss (ULL) | **0.30** | 0.35 | 0.35 | 0.50 |
+
+**MPO-to-LC Module**
+
+| Clase | Siemon | Competidor 1 | Competidor 2 | Competidor 3 |
+|---|---|---|---|---|
+| Standard | 1.0 | N/A | N/A | 0.75 |
+| Low Loss | N/A | 1.05 | 1.0 | N/A |
+| Ultra Low Loss (ULL) | **0.50** | 0.60 | 0.60 | N/A |
+
+- **Idea del tramo:** la pérdida total del enlace es la **sumatoria** de todas las conexiones y empalmes a lo largo del canal (jumper + trunk + módulo + adaptadores, ida y vuelta). Cada 0.05–0.10 dB que ahorra un conector se multiplica por el número de puntos → la ganancia real está a nivel de **presupuesto de enlace (link loss budget)**. `[V: clase]`
+- Lectura: en ULL Siemon va **0.05–0.10 dB mejor por conexión** que el competidor (LC 0.20 vs 0.25; MPO 0.30 vs 0.35; módulo 0.50 vs 0.60). En un tramo con ~6–8 conexiones la diferencia suma ~0.5–0.8 dB. `[? cálculo de ejemplo]`
 
 ### Energía y refrigeración — KW máx. por bastidor (chips NVIDIA) `[V: diapositiva 6, día 1]`
 
