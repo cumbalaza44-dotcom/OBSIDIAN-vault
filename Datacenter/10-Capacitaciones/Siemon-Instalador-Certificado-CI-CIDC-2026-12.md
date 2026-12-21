@@ -157,6 +157,18 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 
 - En **hilos**: cable de 12F con 1 enlace dúplex → **2 usados, 10 de reserva** (16F → 14 libres; 24F → 22 libres). `[cálculo]`
 
+#### Cables Reconocidos en la Red de Backbone (soportados por Siemon) `[V: diapositiva 35, día 1]`
+
+![[fotos/dia1-32-cables-reconocidos-red-backbone.png]]
+
+Tipos de cable soportados por el Sistema de Cableado Siemon en **backbone**:
+- **Par trenzado balanceado de 100 Ω de 4 pares**.
+- **Multipar*** de par trenzado no blindado (**UTP**) de 100 Ω — **solo voz**.
+- **Fibra óptica multimodo: OM3, OM4 y OM5**.
+- **Fibra óptica monomodo: OS1 y OS2**.
+
+(Nota: OM1/OM2 no aparecen en la lista de backbone → el backbone MM arranca en OM3.)
+
 ### Terminaciones de cobre
 - 
 
