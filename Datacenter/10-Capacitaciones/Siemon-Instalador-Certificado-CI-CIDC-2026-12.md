@@ -130,6 +130,16 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
   - **Almacenar al menos 1 m (3 ft)** de dos fibras de tubo apretado, con o sin forro, para efectos de terminación.
 - Fotos: caja/outlet de fibra con guía de curvatura y espiral de almacenamiento (izq.) y caja abierta con gestor de holgura (der.).
 
+#### Empalmes en Fibra Óptica — presupuesto de atenuación `[V: diapositiva 34, día 1]`
+
+![[fotos/dia1-31-empalmes-fibra-optica-atenuacion.png]]
+
+- **3.51** Los empalmes de fibra óptica usados en un sistema de **Backbone** se limitan a un número aceptable que se basa en un **presupuesto aceptable de atenuación de enlace**.
+- **Valores típicos por empalme:**
+  - **Empalme por fusión: 0.04 – 0.08 dB** (typical) — foto: empalme de fusión y fusionadora.
+  - **Empalme mecánico: 0.1 – 0.2 dB** (typical).
+- Lectura: el mecánico cuesta ~2–3× más pérdida que la fusión; con presupuesto de 2 dB, 4 empalmes de fusión (0.16–0.32 dB) casi no pesan, mientras 4 mecánicos (0.4–0.8 dB) ya se comen hasta el 40% del presupuesto.
+
 ### Terminaciones de cobre
 - 
 
@@ -525,7 +535,7 @@ Fuente: *NVIDIA Interconnect Cabling Requirements for InfiniBand NDR/XDR and 400
 - **IL máx. canal NVIDIA: 2 dB**, máx. 4 interfaces (2 pares mated), largos MM 50 m / MPO SM 500 m / LC SM 2 km.
 - **Largos DAC/ACC/AOC (200G/lane):** DAC 1.5 m, ACC 3 m, AOC >30 m.
 - **Código de colores (housing):** Multimodo → **Beige** OM1/OM2 · **Aqua** OM3/OM4 · **Erica Violet** OM4 · **Verde Lima** OM5. Monomodo → **Azul** PC/UPC · **Verde** APC.
-- **Derivaciones y empalmes:** sin bridged taps (3.7); sin empalmes en cobre (3.8); fibra → **máx. 2 empalmes**, con CP **hasta 4** (3.9).
+- **Derivaciones y empalmes:** sin bridged taps (3.7); sin empalmes en cobre (3.8); fibra → **máx. 2 empalmes**, con CP **hasta 4** (3.9). **Fusión 0.04–0.08 dB** vs **mecánico 0.1–0.2 dB** típicos (3.51); en backbone el número lo fija el presupuesto de atenuación.
 
 ## 🗂️ Glosario rápido
 - **RCDD:** Registered Communications Distribution Designer
