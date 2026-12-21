@@ -165,6 +165,34 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 - **3) Módulo transceptor + jumper de fibra** — transceiver extraíble (SFP/QSFP/OSFP) en cada puerto y un jumper de fibra entre ellos.
 - Diferencias por comparar (pendiente de ampliar en clase): alcance, costo, consumo, latencia, si el transceiver es reutilizable o queda "atado" al cable. `[?]`
 
+### Mejores prácticas en diseños de cableado para IA utilizando Plug & Play (P&P) `[V: diapositiva 13, día 1]`
+
+![[fotos/dia1-10-mejores-practicas-diseno-cableado-ia-pnp.png]]
+
+Fuente de la lámina: *NVIDIA Interconnect Cabling Requirements for IB NDR and 400G ETH Solutions, August 2024*.
+
+Esquema izquierdo (dos casos de interconexión):
+- **Multifibra (arriba)**: switches InfiniBand NDR 400G (QSFP/OSFP) con **trunk MPO APC/APC** y breakouts MPO→OSFP de nodo de cómputo (p. ej. QSFP112, 2x400G); los extremos del trunk quedan en paneles de patch P&P con MPO/APC.
+- **Single-mode (abajo)**: enlaces OSFP/QSFP112 single-mode con trunk **MPO APC/APC single-mode** y breakouts.
+- Notas de longitud del esquema: el trunk entre switches/paneles; los **trunk cables** son de longitud fija (el diagrama indica "trunk cable length 40m" en el caso superpuesto de self-contained) `[? leer con más detalle en la foto]`.
+
+**Tabla de requisitos** (componente → parámetro):
+
+| Parámetro | MPO MM Patch/Trunk | MPO SM Patch/Trunk | LC SM Patch/Trunk |
+|---|---|---|---|
+| Tipo y grado | MPO low loss o MTP Elite, **Green Tab** | MPO low loss o MTP Elite, **Green Tab** | LC low loss grado B (IEC 61753-1), housing azul |
+| **IL máx.** | 0.35 dB | 0.35 dB | 0.25 dB |
+| **RL máx.** | -35 dB | -60 dB | -55 dB |
+| Género | Hembra para patch, macho para trunk | Hembra para patch, macho para trunk | N/A |
+| Pulido (end face) | APC | APC | UPC |
+| Cumplimiento | IEC 61754-7 / EIA-TIA-604-5 (FOCIS-5) | IEC 61754-7 / EIA-TIA-604-5 (FOCIS-5) | IEC 61754-20 / TIA 604-10-A (LC) |
+| Grado fibra | OM3 ≤30 m; OM4 30 m < L ≤ 50 m | OS2 | OS2 |
+| Atenuación | 3 dB/km | 0.4 dB/km | 0.4 dB/km |
+| Cumplimiento fibra | ITU-T G.651.1 | ITU-T G.652D y G.657.A1 | ITU-T G.652D y G.657.A1 |
+
+- **Conclusión de la lámina:** *"El cableado estructurado (paneles de conexión) requiere componentes ULL"* → para IA se exige **Ultra Low Loss** en patch/trunk/paneles; en ULL los troncos van en APC y el presupuesto de pérdida se hace con IL máx. desde el diseño.
+- Regla práctica: **MM solo hasta ≤50 m** (OM3/OM4); a distancias mayores del tramo de IA se usa **SM OS2**.
+
 ### Notas sueltas / preguntas al instructor
 - **Fibra externa en zona interna: máximo 15 m** `[? dato dictado en clase — falta contexto: ¿aplica a AOC/DAC activos, jumpers o fibra troncal dentro del cuarto?]`
   - Texto literal del apunte: "tengo datos de fibra externa máximo 15 mts en zona interna". Por ampliar con el instructor.
