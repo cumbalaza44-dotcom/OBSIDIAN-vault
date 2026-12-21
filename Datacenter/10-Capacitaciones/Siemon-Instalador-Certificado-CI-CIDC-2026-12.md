@@ -69,6 +69,14 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 - Lectura: la densidad por bastidor casi se **sextuplica** en 4 años (132 → 819 kW) → la refrigeración (líquido) y la energía del cuarto son el límite, no el cableado. `[V: diapositiva]`
 - Implicación para conectividad: más potencia y más densidad aprietan el tendido interno → fibra externa corta, gestión térmica, radio de curvatura.
 
+#### Refrigeración de chips — dos maneras de enfriamiento `[V: diapositiva 7, día 1]`
+
+![[fotos/dia1-03-dos-maneras-enfriamiento-chips.png]]
+
+- **Air Cooled** — disipador + flujo de aire (torre/ventilador sobre el chip).
+- **Water Cooled** — *Thermal Conduction Modules* (TCM): placa fría/líquido conductor montada directamente sobre el chip.
+- Relación con la diapositiva anterior: a 132 kW/bastidor ya se justifica agua; a 303–819 kW el aire no alcanza. `[? conexión hecha por mí]`
+
 ### Notas sueltas / preguntas al instructor
 - **Fibra externa en zona interna: máximo 15 m** `[? dato dictado en clase — falta contexto: ¿aplica a AOC/DAC activos, jumpers o fibra troncal dentro del cuarto?]`
   - Texto literal del apunte: "tengo datos de fibra externa máximo 15 mts en zona interna". Por ampliar con el instructor.
