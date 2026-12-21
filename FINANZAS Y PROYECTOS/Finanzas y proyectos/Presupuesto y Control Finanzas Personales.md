@@ -14,11 +14,11 @@ tags: [finanzas, presupuesto, bolsillos]
 ## ⚡ Estado hoy — 20/12 (ciclo 25 Nov–25 Dic, faltan 5 días)
 
 - **Ingresos del ciclo:** $3.300.000 base + $1.390.000 prima (11/12) = **$4.690.000**
-- **Gastado:** $3.710.000 → **79% del ingreso** · saldo **$980.000**
-- **Saldo según dictado (20/12):** $830.000 en cuenta + $150.000 en bolsillos (50 gym · 50 formación · 50 hetzner)
-- **🔴 Bolsillos pasados:** Variables $1.216.100 / $200.000 (608%) · Servicios $173.900 / $130.000 (134%)
-- **Sobregiros cubiertos por la prima:** $1.060.000 (Variables $1.016.100 + Servicios $43.900)
-- **Por confirmar:** gym $80.000 e internet hogar $55.400 (inferidos) · descuadre menor en Hetzner y Barbería
+- **Gastado:** $3.717.600 → **113% del presupuesto base** · saldo teórico **$972.400**
+- **Saldo según dictado (20/12):** $830.000 en cuenta + $150.000 en bolsillos (50 gym · 50 formación · 50 hetzner) = $980.000 → faltan $7.600 por cuadrar
+- **🔴 Bolsillos pasados:** Variables $1.197.100 / $200.000 (599%) · Servicios $178.500 / $130.000 (137%)
+- **Sobregiros cubiertos por la prima:** $1.045.600 (Variables $997.100 + Servicios $48.500)
+- **Por confirmar:** Hetzner ($50.000 dicho vs $39.000 libro) · Semillas/Colchón/Buffer vacíos vs remanentes del libro · $7.600 del cuadre
 
 ---
 
@@ -42,7 +42,7 @@ tags: [finanzas, presupuesto, bolsillos]
 | 11/12 | Prima laboral | $1.390.000 |
 | | **Total** | **$4.690.000** |
 
-**Cierre del dictado 20/12:** ingresos $4.690.000 − gastos $3.710.000 = **$980.000**. La prima ($1.390.000) absorbe los sobregiros de Variables y Servicios ($1.060.000). Queda: **$830.000 en cuenta** + **$50.000 gym · $50.000 formación · $50.000 hetzner** en bolsillos; el resto de bolsillos vacíos según Mr. Jair.
+**Cierre del dictado 20/12:** ingresos $4.690.000 − gastos $3.717.600 = **$972.400** (teórico). La prima ($1.390.000) absorbe los sobregiros de Variables y Servicios ($1.045.600). Queda: **$830.000 en cuenta** + **$50.000 gym · $50.000 formación · $50.000 hetzner** en bolsillos; el resto de bolsillos vacíos según Mr. Jair.
 
 ---
 
@@ -54,23 +54,25 @@ tags: [finanzas, presupuesto, bolsillos]
 |---|---:|---:|---:|---:|:--:|
 | Arriendo | $550.000 | $550.000 | $0 | 100% | 🟡 |
 | Alimentación | $400.000 | $400.000 | $0 | 100% | 🟡 |
-| Servicios | $130.000 | $173.900 | −$43.900 | 134% | 🔴 |
+| Servicios | $130.000 | $178.500 | −$48.500 | 137% | 🔴 |
 | Combustible | $120.000 | $110.000 | $10.000 | 92% | 🟡 |
 | Deuda | $450.000 | $450.000 | $0 | 100% | 🟡 |
 | Gym | $130.000 | $80.000 | $50.000 | 62% | 🟢 |
-| Telefonía móvil | $35.000 | $20.000 | $15.000 | 57% | 🟢 |
-| Hetzner + OpenRouter | $60.000 | $33.000 | $27.000 | 55% | 🟢 |
-| Barbería | $50.000 | $47.000 | $3.000 | 94% | 🟡 |
-| **Subtotal fijos** | **$1.925.000** | **$1.863.900** | **$61.100** | **97%** | 🟡 |
+| Telefonía móvil | $35.000 | $32.000 | $3.000 | 91% | 🟡 |
+| Hetzner + OpenRouter | $60.000 | $21.000 | $39.000 | 35% | 🟢 |
+| Barbería | $50.000 | $50.000 | $0 | 100% | 🟡 |
+| **Subtotal fijos** | **$1.925.000** | **$1.871.500** | **$53.500** | **97%** | 🟡 |
 | Semillas | $660.000 | $315.000 | $345.000 | 48% | 🟢 |
 | Colchón (aporte) | $400.000 | $315.000 | $85.000 | 79% | 🟢 |
-| Variables | $200.000 | $1.216.100 | −$1.016.100 | 608% | 🔴 |
-| Buffer hogar | $65.000 | $0 | $65.000 | 0% | 🟢 |
+| Variables | $200.000 | $1.197.100 | −$997.100 | 599% | 🔴 |
+| Buffer hogar | $65.000 | $19.000 | $46.000 | 29% | 🟢 |
 | Formación | $50.000 | $0 | $50.000 | 0% | 🟢 |
 | **Subtotal crecimiento** | **$1.375.000** | **$1.846.100** | **−$471.100** | **134%** | 🔴 |
-| **TOTAL** | **$3.300.000** | **$3.710.000** | **−$410.000** | **112%** | 🔴 |
+| **TOTAL** | **$3.300.000** | **$3.717.600** | **−$417.600** | **113%** | 🔴 |
 
-> La prima ($1.390.000) cubre el faltante de −$410.000 y deja $980.000 de saldo (ver Ingresos).
+> ⚠️ Mr. Jair (20/12): Semillas y Colchón se usaron para el casco y quedaron vacíos; Buffer hogar también está vacío. El libro muestra remanentes nominales que no están disponibles en efectivo.
+
+> La prima ($1.390.000) cubre el faltante de −$417.600 y deja $972.400 de saldo teórico (dictado: $980.000).
 
 ---
 
@@ -102,7 +104,7 @@ tags: [finanzas, presupuesto, bolsillos]
 | 01/12 | Casco de seguridad | Variables | $40.000 |
 | 01/12 | Comida calle | Variables | $17.000 |
 | 02/12 | Comida calle | Variables | $6.000 |
-| 03/12 | Barbería | Barbería | $22.000 |
+| 03/12 | Barbería | Barbería | $25.000 |
 | 03/12 | Mantenimiento moto | Variables | $100.000 |
 | 03/12 | Comida calle | Variables | $67.000 |
 | 04/12 | Mercado | Alimentación | $300.000 |
@@ -112,7 +114,7 @@ tags: [finanzas, presupuesto, bolsillos]
 | 09/12 | Comida calle | Variables | $21.000 |
 | 09/12 | Casco nuevo (reposición) | Colchón $315.000 + Semillas $315.000 | $630.000 |
 | 10/12 | Impuesto gobierno | Servicios | $2.000 |
-| 10/12 | Internet hogar | Servicios | $55.400 ⚠️ |
+| 10/12 | Internet hogar | Servicios | $60.000 |
 | 10/12 | Tienda | Variables | $10.000 |
 | 11/12 | Restaurante | Variables | $4.000 |
 | 11/12 | Comida calle | Variables | $48.000 |
@@ -132,15 +134,15 @@ tags: [finanzas, presupuesto, bolsillos]
 | 18/12 | Pizza con compañeros | Variables | $95.000 |
 | 18/12 | Parqueadero | Variables | $20.000 |
 | 19/12 | Almuerzo con hermano | Variables | $36.000 |
-| 19/12 | Extensión + broca (hogar, TV) | Variables *(Buffer sin saldo)* | $19.000 |
+| 19/12 | Extensión + broca (mejoras hogar, TV) | Buffer hogar | $19.000 |
 | 20/12 | Comida calle | Variables | $21.000 |
-| 20/12 | Conectividad / redes | Hetzner + OpenRouter | $12.000 |
+| 20/12 | Conectividad / redes | Telefonía móvil | $12.000 |
 | 20/12 | Pago de servicios | Servicios | $110.000 |
 | 20/12 | Barbería | Barbería | $25.000 |
 
-**Total del ciclo: $3.710.000** (Nov 25–30: $1.051.400 · Dic 1–20: $2.658.600)
+**Total del ciclo: $3.717.600** (Nov 25–30: $1.051.400 · Dic 1–20: $2.666.200)
 
-> ⚠️ **Inferido** (no dictado; deducido del cierre de saldos): Internet hogar $55.400 — es la única cifra que hace cuadrar el saldo de $980.000.
+> ✅ **Confirmado por Mr. Jair (20/12):** internet hogar $60.000 (10/12) · conectividad $12.000 → Telefonía móvil · barbería 2 × $25.000 = $50.000 · extensión + broca $19.000 → Buffer hogar (mejoras del hogar) · Semillas y Colchón se usaron para el casco y quedaron vacíos.
 > ⚠️ **Excluido:** TV hogar $1.500.000 (18/12) — compra pagada por un tercero para beneficio común de la casa; no es plata de Mr. Jair y no entra en este presupuesto.
 
 ---
@@ -203,7 +205,7 @@ tags: [finanzas, presupuesto, bolsillos]
 
 ## 📚 Historial de cruces
 
-- **20/12:** ingreso total $4.690.000 − gasto $3.710.000 = **$980.000** = $830.000 cuenta + $150.000 bolsillos (dictado) ✅ cuadra
+- **20/12:** ingreso total $4.690.000 − gasto $3.717.600 = **$972.400** vs dictado $980.000 ($830.000 cuenta + $150.000 bolsillos) → faltan $7.600 por identificar
 - **06/12:** saldo real en cuenta $1.707.000 verificado · gasto registrado $1.603.400 · diferencia +$10.400 (0,6%) ✅
 - **30/11:** en cuenta $2.256.500 (verificado) — **dato previo, no vigente**
 
@@ -211,9 +213,9 @@ tags: [finanzas, presupuesto, bolsillos]
 
 ## ⏭️ Pendientes
 
-- [ ] Confirmar inferido: internet hogar $55.400 (10/12)
-- [ ] Confirmar descuadres del dictado: Hetzner ($50.000 dicho vs $27.000 libro) · Barbería ($50.000 dicho vs $47.000 libro)
-- [ ] Confirmar: el libro deja nominalmente $345.000 en Semillas, $85.000 en Colchón y $65.000 en Buffer, pero el dictado dice que el resto de bolsillos quedó vacío — definir si se gastaron o quedaron apartados
+- [ ] Cuadrar los $7.600 de diferencia (Saldo teórico $972.400 vs dictado $980.000)
+- [ ] Confirmar Hetzner: dictado $50.000 en bolsillo vs $39.000 del libro (tope $60.000 − $21.000)
+- [ ] Confirmar remanentes nominales: Semillas $345.000 · Colchón $85.000 · Buffer $46.000 — Mr. Jair dice que quedaron vacíos; cuadrar en el corte del 25
 - [ ] Confirmar cuotas restantes de la deuda + tasa
 - [ ] Primer promedio de turnos rotativos (cuando lleguen)
 - [ ] Abrir contador de avance de las metas: 300M acumulado · Cámara
