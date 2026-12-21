@@ -144,6 +144,15 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 
 (Fig. 2-12: LC connectors codificados por color.)
 
+#### 🎯 Derivaciones punteadas y empalmes (NOTA DE EXAMEN) `[V: diapositiva 27, día 1]`
+
+![[fotos/dia1-24-derivaciones-punteadas-empalmes.png]]
+
+- **3.7** No se permite el uso de **derivaciones punteadas (bridged taps)** en el cableado horizontal (ej.: splitter, sangrado).
+- **3.8** **No se usan empalmes** en cableado horizontal de **par trenzado balanceado** (cobre).
+- **3.9** Fibra óptica: por el uso de terminaciones con pigtails, **máximo 2 empalmes** en cableado horizontal entre transmisor y receptor. **Con punto de consolidación (CP): hasta 4 empalmes**, siempre que la pérdida total quede dentro del presupuesto aceptado.
+- El diagrama muestra el CPE → FD/HC → TO(s) **sin derivación** (el TO doble está tachado) y los empalmes por fusión (foto de la derecha).
+
 #### Especificaciones de Fibra Óptica (ficha técnica) `[V: diapositiva 22, día 1]`
 
 ![[fotos/dia1-19-especificaciones-fibra-optica.png]]
@@ -459,6 +468,7 @@ Fuente: *NVIDIA Interconnect Cabling Requirements for InfiniBand NDR/XDR and 400
 - **IL máx. canal NVIDIA: 2 dB**, máx. 4 interfaces (2 pares mated), largos MM 50 m / MPO SM 500 m / LC SM 2 km.
 - **Largos DAC/ACC/AOC (200G/lane):** DAC 1.5 m, ACC 3 m, AOC >30 m.
 - **Código de colores (housing):** Multimodo → **Beige** OM1/OM2 · **Aqua** OM3/OM4 · **Erica Violet** OM4 · **Verde Lima** OM5. Monomodo → **Azul** PC/UPC · **Verde** APC.
+- **Derivaciones y empalmes:** sin bridged taps (3.7); sin empalmes en cobre (3.8); fibra → **máx. 2 empalmes**, con CP **hasta 4** (3.9).
 
 ## 🗂️ Glosario rápido
 - **RCDD:** Registered Communications Distribution Designer
