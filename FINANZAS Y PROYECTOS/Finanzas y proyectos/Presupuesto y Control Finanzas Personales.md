@@ -78,67 +78,67 @@ tags: [finanzas, presupuesto, bolsillos]
 
 ## 📒 Movimientos del ciclo (25 Nov → 20 Dic)
 
-| Fecha | Concepto | Categoría | Monto |
-|---|---|---|---:|
-| 25/11 | Spotify | Variables | $19.000 |
-| 25/11 | Comida calle | Variables | $8.000 |
-| 26/11 | Comida calle | Variables | $4.000 |
-| 26/11 | Carnes | Alimentación | $100.000 |
-| 26/11 | Combustible | Combustible | $60.000 |
-| 26/11 | Comida calle | Variables | $10.000 |
-| 26/11 | Pago deuda madre | Deuda | $150.000 |
-| 27/11 | Pago moto | Deuda | $300.000 |
-| 27/11 | Comida calle | Variables | $10.000 |
-| 27/11 | Pago Don Iván | Variables | $180.000 |
-| 27/11 | Impresión 3D | Variables | $20.000 |
-| 28/11 | Comida calle | Variables | $5.000 |
-| 28/11 | Cable | Variables | $40.000 |
-| 28/11 | Comida calle | Variables | $15.000 |
-| 28/11 | Comida calle | Variables | $12.000 |
-| 29/11 | Comida calle | Variables | $10.000 |
-| 29/11 | Ducha eléctrica | Variables | $80.000 |
-| 29/11 | Telefonía | Telefonía móvil | $20.000 |
-| 25–29/11 | Impuesto 4x1000 | Servicios | $1.500 |
-| 30/11 | Comida calle | Variables | $9.000 |
-| 30/11 | Comida calle | Variables | $7.900 |
-| 01/12 | Casco de seguridad | Variables | $40.000 |
-| 01/12 | Comida calle | Variables | $17.000 |
-| 02/12 | Comida calle | Variables | $6.000 |
-| 03/12 | Barbería | Barbería | $25.000 |
-| 03/12 | Mantenimiento moto | Variables | $100.000 |
-| 03/12 | Comida calle | Variables | $67.000 |
-| 04/12 | Mercado | Alimentación | $300.000 |
-| 06/12 | Comida calle | Variables | $16.000 |
-| 07/12 | Comida calle | Variables | $8.000 |
-| 09/12 | OpenRouter modelos IA | Hetzner + OpenRouter | $21.000 |
-| 09/12 | Comida calle | Variables | $21.000 |
-| 09/12 | Casco nuevo (reposición) | Colchón $315.000 + Semillas $315.000 | $630.000 |
-| 10/12 | Impuesto gobierno | Servicios | $2.000 |
-| 10/12 | Internet hogar | Servicios | $60.000 |
-| 10/12 | Tienda | Variables | $10.000 |
-| 11/12 | Restaurante | Variables | $4.000 |
-| 11/12 | Comida calle | Variables | $48.000 |
-| 12/12 | Preservativos | Variables | $12.000 |
-| 12/12 | Comida panadería | Variables | $12.000 |
-| 12/12 | Buñuelos | Variables | $10.000 |
-| 12/12 | Gimnasio | Gym | $80.000 |
-| 13/12 | Repuesto cauchos de campana | Variables | $24.000 |
-| 13/12 | Kit de rastra moto (sin montar) | Variables | $120.000 |
-| 15/12 | Mano de obra mecánico (cauchos campana + vainera) | Variables | $40.000 |
-| 15/12 | Jugos | Variables | $15.000 |
-| 15/12 | Arriendo | Arriendo | $550.000 |
-| 15/12 | Jabón | Variables | $10.200 |
-| 15/12 | Impuesto gobierno | Servicios | $5.000 |
-| 16/12 | Combustible | Combustible | $60.000 |
-| 16/12 | Domicilio medicamentos | Variables | $15.000 |
-| 18/12 | Pizza con compañeros | Variables | $95.000 |
-| 18/12 | Parqueadero | Variables | $20.000 |
-| 19/12 | Almuerzo con hermano | Variables | $36.000 |
-| 19/12 | Extensión + broca (mejoras hogar, TV) | Buffer hogar | $19.000 |
-| 20/12 | Comida calle | Variables | $21.000 |
-| 20/12 | Conectividad / redes | Telefonía móvil | $12.000 |
-| 20/12 | Pago de servicios | Servicios | $110.000 |
-| 20/12 | Barbería | Barbería | $25.000 |
+| Fecha    | Concepto                                           | Categoría                            |    Monto |
+| -------- | -------------------------------------------------- | ------------------------------------ | -------: |
+| 25/11    | Spotify                                            | Variables                            |  $19.000 |
+| 25/11    | Comida calle                                       | Variables                            |   $8.000 |
+| 26/11    | Comida calle                                       | Variables                            |   $4.000 |
+| 26/11    | Carnes                                             | Alimentación                         | $100.000 |
+| 26/11    | Combustible                                        | Combustible                          |  $60.000 |
+| 26/11    | Comida calle                                       | Variables                            |  $10.000 |
+| 26/11    | Pago deuda madre                                   | Deuda                                | $150.000 |
+| 27/11    | Pago moto                                          | Deuda                                | $300.000 |
+| 27/11    | Comida calle                                       | Variables                            |  $10.000 |
+| 27/11    | Pago Don Iván                                      | Variables                            | $180.000 |
+| 27/11    | Impresión 3D                                       | Variables                            |  $20.000 |
+| 28/11    | Comida calle                                       | Variables                            |   $5.000 |
+| 28/11    | Cable                                              | Variables                            |  $40.000 |
+| 28/11    | Comida calle                                       | Variables                            |  $15.000 |
+| 28/11    | Comida calle                                       | Variables                            |  $12.000 |
+| 29/11    | Comida calle                                       | Variables                            |  $10.000 |
+| 29/11    | Ducha eléctrica                                    | Variables                            |  $80.000 |
+| 29/11    | Telefonía                                          | Telefonía móvil                      |  $20.000 |
+| 25–29/11 | Impuesto 4x1000                                    | Servicios                            |   $1.500 |
+| 30/11    | Comida calle                                       | Variables                            |   $9.000 |
+| 30/11    | Comida calle                                       | Variables                            |   $7.900 |
+| 01/12    | Casco de seguridad                                 | Variables                            |  $40.000 |
+| 01/12    | Comida calle                                       | Variables                            |  $17.000 |
+| 02/12    | Comida calle                                       | Variables                            |   $6.000 |
+| 03/12    | Barbería                                           | Barbería                             |  $25.000 |
+| 03/12    | Mantenimiento moto                                 | Variables                            | $100.000 |
+| 03/12    | Comida calle                                       | Variables                            |  $67.000 |
+| 04/12    | Mercado                                            | Alimentación                         | $300.000 |
+| 06/12    | Comida calle                                       | Variables                            |  $16.000 |
+| 07/12    | Comida calle                                       | Variables                            |   $8.000 |
+| 09/12    | OpenRouter modelos IA                              | Hetzner + OpenRouter                 |  $21.000 |
+| 09/12    | Comida calle                                       | Variables                            |  $21.000 |
+| 09/12    | Casco nuevo (reposición)                           | Colchón $315.000 + Semillas $315.000 | $630.000 |
+| 10/12    | Impuesto gobierno                                  | Servicios                            |   $2.000 |
+| 10/12    | Internet hogar                                     | Servicios                            |  $60.000 |
+| 10/12    | Tienda                                             | Variables                            |  $10.000 |
+| 11/12    | Restaurante                                        | Variables                            |   $4.000 |
+| 11/12    | Comida calle                                       | Variables                            |  $48.000 |
+| 12/12    | Preservativos                                      | Variables                            |  $12.000 |
+| 12/12    | Comida panadería                                   | Variables                            |  $12.000 |
+| 12/12    | Buñuelos                                           | Variables                            |  $10.000 |
+| 12/12    | Gimnasio                                           | Gym                                  |  $80.000 |
+| 13/12    | Repuesto cauchos de campana                        | Variables                            |  $24.000 |
+| 13/12    | Kit de rastra moto (sin montar)                    | Variables                            | $120.000 |
+| 15/12    | Mano de obra mecánico (cauchos campana + valinera) | Variables                            |  $40.000 |
+| 15/12    | Jugos                                              | Variables                            |  $15.000 |
+| 15/12    | Arriendo                                           | Arriendo                             | $550.000 |
+| 15/12    | Jabón                                              | Variables                            |  $10.200 |
+| 15/12    | Impuesto gobierno                                  | Servicios                            |   $5.000 |
+| 16/12    | Combustible                                        | Combustible                          |  $60.000 |
+| 16/12    | Domicilio medicamentos                             | Variables                            |  $15.000 |
+| 18/12    | Pizza con compañeros                               | Variables                            |  $95.000 |
+| 18/12    | Parqueadero                                        | Variables                            |  $20.000 |
+| 19/12    | Almuerzo con hermano                               | Variables                            |  $36.000 |
+| 19/12    | Extensión + broca (mejoras hogar, TV)              | Buffer hogar                         |  $19.000 |
+| 20/12    | Comida calle                                       | Variables                            |  $21.000 |
+| 20/12    | Conectividad / redes                               | Telefonía móvil                      |  $12.000 |
+| 20/12    | Pago de servicios                                  | Servicios                            | $110.000 |
+| 20/12    | Barbería                                           | Barbería                             |  $25.000 |
 
 **Total del ciclo: $3.727.600** (Nov 25–30: $1.061.400 · Dic 1–20: $2.666.200)
 
