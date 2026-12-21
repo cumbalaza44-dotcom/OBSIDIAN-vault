@@ -100,6 +100,15 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 - Diagrama: **TR (Telecommunication Room)**: FD/HC → *Horizontal Cross-connect* → cable horizontal (**H**) → **MUTOA** → *Work Area Cables* (**W**) → equipos; **C** = largo del work area cable, **máx. 20 m** en el MUTOA (etiqueta "20m Max").
 - Idea: en oficina abierta los outlets se agrupan en un MUTOA (punto multiusuario) y los work area cords llegan a los puestos; por eso se etiqueta el máximo y se ubica en sitio fijo accesible.
 
+#### Diseño de Fibra Óptica Centralizada `[V: diapositiva 31, día 1]`
+
+![[fotos/dia1-28-diseno-fibra-optica-centralizada.png]]
+
+- Es una **alternativa al sistema distribuido** (cross-connects + equipo activo en cada cuarto): aquí el **equipo activo está centralizado en el cuarto de equipo (ER)** y la fibra llega directa al área de trabajo.
+- **Restringido al interior del edificio** (no se usa entre edificios).
+- Se permite una **interconexión o empalme** en la sala de telecomunicaciones entre el segmento **backbone intrabuilding** y el **horizontal** → da flexibilidad, manejabilidad y facilidad de migración a un sistema distribuido.
+- Diagrama: ER (equipment cabinet, *equipment cord or cross-connect equipment*) → **backbone cable** → TR → **horizontal cable** → TO → work area cord → equipo. La leyenda marca **Channel cabling — maximum length 100 m including cords**; `[?]` la etiqueta "cable backup" del ER no es legible.
+
 ### Terminaciones de cobre
 - 
 
