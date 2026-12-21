@@ -514,6 +514,22 @@ Tipos de cable soportados por el Sistema de Cableado Siemon en **backbone**:
 - Disponibilidad/caídas según **Uptime Institute**; TIA-942 (Anexo G) maneja la misma escala de 4 niveles (algunas fuentes citan 99.995 % para Tier IV). `[D]`
 - Relación con la lámina: los datos de **ubicación** (lejos de EMI, centro del piso, fuera de riesgo de agua, altura de inundación) son requisitos de **infraestructura del sitio** que alimentan el tier del DC; `[?]` falta este cuadro en la clase para confirmar cómo lo enmarca el instructor.
 
+### Acceso/Funcionalidad del cuarto de telecomunicaciones `[V: clase día 1 — lámina sin número]`
+
+![[fotos/dia1-35-acceso-funcionalidad-cuarto-telecom.png]]
+
+- **3.66** El cuarto de telecomunicaciones debe estar **dedicado a la función de telecomunicaciones** (no se comparte con otros usos del edificio).
+- **3.67** El acceso se permite **sólo al personal de servicio autorizado**; no debe compartirse con servicios del edificio que puedan interferir con los sistemas de telecomunicaciones ni usarse para servicios de mantenimiento del edificio.
+- Fotos: cuarto invadido por cables/cajas/alacena (izq. — ejemplo de lo prohibido) y el carro de aseo (der. — mantenimiento del edificio no debe entrar ni guardar cosas allí).
+
+### Cuarto de Equipos — piso medio y expansión `[V: clase día 1 — lámina sin número]`
+
+![[fotos/dia1-36-cuarto-de-equipos-piso-medio.png]]
+
+- En un edificio de varios pisos, el **Cuarto de Equipos** se recomienda **lejos de áreas que limiten su expansión**: ascensores, paredes fijas de soporte, áreas mecánicas.
+- Cuando sea práctico, ubicarlo en el **piso medio** y **cerca de las canalizaciones** que comunican con los cuartos de telecomunicaciones de los otros pisos → facilita el acceso y la expansión. `[V: dictado del instructor]`
+- Foto: gabinete de equipos en sala dedicada.
+
 ### Espacios de Telecomunicaciones — canalizaciones y cortafuegos `[V: diapositiva 36, día 1]`
 
 ![[fotos/dia1-33-espacios-telecomunicaciones-cortafuegos.png]]
