@@ -163,6 +163,29 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 - **3) Módulo transceptor + jumper de fibra** — transceiver extraíble (SFP/QSFP/OSFP) en cada puerto y un jumper de fibra entre ellos.
 - Diferencias por comparar (pendiente de ampliar en clase): alcance, costo, consumo, latencia, si el transceiver es reutilizable o queda "atado" al cable. `[?]`
 
+### Tipos de transceptores: SFP, QSFP-DD (dual density) y OSFP `[D: normas — ampliación]`
+
+**Idea central:** el factor de forma define cuántos carriles eléctricos lleva el módulo, su ancho en la jaula del switch y cuánto calor puede disipar. A igual velocidad por carril, más carriles = más velocidad total, pero también más consumo y necesidad de disipador.
+
+| Familia | Sigla | Carriles | Ancho típico | Uso típico |
+|---|---|---|---|---|
+| **SFP** | Small Form-factor Pluggable | 1 carril (1x) | ~14.5 mm | 1G/10G (SFP/SFP+), 25G (SFP28) |
+| **SFP DD** | SFP Double Density | **2 carriles (2x)** en la misma jaula de un SFP | ~14.5 mm | 50G (SFP56-DD: 2×25G), 100G (SFP56-DD 2×50G PAM4) |
+| **QSFP** | Quad SFP | 4 carriles (4x) | ~18.35 mm | 40G/100G (QSFP28), 200G (QSFP56) |
+| **QSFP DD** | QSFP Double Density | **8 carriles (8x)** en una jaula QSFP | ~18.35 mm | 400G (4×100G o 8×50G), **800G** (8×100G) |
+| **OSFP** | Octal SFP | **8 carriles (8x)** | ~22.58 mm, más alto y largo (~107 mm) | 400G (8×50G), **800G** (8×100G), **1.6T** (8×200G PAM4) |
+
+- **SFP DD (dual density en formato SFP):** duplica los lanes dentro del ancho de un SFP → 100G donde antes cabía un 25G/50G, sin cambiar la densidad frontal del switch.
+- **QSFP-DD (dual density en formato QSFP):** sucesor de QSFP28; mantiene las jaulas existentes y suma la segunda fila de contactos → 400G/800G con la misma anchura frontal.
+- **OSFP (octal):** formato nuevo, más grande, diseñado desde cero para 800G/1.6T; mayor volumen y disipador (IHS/RHS visto en la diapositiva 15) → mejor margen térmico, hasta ~15 W por módulo y camino claro a 1.6T (8×200G).
+- **QSFP224 / QSFP-DD224:** variantes de 224G por carril (PAM4) para 1.6T en formato QSFP-DD; la foto de la diapositiva 15 los cita como RHS/QSFP224 en breakouts 1:2 y 1:4.
+
+**Cómo elegir en IA** `[criterio de diseño]`
+- **400G:** QSFP-DD u OSFP (según jaula del switch/NIC).
+- **800G:** QSFP-DD u OSFP, ambos 8 carriles; decide la **jaula instalada** y el **presupuesto térmico/faceplate**.
+- **1.6T:** OSFP (8×200G) es la ruta dominante en NICs/GPU; QSFP-DD224 compite donde mandan las jaulas QSFP.
+- **Regla práctica:** no se mezclan formatos — la jaula del puerto del switch/NIC manda; el cableado (DAC/AOC/transceptor+jumper) debe ser del mismo factor de forma en ambos extremos o con breakout declarado.
+
 ### Mejores prácticas en diseños de cableado para IA utilizando Plug & Play (P&P) `[V: diapositiva 13, día 1]`
 
 ![[fotos/dia1-10-mejores-practicas-diseno-cableado-ia-pnp.png]]
@@ -588,6 +611,24 @@ Tipos de cable soportados por el Sistema de Cableado Siemon en **backbone**:
 
 - Ventaja de diseño: unificas servicios del edificio en **cableado estructurado de 1 par** (más barato, más delgado, longitudes largas con T1L) en vez de buses propietarios; `[?]` pendiente que el instructor pase la lámina de SPE para marcarla `[V]` y agregarla al repaso.
 
+### Tierras y puesta a tierra — todo equipo y rack aterrizado `[V: dictado del instructor]`
+
+**Por qué importa (objetivo):**
+- **Seguridad de personas y equipos** ante falla o contacto con energía.
+- **Referencia estable de tensión** y retorno correcto de corrientes → evita daños en electrónica, datos erráticos y resets.
+- **Drenaje de ruido/EMI** (blindajes, bandejas, armaduras) y protección ante **rayos/transitorios** y **bucles de tierra**.
+- **Cumplimiento**: NEC/NFPA 70 Art. 250, **ANSI/TIA-607** (bonding & grounding de telecomunicaciones), TIA-942, ISO/IEC 30129, BICSI. `[D: norma]`
+
+**Infraestructura de tierra `[D]`**
+- **TMGB / PBB** (primary bonding busbar) en el cuarto de entrada/equipo; **TGB** en cada cuarto de telecomunicaciones (barra de cobre con perforaciones).
+- **Conductores**: cable de cobre aislado **verde**, continuo, sin empalmes; tamaño según tabla (típico 6 AWG / 13.3 mm² para **rack bonding conductor**).
+- **Racks y gabinetes**: cada rack unido a la barra (**rack bonding conductor**, RBC) — nunca en cadena/"daisy chain", con terminales y **torque** correctos.
+- **Equipos**: el chasis queda aterrizado por el conductor de la PDU/cordón con tierra + el bonding del rack; **bandejas, canaletas, patch panels y armadura de fibra** también se bonded a la barra.
+- **DC**: cada fila/rack atado a la barra de fila → barra principal → sistema de tierra de la edificación; verificar **continuidad y resistencia** en preventivo.
+- **Criterio eléctrico:** resistencia máxima **≤ 5 Ω** entre cualquier par de puntos del sistema de grounding/bonding (TIA-607/BICSI TDMM); se mide con telurómetro/milli-ohmímetro. `[D]`
+
+- **Mensaje del instructor** `[V: dictado]`: **ningún** equipo ni rack se deja sin tierra; un equipo sin aterrizaje es un riesgo de seguridad y de falla. `[?]` pendiente la lámina de tierra para foto/`[V]`.
+
 ### Notas sueltas
 - **Fibra externa en zona interna: máximo 15 m** `[? dato dictado en clase — falta contexto: ¿aplica a AOC/DAC activos, jumpers o fibra troncal dentro del cuarto?]`
   - Texto literal del apunte: "tengo datos de fibra externa máximo 15 mts en zona interna". Por ampliar con el instructor.
@@ -665,6 +706,8 @@ Tipos de cable soportados por el Sistema de Cableado Siemon en **backbone**:
 - **Derivaciones y empalmes:** sin bridged taps (3.7); sin empalmes en cobre (3.8); fibra → **máx. 2 empalmes**, con CP **hasta 4** (3.9). **Fusión 0.04–0.08 dB** vs **mecánico 0.1–0.2 dB** típicos (3.51); en backbone el número lo fija el presupuesto de atenuación.
 - **Tiers TIA-942:** I Basic (1 ruta, sin redundancia) · II Redundant (N+1, 1 ruta) · III Concurrently Maintainable (2 rutas, mantiene sin parar) · IV Fault Tolerant (2 rutas activas independientes).
 - **BICSI 002:** 5 clases de disponibilidad **Class 0–4** (0 ruta única incompleta · 1 ruta única sin redundancia · 2 redundante N+1 · 3 concurrently maintainable · 4 fault tolerant); Class 1–4 ≈ Tier I–IV · y confiabilidad **F0–F4**.
+- **Tierras (TIA-607):** cada rack con **rack bonding conductor** (cobre verde, ~6 AWG) a la barra (TGB/TMGB), nunca en cadena; **≤5 Ω** entre puntos del sistema; todo equipo y rack aterrizados.
+- **Transceptores:** SFP 1× (hasta 25G) · **SFP DD 2×** (50/100G) · QSFP 4× · **QSFP-DD 8×** en jaula QSFP (400/800G) · **OSFP 8×**, más grande y térmico (800G/1.6T 8×200G). La jaula del puerto manda.
 
 ## 🗂️ Glosario rápido
 - **RCDD:** Registered Communications Distribution Designer
