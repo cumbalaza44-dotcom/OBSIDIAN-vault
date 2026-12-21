@@ -155,6 +155,16 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
   4. Back-end → **GPU nodes**
 - Punto clave: el enlace rojo entre los dos dominios muestra el cruce front-end ↔ back-end; el back-end de IA usa 800G y es donde más fibra/alta densidad se consume.
 
+### Interconexión entre puertos SFP — 3 tipos `[V: diapositiva 12, día 1]`
+
+![[fotos/dia1-09-interconexion-puertos-sfp-3-tipos.png]]
+
+- Escenario: **Switch (Side A) → Server (Side B)** por puerto SFP. "No todas las opciones de conexión son iguales; algunos ofrecen más valor."
+- **1) DAC** — Direct Attach Copper: cable de cobre directo con transceivers integrados en los extremos (sin módulos externos).
+- **2) AOC** — Active Optical Cable: cable de fibra con los transceptores ópticos integrados en los extremos.
+- **3) Módulo transceptor + jumper de fibra** — transceiver extraíble (SFP/QSFP/OSFP) en cada puerto y un jumper de fibra entre ellos.
+- Diferencias por comparar (pendiente de ampliar en clase): alcance, costo, consumo, latencia, si el transceiver es reutilizable o queda "atado" al cable. `[?]`
+
 ### Notas sueltas / preguntas al instructor
 - **Fibra externa en zona interna: máximo 15 m** `[? dato dictado en clase — falta contexto: ¿aplica a AOC/DAC activos, jumpers o fibra troncal dentro del cuarto?]`
   - Texto literal del apunte: "tengo datos de fibra externa máximo 15 mts en zona interna". Por ampliar con el instructor.
