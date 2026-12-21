@@ -291,6 +291,20 @@ Fuente: *NVIDIA Interconnect Cabling Requirements for InfiniBand NDR/XDR and 400
   - Elementos: *Sub-unit jacket*, *Ribbon*, *Strength member*, *Wrapping tape*, *Central strength member*, *Outer sheath*, *Strength member*, *Ripcord*.
   - Chaqueta exterior amarilla (single-mode).
 
+### Encima del panel de parcheo del rack — ARPP / CTR `[V: diapositiva 20, día 1]`
+
+![[fotos/dia1-17-arpp-encima-patch-panel-rack.png]]
+
+- **Siemon CTR** = rack de bandeja para cables montado **encima del patch panel del rack (ARPP = Above Rack Patch Panel)**. Solución para racks con poco espacio: el patch panel sale del rack y va arriba, en la bandeja.
+- **Evita colectores de refrigeración líquida y PDUs** dentro del rack (libera esos espacios).
+- **Crea un entorno de rack**:
+  - SCS instalado y **probado antes** de que el equipo se instale.
+  - Actualizaciones más eficientes.
+  - **Alimentación y refrigeración desde abajo; SCS desde arriba** (flujo separado).
+  - Crea **longitudes repetibles** para los cables de los equipos (jumpers idénticos, fáciles de reemplazar).
+- Disponible en **2U, 4U y 6U**; opciones de montaje versátiles.
+- Idea: al sacar el patcheo del rack, se gana espacio vertical para GPUs/PDUs/manifolds y el tendido queda ordenado por arriba.
+
 ### Notas sueltas
 - **Fibra externa en zona interna: máximo 15 m** `[? dato dictado en clase — falta contexto: ¿aplica a AOC/DAC activos, jumpers o fibra troncal dentro del cuarto?]`
   - Texto literal del apunte: "tengo datos de fibra externa máximo 15 mts en zona interna". Por ampliar con el instructor.
