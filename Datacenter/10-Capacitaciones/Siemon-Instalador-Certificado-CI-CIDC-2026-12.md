@@ -44,7 +44,10 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 ## 📝 Día 1 — Lunes 21/12
 
 ### Cableado estructurado — mejores prácticas
-- 
+- El **cableado estructurado** (cableado fijo/horizontal) se valida como **enlace permanente**: se certifica sin los jumpers. `[V: clase día 1]`
+  - **Enlace permanente** = cableado fijo (backbone + horizontal) hasta el patch panel / outlet, sin patch cords.
+  - **Jumpers** (patch cords / latiguillos) = tramo flexible que se agrega al final; se miden aparte y forman el **canal** junto con el enlace permanente.
+  - Pendiente de ampliar: longitud máxima del enlace permanente vs. canal, y por qué se certifica sin jumpers.
 
 ### Terminaciones de cobre
 - 
