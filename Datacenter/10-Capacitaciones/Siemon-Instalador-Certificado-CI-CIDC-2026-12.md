@@ -88,6 +88,22 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 - Temperaturas de entrada permitidas para el agua: **hasta 45 °C (113 °F)**. A esa temperatura, en muchos casos el agua se enfría con aire ambiente y/o agua fría (chilled water) **sin necesidad de intercambiador de calor**. `[V: diapositiva]`
 - Lo que se ve en la foto: bandeja de servidor con bloques fríos (cold plates) y tubería de agua/manifold sobre los componentes.
 
+#### Alcance de soluciones — desde ENI hasta EDA `[V: diapositiva 9, día 1]`
+
+![[fotos/dia1-05-soluciones-eni-hasta-eda.png]]
+
+- Esquema por zonas: **ENI → MDA → IDA** (dos filas con enlaces cruzados en línea punteada = redundancia / caminos alternos). `[V: diapositiva]`
+  - **ENI** (rojo): entrada de red externa / borde del cuarto.
+  - **MDA** (azul): Main Distribution Area — distribución principal.
+  - **IDA** (amarillo): Intermediate Distribution Area — distribución intermedia.
+  - Falta ampliar siglas con el instructor: qué significa exactamente ENI y EDA en la terminología Siemon `[?]`.
+- Soluciones mostradas en la lámina:
+  - **Lightverse 384F** — gabinete/ODF de alta densidad de fibra.
+  - **Ultra High (144F/U)** — alta densidad: 144 fibras por unidad de rack (1U).
+  - **Bundled trunk** — troncales agrupados.
+  - Detalles de gabinete: *Easy Access*, *Maximum Capacity*, *Protective Cable Entry*.
+  - Jumpers/trunks con conectores MPO/MTP y breakout (fan-out) a LC.
+
 ### Notas sueltas / preguntas al instructor
 - **Fibra externa en zona interna: máximo 15 m** `[? dato dictado en clase — falta contexto: ¿aplica a AOC/DAC activos, jumpers o fibra troncal dentro del cuarto?]`
   - Texto literal del apunte: "tengo datos de fibra externa máximo 15 mts en zona interna". Por ampliar con el instructor.
