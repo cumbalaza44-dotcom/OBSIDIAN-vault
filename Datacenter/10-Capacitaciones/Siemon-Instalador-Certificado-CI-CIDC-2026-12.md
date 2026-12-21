@@ -120,6 +120,16 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 - **3.32** El sistema de cableado Siemon exige que los cordones de equipo de fibra en el área de trabajo usen **conectores dúplex con posicionador de polaridad**: **estilo LC** y **estilo SC**.
 - Fotos: cordones dúplex LC/SC (colores azul/verde) y el kit de posicionador de polaridad.
 
+#### Salida de Fibra Óptica (TO) `[V: diapositiva 33, día 1]`
+
+![[fotos/dia1-30-salida-fibra-optica.png]]
+
+- **3.38** La salida de fibra debe:
+  - **Proteger el cable** de fibra óptica.
+  - Proveer mecanismo que asegure un **radio mínimo de curvatura de 25 mm (1 in)**.
+  - **Almacenar al menos 1 m (3 ft)** de dos fibras de tubo apretado, con o sin forro, para efectos de terminación.
+- Fotos: caja/outlet de fibra con guía de curvatura y espiral de almacenamiento (izq.) y caja abierta con gestor de holgura (der.).
+
 ### Terminaciones de cobre
 - 
 
