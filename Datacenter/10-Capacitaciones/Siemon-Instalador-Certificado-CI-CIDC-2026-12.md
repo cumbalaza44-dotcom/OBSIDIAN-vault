@@ -104,6 +104,14 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
   - Detalles de gabinete: *Easy Access*, *Maximum Capacity*, *Protective Cable Entry*.
   - Jumpers/trunks con conectores MPO/MTP y breakout (fan-out) a LC.
 
+#### Muestra práctica — conector MPO/MTP `[V: muestra en mano, día 1]`
+
+![[fotos/dia1-06-conector-mpo-mtp-muestra.png]]
+
+- Conector **MPO/MTP** en fibra **amarilla → single-mode (OS2)**, cubierta **verde → pulido APC (angled)** y lengüeta/pestillo azul de extracción (push-pull). `[V: foto]`
+- Se ve la cara frontal con la guía de alineación y el cuerpo con el pestillo para bloquear en el adaptador; el cable es un multi-fibra (troncal).
+- Por confirmar: número de fibras del conector (12/24) y si es MTP (marca Siemon/US Conec) vs MPO genérico `[?]`.
+
 ### Notas sueltas / preguntas al instructor
 - **Fibra externa en zona interna: máximo 15 m** `[? dato dictado en clase — falta contexto: ¿aplica a AOC/DAC activos, jumpers o fibra troncal dentro del cuarto?]`
   - Texto literal del apunte: "tengo datos de fibra externa máximo 15 mts en zona interna". Por ampliar con el instructor.
