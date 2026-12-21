@@ -91,9 +91,9 @@ tags: [finanzas, presupuesto, bolsillos]
 | 03/12    | Mantenimiento moto       | Variables                            | $100.000 |
 | 03/12    | Comida calle             | Variables                            |  $67.000 |
 | 04/12    | Mercado                  | Alimentación                         | $300.000 |
-| 09/12    | OpenRouter modelos IA    | Hetzner + OpenRouter                 |  $21.000 |
+| 07/12    | OpenRouter modelos IA    | Hetzner + OpenRouter                 |  $21.000 |
 | 09/12    | Comida calle             | Variables                            |  $21.000 |
-| 09/12    | Casco nuevo (reposición) | Colchón $315.000 + Semillas $315.000 | $630.000 |
+| 08/12    | Casco nuevo (reposición) | Colchón $315.000 + Semillas $315.000 | $630.000 |
 |          |                          |                                      |          |
 |          |                          |                                      |          |
 
