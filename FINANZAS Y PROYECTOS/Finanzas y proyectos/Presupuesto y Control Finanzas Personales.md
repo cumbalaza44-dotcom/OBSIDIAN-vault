@@ -147,6 +147,49 @@ tags: [finanzas, presupuesto, bolsillos]
 
 ---
 
+## 🧭 Diagnóstico del ciclo (20/12) — puntos críticos
+
+### La foto
+
+- Gasto **$3.717.600** contra ingreso base **$3.300.000** = **113%**. El ciclo solo cerró en positivo por la **prima ($1.390.000)**. Sin prima, el déficit era **−$417.600**: más de lo que había en cuenta. **La prima tapó la hemorragia, no la curó.**
+- **Variables: $1.197.100 contra un tope de $200.000 = 599%.** Es el desfase central. Desglose: **comida fuera $476.900 (40%)** · **moto $324.000 (27%)** · casa/salud/otros $216.200 (18%) · préstamo a Don Iván $180.000 (15%, debe retornar).
+- **Servicios 137%** ($178.500 / $130.000): solo internet ($60.000) + pago de servicios ($110.000) ya suman $170.000 → **el tope nace mal calibrado**, no es un exceso de consumo.
+- **Fijos al 97%**: la estructura se come casi todo el ingreso (Arriendo 100%, Alimentación 100%, Deuda 100%, Barbería 100%, Combustible 92%, Móvil 91%).
+- **Semillas solo $315.000 y Colchón volvió a cero**: el capital de crecimiento terminó subsidiando la vida diaria. Se rompió la regla "Semillas no se toca".
+- **Remanentes fantasma:** el libro deja $345.000 en Semillas, $85.000 en Colchón y $46.000 en Buffer, pero la plata real en bolsillos son $150.000 (50 gym · 50 formación · 50 hetzner). O el libro o el bolsillo mienten: hay que cuadrar en el corte.
+- **Fuga de Hetzner:** hay $50.000 en el bolsillo y el libro dice $39.000 → ~$11.000 sin explicar = registro incompleto.
+- **Faltaron $7.600 para cuadrar** contra tu saldo: coincide con los impuestos chicos (4x1000 de $200–$500) que no se registran uno a uno.
+
+### Riesgos, por orden de impacto
+
+1. **Variables sin freno** — se come ~$1M/mes; el tope de $200.000 no es realista frente al uso.
+2. **Topes mal calibrados** — Servicios y Variables no reflejan lo que la vida cuesta; un tope que siempre se rompe deja de ser control.
+3. **Colchón que nunca crece** — se usa para la primera emergencia (casco) y vuelve a $0.
+4. **Semillas sin acumulación real** — sin ese bolsillo no hay 300M; si se gasta, es solo un fondo de gastos más.
+5. **Gasto de plata que "está" en el libro pero no en la mano** — riesgo de sobregiro silencioso.
+6. **Compras grandes sin fondo** (casco $630.000, kit de arrastre $120.000): rompen bolsillos y obligan a malabarear.
+
+### Propuestas de control (para el ciclo 25/12 → 25/1)
+
+1. **Recalibrar topes a la realidad** (no al deseo): Servicios $130.000 → $180.000; crear bolsillo **Impuestos y banco** ($15.000/mes) para los 4x1000; partir Variables en tres: **Comida fuera** (tope $200.000), **Moto** (tope $150.000), **Casa/salud** (tope $80.000).
+2. **Regla del cero:** no se gasta de un bolsillo vacío. Si no hay saldo, no hay compra — no se "pide prestado" a otro sin orden explícita.
+3. **Semillas primero el día 25:** apartar el aporte ($660.000) antes de cualquier gasto. Es el único bolsillo que persigue los 300M y no se toca.
+4. **Fondo para compras grandes:** lo que pase de $100.000 se planea con un mes de anticipación en un bolsillo propio (sinking fund), no se financia del mes.
+5. **Comida fuera ≤ $200.000/mes** (este ciclo: $476.900). Es el ahorro más rápido y sin dolor: −$275.000 al mes.
+6. **Registro el mismo día, sin excepción** — los impuestos chicos también (van en "Impuestos y banco").
+7. **Regla de la prima/ingreso extra:** 100% a Semillas o Colchón, nunca a gasto corriente. Lo extraordinario financia capital, no estilo de vida.
+8. **Cuadre semanal de 5 minutos** (domingo) y **corte formal el 25** con anexo a este diagnóstico.
+
+### La meta de 300M — la verdad numérica
+
+$300.000.000 = **$25.000.000/mes**. Con ingreso base de $3.300.000 y gasto ~$3.700.000, **recortar no alcanza**: el ahorro máximo realista ronda $500.000–$1.000.000/mes, que sirve para crecer el Colchón y la base, no la meta. La brecha solo se cierra **multiplicando Semillas** (negocio, ads, trading): cada $1.000.000 de capital con retorno del 10% mensual ≈ $100.000/mes. Meta realista para el próximo ciclo: **gastar ≤ $3.300.000, no tocar Semillas, y aportar $660.000 completos al capital**.
+
+### Conclusión
+
+El ciclo 25 Nov–25 Dic fue un mes de **gasto pagado con la prima**: 113% del presupuesto base, con el exceso cubierto por el ingreso extraordinario. Lo bueno: la cuenta ya está escrita, auditable y al día — el dato existe. Lo malo: el patrón sigue siendo "gastar lo que entra". La vara para el ciclo que arranca el 25: el ingreso ordinario cubre fijos + colchón + semillas, y todo ingreso extra va a capital. Tres palancas mueven la aguja: **(1) tope real a la comida fuera, (2) topes recalibrados a la realidad, (3) Semillas se aparta el día 25 y no se toca.** Sin esas tres, el presupuesto es un registro de lo que pasó, no un instrumento de control.
+
+---
+
 ## 📐 Reglas de operación (permanentes)
 
 1. **Reporte:** fecha + concepto + monto (+ categoría si la sabe) → se anota el mismo día en la tabla del ciclo. Todo gasto con dinero real queda registrado; lo no registrado no existe para el cruce.
@@ -213,8 +256,8 @@ tags: [finanzas, presupuesto, bolsillos]
 
 ## ⏭️ Pendientes
 
-- [ ] Cuadrar los $7.600 de diferencia (Saldo teórico $972.400 vs dictado $980.000)
-- [ ] Confirmar Hetzner: dictado $50.000 en bolsillo vs $39.000 del libro (tope $60.000 − $21.000)
+- [x] $7.600 de diferencia: explicado como impuestos pequeños (4x1000) no registrados — estimación aceptada (20/12)
+- [ ] Hetzner: hay $50.000 en el bolsillo vs $39.000 del libro → fuga de ~$11.000 sin identificar; revisar movimientos
 - [ ] Confirmar remanentes nominales: Semillas $345.000 · Colchón $85.000 · Buffer $46.000 — Mr. Jair dice que quedaron vacíos; cuadrar en el corte del 25
 - [ ] Confirmar cuotas restantes de la deuda + tasa
 - [ ] Primer promedio de turnos rotativos (cuando lleguen)
