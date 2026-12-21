@@ -279,6 +279,18 @@ Fuente: *NVIDIA Interconnect Cabling Requirements for InfiniBand NDR/XDR and 400
 - **Gestores de cables opcionales** delanteros y traseros.
 - Pendiente: cuántos módulos exactos trae el panel (la imagen muestra 8) y si las cifras 3456 F / 576 F son **por panel** o por **gabinete completo** `[?]`.
 
+### Bulk I/O Rollable Ribbon Fiber — fibra óptica de alta densidad de hilos `[V: diapositiva 19, día 1]`
+
+![[fotos/dia1-16-bulk-io-rollable-ribbon-fiber.png]]
+
+- **Ribbon enrollable IBR de 200 µm en base 16** (fibras en cinta enrollable, 16 fibras por ribbon).
+- Capacidades: **864, 3456 y 6912 fibras**.
+- Fibra **ITU-T G.657.A1 o A2** (curvatura reducida — bending insensitive, ver gráfico de radio de curvatura vs fibra G.652).
+- **I/O OFNR, LS0H** (jacket plenum / low smoke zero halogen).
+- Composición del cable (ejemplo 3456 F): **12 × 288F sub-units** = 12 × (18 ribbons × 16F) → 3456 fibras `[cálculo]`:
+  - Elementos: *Sub-unit jacket*, *Ribbon*, *Strength member*, *Wrapping tape*, *Central strength member*, *Outer sheath*, *Strength member*, *Ripcord*.
+  - Chaqueta exterior amarilla (single-mode).
+
 ### Notas sueltas
 - **Fibra externa en zona interna: máximo 15 m** `[? dato dictado en clase — falta contexto: ¿aplica a AOC/DAC activos, jumpers o fibra troncal dentro del cuarto?]`
   - Texto literal del apunte: "tengo datos de fibra externa máximo 15 mts en zona interna". Por ampliar con el instructor.
