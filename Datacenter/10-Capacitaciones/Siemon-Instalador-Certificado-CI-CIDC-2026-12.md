@@ -62,6 +62,17 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 - Diagrama: **FD** (floor distributor / patch panel) → *horizontal cabling* → **TO** (outlet) → *equipment cord*. El **canal** = el enlace permanente + los cords de equipo y de patch.
 - Pendiente: la lámina de **enlace permanente** (el cableado fijo, sin cords) — queda anotado para la siguiente diapositiva `[?]`.
 
+#### Topología — estrella con distribuidor de piso (FD/HC) `[V: diapositiva 26, día 1]`
+
+![[fotos/dia1-23-topologia-estrella-distribuidor-piso.png]]
+
+> 3.2 La topología física del cableado horizontal deberá estar configurada como **topología de estrella**, con cada salida/conector de telecomunicaciones (**TO**) conectada a un **distribuidor de piso (FD/HC)**.
+
+- Jerarquía del diagrama: **BD/MC** (distribuidor de edificio / main cross-connect) → *backbone cabling* → **FD/HC** (floor distributor / horizontal cross-connect) → *horizontal cabling* → **TO** (outlet).
+- **CP opcional** (consolidation point) entre FD/HC y los TO: punto de consolidación con varios TO agrupados.
+- Líneas punteadas entre FD/HC y entre BD/MC = enlaces de backbone/redundancia entre distribuidores.
+- Regla: cada TO va **directo (en estrella)** a su FD/HC — sin cascadas ni derivaciones entre outlets.
+
 ### Terminaciones de cobre
 - 
 
