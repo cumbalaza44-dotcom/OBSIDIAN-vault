@@ -205,6 +205,24 @@ Esquema izquierdo (dos casos de interconexión):
 - Partes citadas en la lámina: `2x LVM3-MPO-DN-A` (adapter plate 8 puertos Type-A) y `16 x C2P2FF-xx-B` (jumper 8F MTP(A) a MTP(A), Base-8 Type B, OS2) `[? part numbers leídos de la foto — verificar]`.
 - Idea: con P&P el tendido se arma como **estructurado** (trunk fijo + jumpers cortos) y se escala agregando jumpers/trunks sin rehacer todo; la ventaja es en despliegue y mantenimiento, no solo en pérdida.
 
+### Roadmap HIS — OSFP 1.6T (200G por lane, PAM4) `[V: diapositiva 15, día 1]`
+
+![[fotos/dia1-12-roadmap-his-osfp-1.6t.png]]
+
+**Largos máximos por tipo (200G por lane, PAM4)** — importante:
+- **DAC (cobre pasivo): 1.5 m** → máximo 1.5 m, no 2 m.
+- **Active Copper (ACC, cobre activo): 3 m**.
+- **AOC (fibra activa): > 30 m**.
+
+**Roadmap**: `up to 800G AOC/XOC/XCR` y `LPO/XPO/XLR` lanzados en **2025H2**; **1.6T Copper Products** en **2026H1 (TBD)**; **1.6T Fiber Products** en **2026H2 (TBD)**.
+
+**Configuraciones de breakout (Ethernet y XDR):**
+- 1:1 — OSFP-HIS/RHS 1.6T → CR8/SR8 a CR8/SR8.
+- 1:2 — OSFP-IHS 1.6T → CR8/SR8 a **CR4/SR4** (OSFP-RHS o QSFP224) **800G**.
+- 1:4 — OSFP-IHS 1.6T → CR8/SR8 a **CR2/SR2** (OSFP-RHS o QSFP224) **400G**.
+
+**Siglas**: `IHS` = Integrated Heatsink · `RHS` = Riding Heatsink (Flat Top).
+
 ### Notas sueltas / preguntas al instructor
 - **Fibra externa en zona interna: máximo 15 m** `[? dato dictado en clase — falta contexto: ¿aplica a AOC/DAC activos, jumpers o fibra troncal dentro del cuarto?]`
   - Texto literal del apunte: "tengo datos de fibra externa máximo 15 mts en zona interna". Por ampliar con el instructor.
