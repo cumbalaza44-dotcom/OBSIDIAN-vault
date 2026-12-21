@@ -61,39 +61,41 @@ tags: [finanzas, presupuesto, bolsillos]
 
 ## 📒 Movimientos del ciclo (25 Nov → hoy)
 
-| Fecha | Concepto | Categoría | Monto |
-|---|---|---|---:|
-| 25/11 | Spotify | Variables | $19.000 |
-| 25/11 | Comida calle | Variables | $8.000 |
-| 26/11 | Comida calle | Variables | $4.000 |
-| 26/11 | Carnes | Alimentación | $100.000 |
-| 26/11 | Combustible | Combustible | $50.000 |
-| 26/11 | Comida calle | Variables | $10.000 |
-| 26/11 | Pago deuda madre | Deuda | $150.000 |
-| 27/11 | Pago moto | Deuda | $300.000 |
-| 27/11 | Comida calle | Variables | $10.000 |
-| 27/11 | Pago Don Iván | Variables | $180.000 |
-| 27/11 | Impresión 3D | Variables | $20.000 |
-| 28/11 | Comida calle | Variables | $5.000 |
-| 28/11 | Cable | Variables | $40.000 |
-| 28/11 | Comida calle | Variables | $15.000 |
-| 28/11 | Comida calle | Variables | $12.000 |
-| 29/11 | Comida calle | Variables | $10.000 |
-| 29/11 | Ducha eléctrica | Variables | $80.000 |
-| 29/11 | Telefonía | Móvil | $20.000 |
-| 25–29/11 | Impuesto 4x1000 | Servicios | $1.500 |
-| 30/11 | Comida calle | Variables | $9.000 |
-| 30/11 | Comida calle | Variables | $7.900 |
-| 01/12 | Casco de seguridad | Variables | $40.000 |
-| 01/12 | Comida calle | Variables | $17.000 |
-| 02/12 | Comida calle | Variables | $6.000 |
-| 03/12 | Barbería | Barbería | $22.000 |
-| 03/12 | Mantenimiento moto | Variables | $100.000 |
-| 03/12 | Comida calle | Variables | $67.000 |
-| 04/12 | Mercado | Alimentación | $300.000 |
-| 09/12 | OpenRouter modelos IA | Hetzner + OpenRouter | $21.000 |
-| 09/12 | Comida calle | Variables | $21.000 |
-| 09/12 | Casco nuevo (reposición) | Colchón $315.000 + Semillas $315.000 | $630.000 |
+| Fecha    | Concepto                 | Categoría                            |    Monto |
+| -------- | ------------------------ | ------------------------------------ | -------: |
+| 25/11    | Spotify                  | Variables                            |  $19.000 |
+| 25/11    | Comida calle             | Variables                            |   $8.000 |
+| 26/11    | Comida calle             | Variables                            |   $4.000 |
+| 26/11    | Carnes                   | Alimentación                         | $100.000 |
+| 26/11    | Combustible              | Combustible                          |  $50.000 |
+| 26/11    | Comida calle             | Variables                            |  $10.000 |
+| 26/11    | Pago deuda madre         | Deuda                                | $150.000 |
+| 27/11    | Pago moto                | Deuda                                | $300.000 |
+| 27/11    | Comida calle             | Variables                            |  $10.000 |
+| 27/11    | Pago Don Iván            | Variables                            | $180.000 |
+| 27/11    | Impresión 3D             | Variables                            |  $20.000 |
+| 28/11    | Comida calle             | Variables                            |   $5.000 |
+| 28/11    | Cable                    | Variables                            |  $40.000 |
+| 28/11    | Comida calle             | Variables                            |  $15.000 |
+| 28/11    | Comida calle             | Variables                            |  $12.000 |
+| 29/11    | Comida calle             | Variables                            |  $10.000 |
+| 29/11    | Ducha eléctrica          | Variables                            |  $80.000 |
+| 29/11    | Telefonía                | Móvil                                |  $20.000 |
+| 25–29/11 | Impuesto 4x1000          | Servicios                            |   $1.500 |
+| 30/11    | Comida calle             | Variables                            |   $9.000 |
+| 30/11    | Comida calle             | Variables                            |   $7.900 |
+| 01/12    | Casco de seguridad       | Variables                            |  $40.000 |
+| 01/12    | Comida calle             | Variables                            |  $17.000 |
+| 02/12    | Comida calle             | Variables                            |   $6.000 |
+| 03/12    | Barbería                 | Barbería                             |  $22.000 |
+| 03/12    | Mantenimiento moto       | Variables                            | $100.000 |
+| 03/12    | Comida calle             | Variables                            |  $67.000 |
+| 04/12    | Mercado                  | Alimentación                         | $300.000 |
+| 09/12    | OpenRouter modelos IA    | Hetzner + OpenRouter                 |  $21.000 |
+| 09/12    | Comida calle             | Variables                            |  $21.000 |
+| 09/12    | Casco nuevo (reposición) | Colchón $315.000 + Semillas $315.000 | $630.000 |
+|          |                          |                                      |          |
+|          |                          |                                      |          |
 
 **Total del ciclo: $2.275.400** (Nov 25–30: $1.051.400 · Dic 1–18: $1.224.000)
 
