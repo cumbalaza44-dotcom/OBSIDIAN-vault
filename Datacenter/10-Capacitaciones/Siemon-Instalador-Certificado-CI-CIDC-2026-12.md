@@ -55,8 +55,23 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 ### Terminaciones de fibra óptica
 - 
 
+### Energía y refrigeración — KW máx. por bastidor (chips NVIDIA) `[V: diapositiva 6, día 1]`
+
+![[fotos/dia1-02-kw-max-por-bastidor-nvidia.png]]
+
+| NVIDIA Roadmap | 2024 — GB200 NVL36/72 | 2025 — GB300 NVL72 | 2026 — R100 | 2027 — Rubin Ultra |
+|---|---|---|---|---|
+| Accelerator | Blackwell | Blackwell | Rubin | Rubin |
+| Peak Rack Density (kW) | **132** | **163** | **303** | **819** |
+| % de volumen en formato rack-scale | 67% | 69% | — | — |
+| Total MWs shipped with highest density SKU | — | — | — | — |
+
+- Lectura: la densidad por bastidor casi se **sextuplica** en 4 años (132 → 819 kW) → la refrigeración (líquido) y la energía del cuarto son el límite, no el cableado. `[V: diapositiva]`
+- Implicación para conectividad: más potencia y más densidad aprietan el tendido interno → fibra externa corta, gestión térmica, radio de curvatura.
+
 ### Notas sueltas / preguntas al instructor
-- 
+- **Fibra externa en zona interna: máximo 15 m** `[? dato dictado en clase — falta contexto: ¿aplica a AOC/DAC activos, jumpers o fibra troncal dentro del cuarto?]`
+  - Texto literal del apunte: "tengo datos de fibra externa máximo 15 mts en zona interna". Por ampliar con el instructor.
 
 ---
 
