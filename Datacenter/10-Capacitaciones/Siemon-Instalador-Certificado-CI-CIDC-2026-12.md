@@ -193,6 +193,18 @@ Esquema izquierdo (dos casos de interconexión):
 - **Conclusión de la lámina:** *"El cableado estructurado (paneles de conexión) requiere componentes ULL"* → para IA se exige **Ultra Low Loss** en patch/trunk/paneles; en ULL los troncos van en APC y el presupuesto de pérdida se hace con IL máx. desde el diseño.
 - Regla práctica: **MM solo hasta ≤50 m** (OM3/OM4); a distancias mayores del tramo de IA se usa **SM OS2**.
 
+### Efficient Cabling Scale-Out — Leaf Switch a Spine Switch `[V: diapositiva 14, día 1]`
+
+![[fotos/dia1-11-efficient-cabling-scale-out-leaf-spine.png]]
+
+- **Arquitectura**: 4 spines de **800G** interconectados en malla completa con las hojas (leaf) que sirven a **2 GPU Pods** (~400G GPU Nodes); el spine-lo hoja es el "scale-out".
+- **Cableado estructurado MPO/MTP** — single/multimode:
+  - Trunks de **128 fibras MTP(A/P) a MTP(A/P) Base-8 Type B OS2 ULL** (dos troncales en la lámina) que llegan a **adapter plates de 8 puertos Type-A MPO/MTP**.
+  - Breakouts **8 Fiber MTP(A/U) a MTP(A/U) Base-8 Type B OS2** (jumpers) desde cada adapter plate hacia los puertos de los switches (16 por lado) y hacia cada nodo.
+  - Orden: switch → jumper 8F → adapter plate → trunk 128F → adapter plate → jumpers → nodo/leaf.
+- Partes citadas en la lámina: `2x LVM3-MPO-DN-A` (adapter plate 8 puertos Type-A) y `16 x C2P2FF-xx-B` (jumper 8F MTP(A) a MTP(A), Base-8 Type B, OS2) `[? part numbers leídos de la foto — verificar]`.
+- Idea: con P&P el tendido se arma como **estructurado** (trunk fijo + jumpers cortos) y se escala agregando jumpers/trunks sin rehacer todo; la ventaja es en despliegue y mantenimiento, no solo en pérdida.
+
 ### Notas sueltas / preguntas al instructor
 - **Fibra externa en zona interna: máximo 15 m** `[? dato dictado en clase — falta contexto: ¿aplica a AOC/DAC activos, jumpers o fibra troncal dentro del cuarto?]`
   - Texto literal del apunte: "tengo datos de fibra externa máximo 15 mts en zona interna". Por ampliar con el instructor.
