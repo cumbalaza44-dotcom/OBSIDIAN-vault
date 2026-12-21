@@ -98,6 +98,15 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 - **Idea del tramo:** la pérdida total del enlace es la **sumatoria** de todas las conexiones y empalmes a lo largo del canal (jumper + trunk + módulo + adaptadores, ida y vuelta). Cada 0.05–0.10 dB que ahorra un conector se multiplica por el número de puntos → la ganancia real está a nivel de **presupuesto de enlace (link loss budget)**. `[V: clase]`
 - Lectura: en ULL Siemon va **0.05–0.10 dB mejor por conexión** que el competidor (LC 0.20 vs 0.25; MPO 0.30 vs 0.35; módulo 0.50 vs 0.60). En un tramo con ~6–8 conexiones la diferencia suma ~0.5–0.8 dB. `[? cálculo de ejemplo]`
 
+#### Conectividad — tipos de conectores (LC, SC, MPO/MTP) `[V: diapositiva 23, día 1]`
+
+![[fotos/dia1-20-conectividad-lc-sc-mpo-mtp.png]]
+
+- **SC Connector** (Fig. 2-7): conector **push-pull cuadrado**, férula de 2.5 mm; en la foto, **dúplex** (dos SC unidos por clip) con housing azul (UPC) sobre fibra amarilla SM.
+- **LC Connector** (Fig. 2-8): conector **pequeño** (Small Form Factor), férula de 1.25 mm, con pestillo tipo clip/Latch; en la foto **dúplex** con housing azul (UPC).
+- **MPO/MTP Connector** (Fig. 2-9): conector **multi-fibra** rectangular con pestillo y housing **verde (APC)**; una sola férula para 8/12/16/24 fibras; el MTP es la versión mejorada de US Conec/Siemon del MPO.
+- Detalle por confirmar: en la foto el SC/LC son **SM azul = UPC** (no APC verde) — coherencia con la tabla de requisitos `[?]`.
+
 #### Especificaciones de Fibra Óptica (ficha técnica) `[V: diapositiva 22, día 1]`
 
 ![[fotos/dia1-19-especificaciones-fibra-optica.png]]
