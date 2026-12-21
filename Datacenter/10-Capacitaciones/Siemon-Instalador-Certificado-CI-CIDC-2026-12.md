@@ -169,6 +169,18 @@ Tipos de cable soportados por el Sistema de Cableado Siemon en **backbone**:
 
 (Nota: OM1/OM2 no aparecen en la lista de backbone → el backbone MM arranca en OM3.)
 
+### Espacios de Telecomunicaciones — canalizaciones y cortafuegos `[V: diapositiva 36, día 1]`
+
+![[fotos/dia1-33-espacios-telecomunicaciones-cortafuegos.png]]
+
+**Regulaciones, códigos y estándares**
+- **3.60** Se deben cumplir todos los estándares, códigos y regulaciones aplicables.
+
+**Canalizaciones**
+- **3.61** Las **mangas, ranuras y perforaciones** no deben dejarse abiertas, salvo durante la instalación del cable; se usan **sistemas cortafuego** adecuados según los estándares/códigos/reglamentos, de tal forma que puedan **reabrirse y sellarse sin dañar la planta de cableado** instalada.
+- **3 tipos de materiales de aislamiento recinto a recinto (protección contra incendios)** `[V: dictado del instructor — falta precisar cuáles 3]` `[?]` → se anota: se pasan de un recinto a otro con sellos/aislamientos cortafuego; falta el nombre de los 3 materiales (candidatos típicos: espuma/masilla intumescente, almohadillas o cojines, collarines/cinta).
+- Fotos: peinado de cables en rack (izq.) y paso de bandejas por muro con **barrera cortafuego roja** en la penetración (der.).
+
 ### Cableado Backbone — resumen de lo visto `[V: días 1]`
 
 - **Medios reconocidos (Siemon):** par trenzado balanceado 100 Ω 4 pares; multipar UTP 100 Ω (solo voz); fibra MM **OM3/OM4/OM5**; fibra SM **OS1/OS2**.
