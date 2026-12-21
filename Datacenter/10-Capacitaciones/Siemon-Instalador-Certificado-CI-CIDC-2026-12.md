@@ -490,6 +490,16 @@ Tipos de cable soportados por el Sistema de Cableado Siemon en **backbone**:
 
 (Nota: OM1/OM2 no aparecen en la lista de backbone → el backbone MM arranca en OM3.)
 
+### Ubicación de los Espacios de Telecomunicaciones `[V: clase día 1 — lámina sin número]`
+
+![[fotos/dia1-34-ubicacion-espacios-telecomunicaciones.png]]
+
+- **3.64 — Lejos de fuentes EMI:** los espacios de telecomunicaciones deben ubicarse **lo más lejos posible** de cables y transformadores de energía, balastos electrónicos, fuentes y transmisores RF, motores grandes y generadores, radiotransmisores, equipos de Rayos X, radares, etc.
+- **3.23 — Centro del piso y acceso público:** para optimizar la topología en estrella del cableado horizontal y evitar cuartos adicionales, el cuarto de telecomunicaciones se ubica **cerca del centro geográfico del piso** que atiende y debe ser **accesible desde áreas públicas**.
+- **3.65 — Agua:** no se ubican **por debajo del nivel del agua** salvo con medidas preventivas contra filtración; no deben contener **tuberías o ductos de agua** salvo los necesarios para el soporte de los equipos de la sala.
+- **Altura por inundaciones** `[V: dictado del instructor]` `[?]`: ubicar a **altura suficiente por encima de las últimas inundaciones — hasta 80 años en el pasado**. Confirmar el número exacto que dio el instructor (80 años).
+- Fotos: sala inundable/al lado de tanques (izq.) y cuarto con tuberías de agua (der.) — ejemplos de lo que se debe evitar.
+
 ### Espacios de Telecomunicaciones — canalizaciones y cortafuegos `[V: diapositiva 36, día 1]`
 
 ![[fotos/dia1-33-espacios-telecomunicaciones-cortafuegos.png]]
