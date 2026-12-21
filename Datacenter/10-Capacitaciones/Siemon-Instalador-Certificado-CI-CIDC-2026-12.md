@@ -169,6 +169,14 @@ Tipos de cable soportados por el Sistema de Cableado Siemon en **backbone**:
 
 (Nota: OM1/OM2 no aparecen en la lista de backbone → el backbone MM arranca en OM3.)
 
+### Cableado Backbone — resumen de lo visto `[V: días 1]`
+
+- **Medios reconocidos (Siemon):** par trenzado balanceado 100 Ω 4 pares; multipar UTP 100 Ω (solo voz); fibra MM **OM3/OM4/OM5**; fibra SM **OS1/OS2**.
+- **Empalmes (3.51):** en backbone el número se limita al que aguante el **presupuesto de atenuación del enlace** — fusión **0.04–0.08 dB** vs mecánico **0.1–0.2 dB** típicos.
+- **Inventario:** hoja de atenuación (fibra + empalmes + conectores contra el presupuesto de 2 dB) y conteo de **hilos usados/reserva** del cable.
+- **Transceptores:** el presupuesto lo fija NVIDIA/el estándar: **≤2 dB por canal**, ≤4 interfaces (2 pares mated), MM 50 m / MPO SM 500 m / LC SM 2 km.
+- **Pendiente de ver en clase:** distancias máximas propias del backbone (ED→FD, FD→BD) y requisitos de backbone en fibra de un solo modo `[?]`.
+
 ### Terminaciones de cobre
 - 
 
