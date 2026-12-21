@@ -60,7 +60,7 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 - **Longitud máxima del canal: 100 m (328 pies)**.
 - **Cat 8.1 (Clase I) y Cat 8.2 (Clase II): máximo 30 m**.
 - Diagrama: **FD** (floor distributor / patch panel) → *horizontal cabling* → **TO** (outlet) → *equipment cord*. El **canal** = el enlace permanente + los cords de equipo y de patch.
-- Pendiente: la lámina de **enlace permanente** (el cableado fijo, sin cords) — queda anotado para la siguiente diapositiva `[?]`.
+- Enlace permanente: **90 m máx.** (ver *Longitud del cableado horizontal* más abajo; el canal suma 100 m con los cords).
 
 #### Topología — estrella con distribuidor de piso (FD/HC) `[V: diapositiva 26, día 1]`
 
@@ -72,6 +72,16 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 - **CP opcional** (consolidation point) entre FD/HC y los TO: punto de consolidación con varios TO agrupados.
 - Líneas punteadas entre FD/HC y entre BD/MC = enlaces de backbone/redundancia entre distribuidores.
 - Regla: cada TO va **directo (en estrella)** a su FD/HC — sin cascadas ni derivaciones entre outlets.
+
+#### Longitud del cableado horizontal (enlace permanente) `[V: diapositiva 28, día 1]`
+
+![[fotos/dia1-25-longitud-cableado-horizontal.png]]
+
+- **3.10** La longitud del cable entre la **TO** (salida/conector de telecomunicaciones) y el **FD/HC** no debe exceder **90 m (295 ft)**, independientemente del medio (**cobre o fibra**).
+- **3.11** Para el sistema **Siemon Z-MAX Cat 6A TERA 1000 y 2000**, se soporta una distancia **mínima de 3 m (10 ft)** entre FD/HC y la TO.
+- Diagrama: **Permanent Link — Maximum length 90 m**, "3 m min supported".
+- **Nota de la lámina:** para **cobre**, si la temperatura ambiente del edificio es **> 20 °C**, el cableado debe **reducirse** según el requisito de la norma aplicable (derating por temperatura).
+- Cierra el pendiente: **enlace permanente = 90 m máx.** → **canal = 100 m máx.** (los 10 m restantes son los cords).
 
 ### Terminaciones de cobre
 - 
@@ -464,7 +474,7 @@ Fuente: *NVIDIA Interconnect Cabling Requirements for InfiniBand NDR/XDR and 400
 > Puntos marcados como `🎯` en las secciones; esta lista es el repaso rápido.
 
 - **Puntas de conectores / pulido:** PC y UPC = plano (multimodo y monomodo, housing azul); **APC = 8°**, monomodo, telecom/video/PON/DAS, mejora **RL (pérdida por retorno)**, housing verde; **todo MTP monomodo es APC**.
-- **Longitudes de canal:** 100 m (328 pies) Cat 5e–7A; **Cat 8.1/8.2 → 30 m**.
+- **Longitudes de canal:** 100 m (328 pies) Cat 5e–7A; **Cat 8.1/8.2 → 30 m**. **Enlace permanente / horizontal: 90 m máx.** (TO↔FD/HC, cobre o fibra); mínimo 3 m en Z-MAX Cat 6A TERA; cobre >20 °C → reducir por norma.
 - **IL máx. canal NVIDIA: 2 dB**, máx. 4 interfaces (2 pares mated), largos MM 50 m / MPO SM 500 m / LC SM 2 km.
 - **Largos DAC/ACC/AOC (200G/lane):** DAC 1.5 m, ACC 3 m, AOC >30 m.
 - **Código de colores (housing):** Multimodo → **Beige** OM1/OM2 · **Aqua** OM3/OM4 · **Erica Violet** OM4 · **Verde Lima** OM5. Monomodo → **Azul** PC/UPC · **Verde** APC.
