@@ -52,6 +52,16 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
   - **Jumpers** (patch cords / latiguillos) = tramo flexible que se agrega al final; se miden aparte y forman el **canal** junto con el enlace permanente.
   - Pendiente de ampliar: longitud máxima del enlace permanente vs. canal, y por qué se certifica sin jumpers.
 
+#### Longitudes máximas de Canal y Enlace Permanente — Longitud de Canal `[V: diapositiva 21, día 1]`
+
+![[fotos/dia1-18-longitudes-maximas-canal.png]]
+
+- Aplica a **Cat 5e (Clase D), Cat 6 (Clase E), Cat 6A (Clase EA), Cat 7 (Clase F) y Cat 7A (Clase FA)**.
+- **Longitud máxima del canal: 100 m (328 pies)**.
+- **Cat 8.1 (Clase I) y Cat 8.2 (Clase II): máximo 30 m**.
+- Diagrama: **FD** (floor distributor / patch panel) → *horizontal cabling* → **TO** (outlet) → *equipment cord*. El **canal** = el enlace permanente + los cords de equipo y de patch.
+- Pendiente: la lámina de **enlace permanente** (el cableado fijo, sin cords) — queda anotado para la siguiente diapositiva `[?]`.
+
 ### Terminaciones de cobre
 - 
 
