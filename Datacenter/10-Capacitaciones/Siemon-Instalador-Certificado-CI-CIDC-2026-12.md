@@ -500,6 +500,20 @@ Tipos de cable soportados por el Sistema de Cableado Siemon en **backbone**:
 - **Altura por inundaciones** `[V: dictado del instructor]` `[?]`: ubicar a **altura suficiente por encima de las últimas inundaciones — hasta 80 años en el pasado**. Confirmar el número exacto que dio el instructor (80 años).
 - Fotos: sala inundable/al lado de tanques (izq.) y cuarto con tuberías de agua (der.) — ejemplos de lo que se debe evitar.
 
+#### Referencia: niveles Tier I–IV (TIA-942 / Uptime Institute) `[D: norma]`
+
+> **TIA-942** (Telecommunications Infrastructure Standard for Data Centers) define **4 tiers** de disponibilidad y seguridad de la infraestructura; a mayor tier, mayor disponibilidad. `[D]`
+
+| Tier | Nombre | Topología / redundancia | Disponibilidad | Caída máx./año |
+|---|---|---|---|---|
+| **I** | Basic Capacity | 1 ruta, sin componentes redundantes (UPS/generador opcionales) | 99.671 % | ~28.8 h |
+| **II** | Redundant Capacity | 1 ruta, componentes críticos **N+1** | 99.741 % | ~22.0 h |
+| **III** | Concurrently Maintainable | **2 rutas**; mantenimiento sin apagar el IT | 99.982 % | ~1.6 h |
+| **IV** | Fault Tolerant | **2 rutas activas** independientes; tolera cualquier falla | 99.991 % | ~0.4 h |
+
+- Disponibilidad/caídas según **Uptime Institute**; TIA-942 (Anexo G) maneja la misma escala de 4 niveles (algunas fuentes citan 99.995 % para Tier IV). `[D]`
+- Relación con la lámina: los datos de **ubicación** (lejos de EMI, centro del piso, fuera de riesgo de agua, altura de inundación) son requisitos de **infraestructura del sitio** que alimentan el tier del DC; `[?]` falta este cuadro en la clase para confirmar cómo lo enmarca el instructor.
+
 ### Espacios de Telecomunicaciones — canalizaciones y cortafuegos `[V: diapositiva 36, día 1]`
 
 ![[fotos/dia1-33-espacios-telecomunicaciones-cortafuegos.png]]
@@ -595,6 +609,7 @@ Tipos de cable soportados por el Sistema de Cableado Siemon en **backbone**:
 - **Largos DAC/ACC/AOC (200G/lane):** DAC 1.5 m, ACC 3 m, AOC >30 m.
 - **Código de colores (housing):** Multimodo → **Beige** OM1/OM2 · **Aqua** OM3/OM4 · **Erica Violet** OM4 · **Verde Lima** OM5. Monomodo → **Azul** PC/UPC · **Verde** APC.
 - **Derivaciones y empalmes:** sin bridged taps (3.7); sin empalmes en cobre (3.8); fibra → **máx. 2 empalmes**, con CP **hasta 4** (3.9). **Fusión 0.04–0.08 dB** vs **mecánico 0.1–0.2 dB** típicos (3.51); en backbone el número lo fija el presupuesto de atenuación.
+- **Tiers TIA-942:** I Basic (1 ruta, sin redundancia) · II Redundant (N+1, 1 ruta) · III Concurrently Maintainable (2 rutas, mantiene sin parar) · IV Fault Tolerant (2 rutas activas independientes).
 
 ## 🗂️ Glosario rápido
 - **RCDD:** Registered Communications Distribution Designer
