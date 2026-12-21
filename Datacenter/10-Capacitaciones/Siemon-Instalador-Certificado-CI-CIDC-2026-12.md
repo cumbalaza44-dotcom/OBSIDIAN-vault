@@ -267,6 +267,18 @@ Fuente: *NVIDIA Interconnect Cabling Requirements for InfiniBand NDR/XDR and 400
   - ¿Y si falla el switch/plano completo? Cada tray tiene presencia en 4 planos distintos → sobrevive con los otros 3 planos.
 - Nota de la lámina: *"everything from the same GPU will be on the same switch 'Rail'"* → los dos puertos CX-9 de una misma GPU van al mismo rail.
 
+### Siemon DSX Ready Products (NVIDIA AI Factory) — módulos por panel `[V: diapositiva 18, día 1]`
+
+![[fotos/dia1-15-siemon-dsx-ready-nvidia-ai-factory.png]]
+
+- **Ultra alta densidad** por panel (la lámina muestra una bandeja con 8 módulos verdes insertables).
+- **Capacidad de 3456 F (MMC16)** → 3456 / 16 = **216 conectores MMC16** de 16 fibras. `[cálculo]`
+- **Capacidad de 576 F (MPO8)** → 576 / 8 = **72 conectores MPO8** de 8 fibras. `[cálculo]`
+  - Relación entre ambas capacidades: 3456/576 = **6×** (misma bahía con MMC16 vs MPO8).
+- **Inserción/retirada de módulos por panel, frontal y posterior** (acceso por ambos lados).
+- **Gestores de cables opcionales** delanteros y traseros.
+- Pendiente: cuántos módulos exactos trae el panel (la imagen muestra 8) y si las cifras 3456 F / 576 F son **por panel** o por **gabinete completo** `[?]`.
+
 ### Notas sueltas
 - **Fibra externa en zona interna: máximo 15 m** `[? dato dictado en clase — falta contexto: ¿aplica a AOC/DAC activos, jumpers o fibra troncal dentro del cuarto?]`
   - Texto literal del apunte: "tengo datos de fibra externa máximo 15 mts en zona interna". Por ampliar con el instructor.
@@ -282,6 +294,7 @@ Fuente: *NVIDIA Interconnect Cabling Requirements for InfiniBand NDR/XDR and 400
 - [ ] Los 200 G/lane PAM4: ¿aplica igual a Ethernet y a XDR (NVLink)?
 - [ ] 3 tipos de interconexión SFP: ¿regla práctica de cuándo usar DAC vs AOC vs transceptor+jumper (alcance, costo, consumo)?
 - [ ] IL máx. canal 2 dB: ¿el mismo límite rige para XDR y para 800G Ethernet?
+- [ ] DSX Ready (diapositiva 18): ¿cuántos módulos trae el panel (la imagen muestra 8) y si 3456 F (MMC16) / 576 F (MPO8) son por panel o por gabinete completo?
 
 
 ---
