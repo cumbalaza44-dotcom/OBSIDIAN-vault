@@ -91,6 +91,15 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 - Diagrama: FD/HC → *Cross-connect facility patch/equipment cords or fibre jumper **5 m max*** → (TO) → *equipment cord*; en el caso inferior hay dos patch panels (cross-connect) y el jumper cuenta junto con los cords.
 - Lectura: el tope de 5 m es **patch cord + cordón de equipo en el lado del FD/HC**; el otro extremo (work area) sigue bajo la regla del canal de 100 m.
 
+#### Principios de cableado — oficina abierta (MUTOA) `[V: diapositiva 30, día 1]`
+
+![[fotos/dia1-27-principios-cableado-oficina-abierta-mutoa.png]]
+
+- **3.22** El **MUTOA** (Multi-User Telecommunications Outlet Assembly) debe ser **etiquetado con la distancia máxima permitida** para el cordón de equipo/área de trabajo.
+- **3.23** El MUTOA se ubica en **lugares permanentes y totalmente accesibles**: columnas de edificios, muros permanentes.
+- Diagrama: **TR (Telecommunication Room)**: FD/HC → *Horizontal Cross-connect* → cable horizontal (**H**) → **MUTOA** → *Work Area Cables* (**W**) → equipos; **C** = largo del work area cable, **máx. 20 m** en el MUTOA (etiqueta "20m Max").
+- Idea: en oficina abierta los outlets se agrupan en un MUTOA (punto multiusuario) y los work area cords llegan a los puestos; por eso se etiqueta el máximo y se ubica en sitio fijo accesible.
+
 ### Terminaciones de cobre
 - 
 
