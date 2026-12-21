@@ -642,6 +642,7 @@ Tipos de cable soportados por el Sistema de Cableado Siemon en **backbone**:
 - **Código de colores (housing):** Multimodo → **Beige** OM1/OM2 · **Aqua** OM3/OM4 · **Erica Violet** OM4 · **Verde Lima** OM5. Monomodo → **Azul** PC/UPC · **Verde** APC.
 - **Derivaciones y empalmes:** sin bridged taps (3.7); sin empalmes en cobre (3.8); fibra → **máx. 2 empalmes**, con CP **hasta 4** (3.9). **Fusión 0.04–0.08 dB** vs **mecánico 0.1–0.2 dB** típicos (3.51); en backbone el número lo fija el presupuesto de atenuación.
 - **Tiers TIA-942:** I Basic (1 ruta, sin redundancia) · II Redundant (N+1, 1 ruta) · III Concurrently Maintainable (2 rutas, mantiene sin parar) · IV Fault Tolerant (2 rutas activas independientes).
+- **BICSI 002:** 5 clases de disponibilidad **Class 0–4** (0 ruta única incompleta · 1 ruta única sin redundancia · 2 redundante N+1 · 3 concurrently maintainable · 4 fault tolerant); Class 1–4 ≈ Tier I–IV · y confiabilidad **F0–F4**.
 
 ## 🗂️ Glosario rápido
 - **RCDD:** Registered Communications Distribution Designer
