@@ -514,6 +514,22 @@ Tipos de cable soportados por el Sistema de Cableado Siemon en **backbone**:
 - Disponibilidad/caídas según **Uptime Institute**; TIA-942 (Anexo G) maneja la misma escala de 4 niveles (algunas fuentes citan 99.995 % para Tier IV). `[D]`
 - Relación con la lámina: los datos de **ubicación** (lejos de EMI, centro del piso, fuera de riesgo de agua, altura de inundación) son requisitos de **infraestructura del sitio** que alimentan el tier del DC; `[?]` falta este cuadro en la clase para confirmar cómo lo enmarca el instructor.
 
+#### Referencia: ANSI/BICSI 002 — Data Center Design and Implementation Best Practices `[D: norma]`
+
+- **BICSI 002** es la norma de **mejores prácticas** para el diseño e implementación de data centers: cubre **selección del sitio, arquitectura, eléctrico, mecánico, protección contra incendios, seguridad, cableado y operaciones** (requisitos + prácticas recomendadas). Ediciones: 2010, 2014, 2019, 2024. `[D]`
+- Define **5 clases de disponibilidad (Class 0 a Class 4)** y **5 clases de confiabilidad (F0 a F4)**; se elige la clase con un método de 4 pasos (nivel operacional — horas al año para mantenimiento programado, disponibilidad operacional — caída anual permitida, impacto de la caída, y topología). `[D]`
+
+| Clase disponibilidad | Topología / redundancia |
+|---|---|
+| **Class 0** | Ruta única; no cumple los requisitos de Class 1 o superior |
+| **Class 1** | Ruta única, **sin redundancia** |
+| **Class 2** | Ruta única con **componentes redundantes** (N+1) |
+| **Class 3** | **Concurrently maintainable** (mantenimiento sin apagar el IT) |
+| **Class 4** | **Fault tolerant** (tolera fallas, rutas independientes) |
+
+- Equivalencia práctica con TIA-942: **Class 1 ≈ Tier I, Class 2 ≈ Tier II, Class 3 ≈ Tier III, Class 4 ≈ Tier IV** (no son idénticas: BICSI añade Class 0 y separa la clasificación de confiabilidad F0–F4). `[D]`
+- Clases de confiabilidad F0–F4 (rangos de disponibilidad aproximados según BICSI): F0 >99.00 % · F1 99.00–99.90 % · F2 99.90–99.99 % · F3 99.99–99.999 % · F4 99.999–99.9999 %. `[D — cifras de referencia, confirmar con la tabla de clase]`
+
 ### Acceso/Funcionalidad del cuarto de telecomunicaciones `[V: clase día 1 — lámina sin número]`
 
 ![[fotos/dia1-35-acceso-funcionalidad-cuarto-telecom.png]]
