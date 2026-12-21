@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `21 Dic 2026 — 20:00 (Plan Semana 9 — 21–27 Dic)`
+### Última actualización: `20 Dic 2026 — 20:15 (Planificación Semanal H.E.L.E.N.)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
