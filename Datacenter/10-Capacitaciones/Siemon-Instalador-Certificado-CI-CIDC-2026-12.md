@@ -52,149 +52,77 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
   - **Jumpers** (patch cords / latiguillos) = tramo flexible que se agrega al final; se miden aparte y forman el **canal** junto con el enlace permanente.
   - Pendiente de ampliar: longitud máxima del enlace permanente vs. canal, y por qué se certifica sin jumpers.
 
-#### Longitudes máximas de Canal y Enlace Permanente — Longitud de Canal `[V: diapositiva 21, día 1]`
-
-![[fotos/dia1-18-longitudes-maximas-canal.png]]
-
-- Aplica a **Cat 5e (Clase D), Cat 6 (Clase E), Cat 6A (Clase EA), Cat 7 (Clase F) y Cat 7A (Clase FA)**.
-- **Longitud máxima del canal: 100 m (328 pies)**.
-- **Cat 8.1 (Clase I) y Cat 8.2 (Clase II): máximo 30 m**.
-- Diagrama: **FD** (floor distributor / patch panel) → *horizontal cabling* → **TO** (outlet) → *equipment cord*. El **canal** = el enlace permanente + los cords de equipo y de patch.
-- Enlace permanente: **90 m máx.** (ver *Longitud del cableado horizontal* más abajo; el canal suma 100 m con los cords).
-
-#### Topología — estrella con distribuidor de piso (FD/HC) `[V: diapositiva 26, día 1]`
-
-![[fotos/dia1-23-topologia-estrella-distribuidor-piso.png]]
-
-> 3.2 La topología física del cableado horizontal deberá estar configurada como **topología de estrella**, con cada salida/conector de telecomunicaciones (**TO**) conectada a un **distribuidor de piso (FD/HC)**.
-
-- Jerarquía del diagrama: **BD/MC** (distribuidor de edificio / main cross-connect) → *backbone cabling* → **FD/HC** (floor distributor / horizontal cross-connect) → *horizontal cabling* → **TO** (outlet).
-- **CP opcional** (consolidation point) entre FD/HC y los TO: punto de consolidación con varios TO agrupados.
-- Líneas punteadas entre FD/HC y entre BD/MC = enlaces de backbone/redundancia entre distribuidores.
-- Regla: cada TO va **directo (en estrella)** a su FD/HC — sin cascadas ni derivaciones entre outlets.
-
-#### Longitud del cableado horizontal (enlace permanente) `[V: diapositiva 28, día 1]`
-
-![[fotos/dia1-25-longitud-cableado-horizontal.png]]
-
-- **3.10** La longitud del cable entre la **TO** (salida/conector de telecomunicaciones) y el **FD/HC** no debe exceder **90 m (295 ft)**, independientemente del medio (**cobre o fibra**).
-- **3.11** Para el sistema **Siemon Z-MAX Cat 6A TERA 1000 y 2000**, se soporta una distancia **mínima de 3 m (10 ft)** entre FD/HC y la TO.
-- Diagrama: **Permanent Link — Maximum length 90 m**, "3 m min supported".
-- **Nota de la lámina:** para **cobre**, si la temperatura ambiente del edificio es **> 20 °C**, el cableado debe **reducirse** según el requisito de la norma aplicable (derating por temperatura).
-- Cierra el pendiente: **enlace permanente = 90 m máx.** → **canal = 100 m máx.** (los 10 m restantes son los cords).
-
-#### Longitud de jumpers / patch cords y cordones de equipo `[V: diapositiva 29, día 1]`
-
-![[fotos/dia1-26-longitud-jumpers-patch-cords.png]]
-
-- **3.12** La longitud **combinada** de los cordones (par trenzado balanceado o fibra óptica) usados para formar el **Distribuidor de Piso / Cross-connect Horizontal**, **incluyendo el cable del equipo**, **no excederá 5 m (16 ft)** en la instalación del cross-connect.
-- Diagrama: FD/HC → *Cross-connect facility patch/equipment cords or fibre jumper **5 m max*** → (TO) → *equipment cord*; en el caso inferior hay dos patch panels (cross-connect) y el jumper cuenta junto con los cords.
-- Lectura: el tope de 5 m es **patch cord + cordón de equipo en el lado del FD/HC**; el otro extremo (work area) sigue bajo la regla del canal de 100 m.
-
-#### Principios de cableado — oficina abierta (MUTOA) `[V: diapositiva 30, día 1]`
-
-![[fotos/dia1-27-principios-cableado-oficina-abierta-mutoa.png]]
-
-- **3.22** El **MUTOA** (Multi-User Telecommunications Outlet Assembly) debe ser **etiquetado con la distancia máxima permitida** para el cordón de equipo/área de trabajo.
-- **3.23** El MUTOA se ubica en **lugares permanentes y totalmente accesibles**: columnas de edificios, muros permanentes.
-- Diagrama: **TR (Telecommunication Room)**: FD/HC → *Horizontal Cross-connect* → cable horizontal (**H**) → **MUTOA** → *Work Area Cables* (**W**) → equipos; **C** = largo del work area cable, **máx. 20 m** en el MUTOA (etiqueta "20m Max").
-- Idea: en oficina abierta los outlets se agrupan en un MUTOA (punto multiusuario) y los work area cords llegan a los puestos; por eso se etiqueta el máximo y se ubica en sitio fijo accesible.
-
-#### Diseño de Fibra Óptica Centralizada `[V: diapositiva 31, día 1]`
-
-![[fotos/dia1-28-diseno-fibra-optica-centralizada.png]]
-
-- Es una **alternativa al sistema distribuido** (cross-connects + equipo activo en cada cuarto): aquí el **equipo activo está centralizado en el cuarto de equipo (ER)** y la fibra llega directa al área de trabajo.
-- **Restringido al interior del edificio** (no se usa entre edificios).
-- Se permite una **interconexión o empalme** en la sala de telecomunicaciones entre el segmento **backbone intrabuilding** y el **horizontal** → da flexibilidad, manejabilidad y facilidad de migración a un sistema distribuido.
-- Diagrama: ER (equipment cabinet, *equipment cord or cross-connect equipment*) → **backbone cable** → TR → **horizontal cable** → TO → work area cord → equipo. La leyenda marca **Channel cabling — maximum length 100 m including cords**; `[?]` la etiqueta "cable backup" del ER no es legible.
-
-#### Cordones de Fibra Óptica (área de trabajo) `[V: diapositiva 32, día 1]`
-
-![[fotos/dia1-29-cordones-fibra-optica.png]]
-
-- **3.31** Los cordones de fibra óptica en el área de trabajo deben ser:
-  - **Construcción dúplex** (Ethernet 100 Mbps, 1 Gbps, 10 Gbps, 25 Gbps…).
-  - **Del mismo tipo de fibra que el cableado**.
-  - **Clasificados para el ambiente** donde se implementan: interior, interior/exterior u **OSP** (outdoor).
-- **3.32** El sistema de cableado Siemon exige que los cordones de equipo de fibra en el área de trabajo usen **conectores dúplex con posicionador de polaridad**: **estilo LC** y **estilo SC**.
-- Fotos: cordones dúplex LC/SC (colores azul/verde) y el kit de posicionador de polaridad.
-
-#### Salida de Fibra Óptica (TO) `[V: diapositiva 33, día 1]`
-
-![[fotos/dia1-30-salida-fibra-optica.png]]
-
-- **3.38** La salida de fibra debe:
-  - **Proteger el cable** de fibra óptica.
-  - Proveer mecanismo que asegure un **radio mínimo de curvatura de 25 mm (1 in)**.
-  - **Almacenar al menos 1 m (3 ft)** de dos fibras de tubo apretado, con o sin forro, para efectos de terminación.
-- Fotos: caja/outlet de fibra con guía de curvatura y espiral de almacenamiento (izq.) y caja abierta con gestor de holgura (der.).
-
-#### Empalmes en Fibra Óptica — presupuesto de atenuación `[V: diapositiva 34, día 1]`
-
-![[fotos/dia1-31-empalmes-fibra-optica-atenuacion.png]]
-
-- **3.51** Los empalmes de fibra óptica usados en un sistema de **Backbone** se limitan a un número aceptable que se basa en un **presupuesto aceptable de atenuación de enlace**.
-- **Valores típicos por empalme:**
-  - **Empalme por fusión: 0.04 – 0.08 dB** (typical) — foto: empalme de fusión y fusionadora.
-  - **Empalme mecánico: 0.1 – 0.2 dB** (typical).
-- Lectura: el mecánico cuesta ~2–3× más pérdida que la fusión; con presupuesto de 2 dB, 4 empalmes de fusión (0.16–0.32 dB) casi no pesan, mientras 4 mecánicos (0.4–0.8 dB) ya se comen hasta el 40% del presupuesto.
-
-##### Inventario de atenuación e hilos (dictado del instructor) `[V: clase día 1]`
-
-- **Inventario de atenuación**: cada tramo de backbone lleva su **hoja de presupuesto** con lo que ya está gastado en dB: fibra (km × dB/km) + empalmes (fusión 0.05 dB o mecánico 0.15 dB típico) + conectores (LC/MPO ULL) → **lo que queda de los 2 dB** es lo que puede consumir el resto del enlace.
-  - Sin ese inventario no se puede decidir cuántos empalmes adicionales aguanta el tramo → por eso 3.51 dice "número aceptable según presupuesto aceptable".
-- **Inventario de hilos**: contar **fibras del cable** (12/16/24/…) y cuántas quedan **libres** tras asignar las del enlace; la reserva es lo que permite crecer o reponer un hilo dañado sin tender cable nuevo. Cada hilo usado y cada empalme quedan registrados en el plano/etiqueta.
-
-**Ejemplo de hoja** `[cálculo propio de ejemplo; valores típicos de la lámina]`:
-
-| Tramo SM | Fibra | Empalmes | Conectores (2× LC ULL) | Total | Margen de 2 dB |
-|---|---|---|---|---|---|
-| 500 m, 2 fusiones | 0.20 dB | 0.10 | 0.40 dB | **0.70 dB** | 1.30 dB |
-| 500 m, 4 fusiones | 0.20 dB | 0.20 | 0.40 dB | **0.80 dB** | 1.20 dB |
-| 500 m, 4 mecánicos (0.15) | 0.20 dB | 0.60 | 0.40 dB | **1.20 dB** | 0.80 dB |
-| 2 km, 2 fusiones | 0.80 dB | 0.10 | 0.40 dB | **1.30 dB** | 0.70 dB |
-
-- En **hilos**: cable de 12F con 1 enlace dúplex → **2 usados, 10 de reserva** (16F → 14 libres; 24F → 22 libres). `[cálculo]`
-
-#### Cables Reconocidos en la Red de Backbone (soportados por Siemon) `[V: diapositiva 35, día 1]`
-
-![[fotos/dia1-32-cables-reconocidos-red-backbone.png]]
-
-Tipos de cable soportados por el Sistema de Cableado Siemon en **backbone**:
-- **Par trenzado balanceado de 100 Ω de 4 pares**.
-- **Multipar*** de par trenzado no blindado (**UTP**) de 100 Ω — **solo voz**.
-- **Fibra óptica multimodo: OM3, OM4 y OM5**.
-- **Fibra óptica monomodo: OS1 y OS2**.
-
-(Nota: OM1/OM2 no aparecen en la lista de backbone → el backbone MM arranca en OM3.)
-
-### Espacios de Telecomunicaciones — canalizaciones y cortafuegos `[V: diapositiva 36, día 1]`
-
-![[fotos/dia1-33-espacios-telecomunicaciones-cortafuegos.png]]
-
-**Regulaciones, códigos y estándares**
-- **3.60** Se deben cumplir todos los estándares, códigos y regulaciones aplicables.
-
-**Canalizaciones**
-- **3.61** Las **mangas, ranuras y perforaciones** no deben dejarse abiertas, salvo durante la instalación del cable; se usan **sistemas cortafuego** adecuados según los estándares/códigos/reglamentos, de tal forma que puedan **reabrirse y sellarse sin dañar la planta de cableado** instalada.
-- **3 tipos de materiales de aislamiento recinto a recinto (protección contra incendios)** `[V: dictado del instructor — falta precisar cuáles 3]` `[?]` → se anota: se pasan de un recinto a otro con sellos/aislamientos cortafuego; falta el nombre de los 3 materiales (candidatos típicos: espuma/masilla intumescente, almohadillas o cojines, collarines/cinta).
-- Fotos: peinado de cables en rack (izq.) y paso de bandejas por muro con **barrera cortafuego roja** en la penetración (der.).
-
-### Cableado Backbone — resumen de lo visto `[V: días 1]`
-
-- **Medios reconocidos (Siemon):** par trenzado balanceado 100 Ω 4 pares; multipar UTP 100 Ω (solo voz); fibra MM **OM3/OM4/OM5**; fibra SM **OS1/OS2**.
-- **Empalmes (3.51):** en backbone el número se limita al que aguante el **presupuesto de atenuación del enlace** — fusión **0.04–0.08 dB** vs mecánico **0.1–0.2 dB** típicos.
-- **Inventario:** hoja de atenuación (fibra + empalmes + conectores contra el presupuesto de 2 dB) y conteo de **hilos usados/reserva** del cable.
-- **Transceptores:** el presupuesto lo fija NVIDIA/el estándar: **≤2 dB por canal**, ≤4 interfaces (2 pares mated), MM 50 m / MPO SM 500 m / LC SM 2 km.
-- **Pendiente de ver en clase:** distancias máximas propias del backbone (ED→FD, FD→BD) y requisitos de backbone en fibra de un solo modo `[?]`.
-
 ### Terminaciones de cobre
 - 
 
-### Terminaciones de fibra óptica
+### Energía y refrigeración — KW máx. por bastidor (chips NVIDIA) `[V: diapositiva 6, día 1]`
 
-#### Pérdidas y sumatoria por todo el tramo — single-mode (Siemon vs competencia) `[V: diapositiva 11, día 1]`
+![[fotos/dia1-02-kw-max-por-bastidor-nvidia.png]]
+
+| NVIDIA Roadmap | 2024 — GB200 NVL36/72 | 2025 — GB300 NVL72 | 2026 — R100 | 2027 — Rubin Ultra |
+|---|---|---|---|---|
+| Accelerator | Blackwell | Blackwell | Rubin | Rubin |
+| Peak Rack Density (kW) | **132** | **163** | **303** | **819** |
+| % de volumen en formato rack-scale | 67% | 69% | — | — |
+| Total MWs shipped with highest density SKU | — | — | — | — |
+
+- Lectura: la densidad por bastidor casi se **sextuplica** en 4 años (132 → 819 kW) → la refrigeración (líquido) y la energía del cuarto son el límite, no el cableado. `[V: diapositiva]`
+- Implicación para conectividad: más potencia y más densidad aprietan el tendido interno → fibra externa corta, gestión térmica, radio de curvatura.
+
+### Refrigeración de chips — dos maneras de enfriamiento `[V: diapositiva 7, día 1]`
+
+![[fotos/dia1-03-dos-maneras-enfriamiento-chips.png]]
+
+- **Air Cooled** — disipador + flujo de aire (torre/ventilador sobre el chip).
+- **Water Cooled** — *Thermal Conduction Modules* (TCM): placa fría/líquido conductor montada directamente sobre el chip.
+- Relación con la diapositiva anterior: a 132 kW/bastidor ya se justifica agua; a 303–819 kW el aire no alcanza. `[? conexión hecha por mí]`
+
+### Liquid cooling server `[V: diapositiva 8, día 1]`
+
+![[fotos/dia1-04-liquid-cooling-server.png]]
+
+- **85–90% del calor se elimina con enfriamiento por agua**; el resto se maneja con aire acondicionado estándar de la sala de IT. `[V: diapositiva]`
+- Temperaturas de entrada permitidas para el agua: **hasta 45 °C (113 °F)**. A esa temperatura, en muchos casos el agua se enfría con aire ambiente y/o agua fría (chilled water) **sin necesidad de intercambiador de calor**. `[V: diapositiva]`
+- Lo que se ve en la foto: bandeja de servidor con bloques fríos (cold plates) y tubería de agua/manifold sobre los componentes.
+
+### Alcance de soluciones — desde ENI hasta EDA `[V: diapositiva 9, día 1]`
+
+![[fotos/dia1-05-soluciones-eni-hasta-eda.png]]
+
+- Esquema por zonas: **ENI → MDA → IDA** (dos filas con enlaces cruzados en línea punteada = redundancia / caminos alternos). `[V: diapositiva]`
+  - **ENI** (rojo): entrada de red externa / borde del cuarto.
+  - **MDA** (azul): Main Distribution Area — distribución principal.
+  - **IDA** (amarillo): Intermediate Distribution Area — distribución intermedia.
+  - Falta ampliar siglas con el instructor: qué significa exactamente ENI y EDA en la terminología Siemon `[?]`.
+- Soluciones mostradas en la lámina:
+  - **Lightverse 384F** — gabinete/ODF de alta densidad de fibra.
+  - **Ultra High (144F/U)** — alta densidad: 144 fibras por unidad de rack (1U).
+  - **Bundled trunk** — troncales agrupados.
+  - Detalles de gabinete: *Easy Access*, *Maximum Capacity*, *Protective Cable Entry*.
+  - Jumpers/trunks con conectores MPO/MTP y breakout (fan-out) a LC.
+
+### Topología e interconexiones — Redes front-end y back-end: 4 cuadrantes `[V: diapositiva 10, día 1]`
+
+![[fotos/dia1-07-redes-front-end-back-end-4-cuadrantes.png]]
+
+- **Front-end tradicional** (Spine-Leaf, tráfico **North-South**): spine 400G → nivel medio 200/400G → leaf 100/200G → servidores **CPU-Based** y **Storage Array**. `[V: diapositiva]`
+- **Back-end de IA** (Spine-Leaf, tráfico **East-West**): spine **800G** (4 switches) → nivel 800G/400G → **GPU-Based Nodes (8x GPU)** agrupados en **Pod**. `[V: diapositiva]`
+- Los **4 cuadrantes** de interconexión (leyenda al pie de la lámina):
+  1. Front-end **switches a switches** (spine↔leaf)
+  2. Front-end → servidores / storage
+  3. Back-end **switches a switches** (spine↔leaf)
+  4. Back-end → **GPU nodes**
+- Punto clave: el enlace rojo entre los dos dominios muestra el cruce front-end ↔ back-end; el back-end de IA usa 800G y es donde más fibra/alta densidad se consume.
+
+### Muestra práctica — conector MPO/MTP `[V: muestra en mano, día 1]`
+
+![[fotos/dia1-06-conector-mpo-mtp-muestra.png]]
+
+- Conector **MPO/MTP** en fibra **amarilla → single-mode (OS2)**, cubierta **verde → pulido APC (angled)** y lengüeta/pestillo azul de extracción (push-pull). `[V: foto]`
+- Se ve la cara frontal con la guía de alineación y el cuerpo con el pestillo para bloquear en el adaptador; el cable es un multi-fibra (troncal).
+- Por confirmar: número de fibras del conector (12/24) y si es MTP (marca Siemon/US Conec) vs MPO genérico `[?]`.
+
+### Pérdidas y sumatoria por todo el tramo — single-mode (Siemon vs competencia) `[V: diapositiva 11, día 1]`
 
 ![[fotos/dia1-08-perdidas-single-mode-siemon-vs-competencia.png]]
 
@@ -224,143 +152,6 @@ Tipos de cable soportados por el Sistema de Cableado Siemon en **backbone**:
 
 - **Idea del tramo:** la pérdida total del enlace es la **sumatoria** de todas las conexiones y empalmes a lo largo del canal (jumper + trunk + módulo + adaptadores, ida y vuelta). Cada 0.05–0.10 dB que ahorra un conector se multiplica por el número de puntos → la ganancia real está a nivel de **presupuesto de enlace (link loss budget)**. `[V: clase]`
 - Lectura: en ULL Siemon va **0.05–0.10 dB mejor por conexión** que el competidor (LC 0.20 vs 0.25; MPO 0.30 vs 0.35; módulo 0.50 vs 0.60). En un tramo con ~6–8 conexiones la diferencia suma ~0.5–0.8 dB. `[? cálculo de ejemplo]`
-
-#### Conectividad — tipos de conectores (LC, SC, MPO/MTP) `[V: diapositiva 23, día 1]`
-
-![[fotos/dia1-20-conectividad-lc-sc-mpo-mtp.png]]
-
-- **SC Connector** (Fig. 2-7): conector **push-pull cuadrado**, férula de 2.5 mm; en la foto, **dúplex** (dos SC unidos por clip) con housing azul (UPC) sobre fibra amarilla SM.
-- **LC Connector** (Fig. 2-8): conector **pequeño** (Small Form Factor), férula de 1.25 mm, con pestillo tipo clip/Latch; en la foto **dúplex** con housing azul (UPC).
-- **MPO/MTP Connector** (Fig. 2-9): conector **multi-fibra** rectangular con pestillo y housing **verde (APC)**; una sola férula para 8/12/16/24 fibras; el MTP es la versión mejorada de US Conec/Siemon del MPO.
-- Detalle por confirmar: en la foto el SC/LC son **SM azul = UPC** (no APC verde) — coherencia con la tabla de requisitos `[?]`.
-
-#### 🎯 Tipos/Métodos de Pulido — puntas de conectores (NOTA DE EXAMEN) `[V: diapositiva 24, día 1]`
-
-> 🎯 **Nota de examen:** distinguir PC/UPC vs APC y el ángulo de 8°.
-
-![[fotos/dia1-21-tipos-metodos-pulido.png]]
-
-- **PC (Physical Contact)** y **UPC (Ultra Physical Contact)**: pulido plano; se usan ampliamente en conectores **multimodo y monomodo**. Housing típico **azul**.
-- **APC (Angled Physical Contact)**: pulido **angulado, típicamente 8°**; se usa en conectores **monomodo** en **telecomunicaciones, video, PON y DAS** para mejorar el **RL (Return Loss / pérdida por retorno)**. Housing típico **verde**.
-- **Todo conector MTP monomodo viene pulido APC** (dato de examen).
-
-#### 🎯 Código de colores de conectores (NOTA DE EXAMEN) `[V: diapositiva 25, día 1]`
-
-> 🎯 **Nota de examen:** color del housing = tipo de fibra + pulido.
-
-![[fotos/dia1-22-codigo-colores-conectores.png]]
-
-- **Multimodo**
-  - **Beige** → OM1 / OM2
-  - **Aqua** → OM3 / OM4
-  - **Erica Violet** → OM4
-  - **Verde Lima** → OM5
-- **Monomodo PC & UPC** → **Azul**
-- **Monomodo APC** → **Verde**
-
-(Fig. 2-12: LC connectors codificados por color.)
-
-#### 🎯 Derivaciones punteadas y empalmes (NOTA DE EXAMEN) `[V: diapositiva 27, día 1]`
-
-![[fotos/dia1-24-derivaciones-punteadas-empalmes.png]]
-
-- **3.7** No se permite el uso de **derivaciones punteadas (bridged taps)** en el cableado horizontal (ej.: splitter, sangrado).
-- **3.8** **No se usan empalmes** en cableado horizontal de **par trenzado balanceado** (cobre).
-- **3.9** Fibra óptica: por el uso de terminaciones con pigtails, **máximo 2 empalmes** en cableado horizontal entre transmisor y receptor. **Con punto de consolidación (CP): hasta 4 empalmes**, siempre que la pérdida total quede dentro del presupuesto aceptado.
-- El diagrama muestra el CPE → FD/HC → TO(s) **sin derivación** (el TO doble está tachado) y los empalmes por fusión (foto de la derecha).
-
-#### Especificaciones de Fibra Óptica (ficha técnica) `[V: diapositiva 22, día 1]`
-
-![[fotos/dia1-19-especificaciones-fibra-optica.png]]
-
-| Categoría | Long. onda (nm) | Atenuación máx. (dB/km) | Ancho de banda modal sobrecargado mín. (MHz·km) | Ancho de banda modal efectivo mín. (MHz·km) |
-|---|---|---|---|---|
-| **Multimodo OM1** 62.5/125 µm | 850 | 3.5 | 200 | No requerido |
-| | 1300 | 1.5 | 500 | No requerido |
-| **Multimodo OM2** 50/125 µm | 850 | 3.5 | 500 | No requerido |
-| | 1300 | 1.5 | 500 | No requerido |
-| **Multimodo OM3** 50/125 µm | 850 | 3.5 | 1500 | 2000 |
-| | 1300 | 1.5 | 500 | No requerido |
-| **Multimodo OM4** 50/125 µm | 850 | 3.5 | 3500 | 4700 |
-| | 1300 | 1.5 | 500 | No requerido |
-| **Multimodo OM5** 50/125 µm | 850 | 3.0 | 3500 | 4700 |
-| | 953 | 2.3 | 1850 | 2470 |
-| | 1300 | 1.5 | 500 | No requerido |
-| **Monomodo OS1a** | 1310 | 1.0 | — | — |
-| | 1550 | 1.0 | — | — |
-| **Monomodo OS2** | 1310 | 0.4 | — | — |
-| | 1383 | 0.4 | — | — |
-| | 1550 | 0.4 | — | — |
-
-- Lecturas clave: MM **850 nm** es la ventana de trabajo (3.5 dB/km; OM5 nuevo 3.0 dB/km y **953 nm** extra para WDM); SM **1310/1550 nm a 0.4 dB/km** (OS2) vs OS1a 1.0 dB/km → de ahí el presupuesto de 2 km en LC SM.
-- OM3→OM4→OM5 sube el ancho de banda efectivo (2000 → 4700 MHz·km); OM1/OM2 no declaran ancho efectivo.
-
-### Energía y refrigeración — KW máx. por bastidor (chips NVIDIA) `[V: diapositiva 6, día 1]`
-
-![[fotos/dia1-02-kw-max-por-bastidor-nvidia.png]]
-
-| NVIDIA Roadmap | 2024 — GB200 NVL36/72 | 2025 — GB300 NVL72 | 2026 — R100 | 2027 — Rubin Ultra |
-|---|---|---|---|---|
-| Accelerator | Blackwell | Blackwell | Rubin | Rubin |
-| Peak Rack Density (kW) | **132** | **163** | **303** | **819** |
-| % de volumen en formato rack-scale | 67% | 69% | — | — |
-| Total MWs shipped with highest density SKU | — | — | — | — |
-
-- Lectura: la densidad por bastidor casi se **sextuplica** en 4 años (132 → 819 kW) → la refrigeración (líquido) y la energía del cuarto son el límite, no el cableado. `[V: diapositiva]`
-- Implicación para conectividad: más potencia y más densidad aprietan el tendido interno → fibra externa corta, gestión térmica, radio de curvatura.
-
-#### Refrigeración de chips — dos maneras de enfriamiento `[V: diapositiva 7, día 1]`
-
-![[fotos/dia1-03-dos-maneras-enfriamiento-chips.png]]
-
-- **Air Cooled** — disipador + flujo de aire (torre/ventilador sobre el chip).
-- **Water Cooled** — *Thermal Conduction Modules* (TCM): placa fría/líquido conductor montada directamente sobre el chip.
-- Relación con la diapositiva anterior: a 132 kW/bastidor ya se justifica agua; a 303–819 kW el aire no alcanza. `[? conexión hecha por mí]`
-
-#### Liquid cooling server `[V: diapositiva 8, día 1]`
-
-![[fotos/dia1-04-liquid-cooling-server.png]]
-
-- **85–90% del calor se elimina con enfriamiento por agua**; el resto se maneja con aire acondicionado estándar de la sala de IT. `[V: diapositiva]`
-- Temperaturas de entrada permitidas para el agua: **hasta 45 °C (113 °F)**. A esa temperatura, en muchos casos el agua se enfría con aire ambiente y/o agua fría (chilled water) **sin necesidad de intercambiador de calor**. `[V: diapositiva]`
-- Lo que se ve en la foto: bandeja de servidor con bloques fríos (cold plates) y tubería de agua/manifold sobre los componentes.
-
-#### Alcance de soluciones — desde ENI hasta EDA `[V: diapositiva 9, día 1]`
-
-![[fotos/dia1-05-soluciones-eni-hasta-eda.png]]
-
-- Esquema por zonas: **ENI → MDA → IDA** (dos filas con enlaces cruzados en línea punteada = redundancia / caminos alternos). `[V: diapositiva]`
-  - **ENI** (rojo): entrada de red externa / borde del cuarto.
-  - **MDA** (azul): Main Distribution Area — distribución principal.
-  - **IDA** (amarillo): Intermediate Distribution Area — distribución intermedia.
-  - Falta ampliar siglas con el instructor: qué significa exactamente ENI y EDA en la terminología Siemon `[?]`.
-- Soluciones mostradas en la lámina:
-  - **Lightverse 384F** — gabinete/ODF de alta densidad de fibra.
-  - **Ultra High (144F/U)** — alta densidad: 144 fibras por unidad de rack (1U).
-  - **Bundled trunk** — troncales agrupados.
-  - Detalles de gabinete: *Easy Access*, *Maximum Capacity*, *Protective Cable Entry*.
-  - Jumpers/trunks con conectores MPO/MTP y breakout (fan-out) a LC.
-
-#### Muestra práctica — conector MPO/MTP `[V: muestra en mano, día 1]`
-
-![[fotos/dia1-06-conector-mpo-mtp-muestra.png]]
-
-- Conector **MPO/MTP** en fibra **amarilla → single-mode (OS2)**, cubierta **verde → pulido APC (angled)** y lengüeta/pestillo azul de extracción (push-pull). `[V: foto]`
-- Se ve la cara frontal con la guía de alineación y el cuerpo con el pestillo para bloquear en el adaptador; el cable es un multi-fibra (troncal).
-- Por confirmar: número de fibras del conector (12/24) y si es MTP (marca Siemon/US Conec) vs MPO genérico `[?]`.
-
-#### Topología e interconexiones — Redes front-end y back-end: 4 cuadrantes `[V: diapositiva 10, día 1]`
-
-![[fotos/dia1-07-redes-front-end-back-end-4-cuadrantes.png]]
-
-- **Front-end tradicional** (Spine-Leaf, tráfico **North-South**): spine 400G → nivel medio 200/400G → leaf 100/200G → servidores **CPU-Based** y **Storage Array**. `[V: diapositiva]`
-- **Back-end de IA** (Spine-Leaf, tráfico **East-West**): spine **800G** (4 switches) → nivel 800G/400G → **GPU-Based Nodes (8x GPU)** agrupados en **Pod**. `[V: diapositiva]`
-- Los **4 cuadrantes** de interconexión (leyenda al pie de la lámina):
-  1. Front-end **switches a switches** (spine↔leaf)
-  2. Front-end → servidores / storage
-  3. Back-end **switches a switches** (spine↔leaf)
-  4. Back-end → **GPU nodes**
-- Punto clave: el enlace rojo entre los dos dominios muestra el cruce front-end ↔ back-end; el back-end de IA usa 800G y es donde más fibra/alta densidad se consume.
 
 ### Interconexión entre puertos SFP — 3 tipos `[V: diapositiva 12, día 1]`
 
@@ -512,6 +303,213 @@ Fuente: *NVIDIA Interconnect Cabling Requirements for InfiniBand NDR/XDR and 400
 - Disponible en **2U, 4U y 6U**; opciones de montaje versátiles.
 - Idea: al sacar el patcheo del rack, se gana espacio vertical para GPUs/PDUs/manifolds y el tendido queda ordenado por arriba.
 
+### Longitudes máximas de Canal y Enlace Permanente — Longitud de Canal `[V: diapositiva 21, día 1]`
+
+![[fotos/dia1-18-longitudes-maximas-canal.png]]
+
+- Aplica a **Cat 5e (Clase D), Cat 6 (Clase E), Cat 6A (Clase EA), Cat 7 (Clase F) y Cat 7A (Clase FA)**.
+- **Longitud máxima del canal: 100 m (328 pies)**.
+- **Cat 8.1 (Clase I) y Cat 8.2 (Clase II): máximo 30 m**.
+- Diagrama: **FD** (floor distributor / patch panel) → *horizontal cabling* → **TO** (outlet) → *equipment cord*. El **canal** = el enlace permanente + los cords de equipo y de patch.
+- Enlace permanente: **90 m máx.** (ver *Longitud del cableado horizontal* más abajo; el canal suma 100 m con los cords).
+
+### Especificaciones de Fibra Óptica (ficha técnica) `[V: diapositiva 22, día 1]`
+
+![[fotos/dia1-19-especificaciones-fibra-optica.png]]
+
+| Categoría | Long. onda (nm) | Atenuación máx. (dB/km) | Ancho de banda modal sobrecargado mín. (MHz·km) | Ancho de banda modal efectivo mín. (MHz·km) |
+|---|---|---|---|---|
+| **Multimodo OM1** 62.5/125 µm | 850 | 3.5 | 200 | No requerido |
+| | 1300 | 1.5 | 500 | No requerido |
+| **Multimodo OM2** 50/125 µm | 850 | 3.5 | 500 | No requerido |
+| | 1300 | 1.5 | 500 | No requerido |
+| **Multimodo OM3** 50/125 µm | 850 | 3.5 | 1500 | 2000 |
+| | 1300 | 1.5 | 500 | No requerido |
+| **Multimodo OM4** 50/125 µm | 850 | 3.5 | 3500 | 4700 |
+| | 1300 | 1.5 | 500 | No requerido |
+| **Multimodo OM5** 50/125 µm | 850 | 3.0 | 3500 | 4700 |
+| | 953 | 2.3 | 1850 | 2470 |
+| | 1300 | 1.5 | 500 | No requerido |
+| **Monomodo OS1a** | 1310 | 1.0 | — | — |
+| | 1550 | 1.0 | — | — |
+| **Monomodo OS2** | 1310 | 0.4 | — | — |
+| | 1383 | 0.4 | — | — |
+| | 1550 | 0.4 | — | — |
+
+- Lecturas clave: MM **850 nm** es la ventana de trabajo (3.5 dB/km; OM5 nuevo 3.0 dB/km y **953 nm** extra para WDM); SM **1310/1550 nm a 0.4 dB/km** (OS2) vs OS1a 1.0 dB/km → de ahí el presupuesto de 2 km en LC SM.
+- OM3→OM4→OM5 sube el ancho de banda efectivo (2000 → 4700 MHz·km); OM1/OM2 no declaran ancho efectivo.
+
+### Conectividad — tipos de conectores (LC, SC, MPO/MTP) `[V: diapositiva 23, día 1]`
+
+![[fotos/dia1-20-conectividad-lc-sc-mpo-mtp.png]]
+
+- **SC Connector** (Fig. 2-7): conector **push-pull cuadrado**, férula de 2.5 mm; en la foto, **dúplex** (dos SC unidos por clip) con housing azul (UPC) sobre fibra amarilla SM.
+- **LC Connector** (Fig. 2-8): conector **pequeño** (Small Form Factor), férula de 1.25 mm, con pestillo tipo clip/Latch; en la foto **dúplex** con housing azul (UPC).
+- **MPO/MTP Connector** (Fig. 2-9): conector **multi-fibra** rectangular con pestillo y housing **verde (APC)**; una sola férula para 8/12/16/24 fibras; el MTP es la versión mejorada de US Conec/Siemon del MPO.
+- Detalle por confirmar: en la foto el SC/LC son **SM azul = UPC** (no APC verde) — coherencia con la tabla de requisitos `[?]`.
+
+### 🎯 Tipos/Métodos de Pulido — puntas de conectores (NOTA DE EXAMEN) `[V: diapositiva 24, día 1]`
+
+> 🎯 **Nota de examen:** distinguir PC/UPC vs APC y el ángulo de 8°.
+
+![[fotos/dia1-21-tipos-metodos-pulido.png]]
+
+- **PC (Physical Contact)** y **UPC (Ultra Physical Contact)**: pulido plano; se usan ampliamente en conectores **multimodo y monomodo**. Housing típico **azul**.
+- **APC (Angled Physical Contact)**: pulido **angulado, típicamente 8°**; se usa en conectores **monomodo** en **telecomunicaciones, video, PON y DAS** para mejorar el **RL (Return Loss / pérdida por retorno)**. Housing típico **verde**.
+- **Todo conector MTP monomodo viene pulido APC** (dato de examen).
+
+### 🎯 Código de colores de conectores (NOTA DE EXAMEN) `[V: diapositiva 25, día 1]`
+
+> 🎯 **Nota de examen:** color del housing = tipo de fibra + pulido.
+
+![[fotos/dia1-22-codigo-colores-conectores.png]]
+
+- **Multimodo**
+  - **Beige** → OM1 / OM2
+  - **Aqua** → OM3 / OM4
+  - **Erica Violet** → OM4
+  - **Verde Lima** → OM5
+- **Monomodo PC & UPC** → **Azul**
+- **Monomodo APC** → **Verde**
+
+(Fig. 2-12: LC connectors codificados por color.)
+
+### Topología — estrella con distribuidor de piso (FD/HC) `[V: diapositiva 26, día 1]`
+
+![[fotos/dia1-23-topologia-estrella-distribuidor-piso.png]]
+
+> 3.2 La topología física del cableado horizontal deberá estar configurada como **topología de estrella**, con cada salida/conector de telecomunicaciones (**TO**) conectada a un **distribuidor de piso (FD/HC)**.
+
+- Jerarquía del diagrama: **BD/MC** (distribuidor de edificio / main cross-connect) → *backbone cabling* → **FD/HC** (floor distributor / horizontal cross-connect) → *horizontal cabling* → **TO** (outlet).
+- **CP opcional** (consolidation point) entre FD/HC y los TO: punto de consolidación con varios TO agrupados.
+- Líneas punteadas entre FD/HC y entre BD/MC = enlaces de backbone/redundancia entre distribuidores.
+- Regla: cada TO va **directo (en estrella)** a su FD/HC — sin cascadas ni derivaciones entre outlets.
+
+### 🎯 Derivaciones punteadas y empalmes (NOTA DE EXAMEN) `[V: diapositiva 27, día 1]`
+
+![[fotos/dia1-24-derivaciones-punteadas-empalmes.png]]
+
+- **3.7** No se permite el uso de **derivaciones punteadas (bridged taps)** en el cableado horizontal (ej.: splitter, sangrado).
+- **3.8** **No se usan empalmes** en cableado horizontal de **par trenzado balanceado** (cobre).
+- **3.9** Fibra óptica: por el uso de terminaciones con pigtails, **máximo 2 empalmes** en cableado horizontal entre transmisor y receptor. **Con punto de consolidación (CP): hasta 4 empalmes**, siempre que la pérdida total quede dentro del presupuesto aceptado.
+- El diagrama muestra el CPE → FD/HC → TO(s) **sin derivación** (el TO doble está tachado) y los empalmes por fusión (foto de la derecha).
+
+### Longitud del cableado horizontal (enlace permanente) `[V: diapositiva 28, día 1]`
+
+![[fotos/dia1-25-longitud-cableado-horizontal.png]]
+
+- **3.10** La longitud del cable entre la **TO** (salida/conector de telecomunicaciones) y el **FD/HC** no debe exceder **90 m (295 ft)**, independientemente del medio (**cobre o fibra**).
+- **3.11** Para el sistema **Siemon Z-MAX Cat 6A TERA 1000 y 2000**, se soporta una distancia **mínima de 3 m (10 ft)** entre FD/HC y la TO.
+- Diagrama: **Permanent Link — Maximum length 90 m**, "3 m min supported".
+- **Nota de la lámina:** para **cobre**, si la temperatura ambiente del edificio es **> 20 °C**, el cableado debe **reducirse** según el requisito de la norma aplicable (derating por temperatura).
+- Cierra el pendiente: **enlace permanente = 90 m máx.** → **canal = 100 m máx.** (los 10 m restantes son los cords).
+
+### Longitud de jumpers / patch cords y cordones de equipo `[V: diapositiva 29, día 1]`
+
+![[fotos/dia1-26-longitud-jumpers-patch-cords.png]]
+
+- **3.12** La longitud **combinada** de los cordones (par trenzado balanceado o fibra óptica) usados para formar el **Distribuidor de Piso / Cross-connect Horizontal**, **incluyendo el cable del equipo**, **no excederá 5 m (16 ft)** en la instalación del cross-connect.
+- Diagrama: FD/HC → *Cross-connect facility patch/equipment cords or fibre jumper **5 m max*** → (TO) → *equipment cord*; en el caso inferior hay dos patch panels (cross-connect) y el jumper cuenta junto con los cords.
+- Lectura: el tope de 5 m es **patch cord + cordón de equipo en el lado del FD/HC**; el otro extremo (work area) sigue bajo la regla del canal de 100 m.
+
+### Principios de cableado — oficina abierta (MUTOA) `[V: diapositiva 30, día 1]`
+
+![[fotos/dia1-27-principios-cableado-oficina-abierta-mutoa.png]]
+
+- **3.22** El **MUTOA** (Multi-User Telecommunications Outlet Assembly) debe ser **etiquetado con la distancia máxima permitida** para el cordón de equipo/área de trabajo.
+- **3.23** El MUTOA se ubica en **lugares permanentes y totalmente accesibles**: columnas de edificios, muros permanentes.
+- Diagrama: **TR (Telecommunication Room)**: FD/HC → *Horizontal Cross-connect* → cable horizontal (**H**) → **MUTOA** → *Work Area Cables* (**W**) → equipos; **C** = largo del work area cable, **máx. 20 m** en el MUTOA (etiqueta "20m Max").
+- Idea: en oficina abierta los outlets se agrupan en un MUTOA (punto multiusuario) y los work area cords llegan a los puestos; por eso se etiqueta el máximo y se ubica en sitio fijo accesible.
+
+### Diseño de Fibra Óptica Centralizada `[V: diapositiva 31, día 1]`
+
+![[fotos/dia1-28-diseno-fibra-optica-centralizada.png]]
+
+- Es una **alternativa al sistema distribuido** (cross-connects + equipo activo en cada cuarto): aquí el **equipo activo está centralizado en el cuarto de equipo (ER)** y la fibra llega directa al área de trabajo.
+- **Restringido al interior del edificio** (no se usa entre edificios).
+- Se permite una **interconexión o empalme** en la sala de telecomunicaciones entre el segmento **backbone intrabuilding** y el **horizontal** → da flexibilidad, manejabilidad y facilidad de migración a un sistema distribuido.
+- Diagrama: ER (equipment cabinet, *equipment cord or cross-connect equipment*) → **backbone cable** → TR → **horizontal cable** → TO → work area cord → equipo. La leyenda marca **Channel cabling — maximum length 100 m including cords**; `[?]` la etiqueta "cable backup" del ER no es legible.
+
+### Cordones de Fibra Óptica (área de trabajo) `[V: diapositiva 32, día 1]`
+
+![[fotos/dia1-29-cordones-fibra-optica.png]]
+
+- **3.31** Los cordones de fibra óptica en el área de trabajo deben ser:
+  - **Construcción dúplex** (Ethernet 100 Mbps, 1 Gbps, 10 Gbps, 25 Gbps…).
+  - **Del mismo tipo de fibra que el cableado**.
+  - **Clasificados para el ambiente** donde se implementan: interior, interior/exterior u **OSP** (outdoor).
+- **3.32** El sistema de cableado Siemon exige que los cordones de equipo de fibra en el área de trabajo usen **conectores dúplex con posicionador de polaridad**: **estilo LC** y **estilo SC**.
+- Fotos: cordones dúplex LC/SC (colores azul/verde) y el kit de posicionador de polaridad.
+
+### Salida de Fibra Óptica (TO) `[V: diapositiva 33, día 1]`
+
+![[fotos/dia1-30-salida-fibra-optica.png]]
+
+- **3.38** La salida de fibra debe:
+  - **Proteger el cable** de fibra óptica.
+  - Proveer mecanismo que asegure un **radio mínimo de curvatura de 25 mm (1 in)**.
+  - **Almacenar al menos 1 m (3 ft)** de dos fibras de tubo apretado, con o sin forro, para efectos de terminación.
+- Fotos: caja/outlet de fibra con guía de curvatura y espiral de almacenamiento (izq.) y caja abierta con gestor de holgura (der.).
+
+### Empalmes en Fibra Óptica — presupuesto de atenuación `[V: diapositiva 34, día 1]`
+
+![[fotos/dia1-31-empalmes-fibra-optica-atenuacion.png]]
+
+- **3.51** Los empalmes de fibra óptica usados en un sistema de **Backbone** se limitan a un número aceptable que se basa en un **presupuesto aceptable de atenuación de enlace**.
+- **Valores típicos por empalme:**
+  - **Empalme por fusión: 0.04 – 0.08 dB** (typical) — foto: empalme de fusión y fusionadora.
+  - **Empalme mecánico: 0.1 – 0.2 dB** (typical).
+- Lectura: el mecánico cuesta ~2–3× más pérdida que la fusión; con presupuesto de 2 dB, 4 empalmes de fusión (0.16–0.32 dB) casi no pesan, mientras 4 mecánicos (0.4–0.8 dB) ya se comen hasta el 40% del presupuesto.
+
+##### Inventario de atenuación e hilos (dictado del instructor) `[V: clase día 1]`
+
+- **Inventario de atenuación**: cada tramo de backbone lleva su **hoja de presupuesto** con lo que ya está gastado en dB: fibra (km × dB/km) + empalmes (fusión 0.05 dB o mecánico 0.15 dB típico) + conectores (LC/MPO ULL) → **lo que queda de los 2 dB** es lo que puede consumir el resto del enlace.
+  - Sin ese inventario no se puede decidir cuántos empalmes adicionales aguanta el tramo → por eso 3.51 dice "número aceptable según presupuesto aceptable".
+- **Inventario de hilos**: contar **fibras del cable** (12/16/24/…) y cuántas quedan **libres** tras asignar las del enlace; la reserva es lo que permite crecer o reponer un hilo dañado sin tender cable nuevo. Cada hilo usado y cada empalme quedan registrados en el plano/etiqueta.
+
+**Ejemplo de hoja** `[cálculo propio de ejemplo; valores típicos de la lámina]`:
+
+| Tramo SM | Fibra | Empalmes | Conectores (2× LC ULL) | Total | Margen de 2 dB |
+|---|---|---|---|---|---|
+| 500 m, 2 fusiones | 0.20 dB | 0.10 | 0.40 dB | **0.70 dB** | 1.30 dB |
+| 500 m, 4 fusiones | 0.20 dB | 0.20 | 0.40 dB | **0.80 dB** | 1.20 dB |
+| 500 m, 4 mecánicos (0.15) | 0.20 dB | 0.60 | 0.40 dB | **1.20 dB** | 0.80 dB |
+| 2 km, 2 fusiones | 0.80 dB | 0.10 | 0.40 dB | **1.30 dB** | 0.70 dB |
+
+- En **hilos**: cable de 12F con 1 enlace dúplex → **2 usados, 10 de reserva** (16F → 14 libres; 24F → 22 libres). `[cálculo]`
+
+### Cables Reconocidos en la Red de Backbone (soportados por Siemon) `[V: diapositiva 35, día 1]`
+
+![[fotos/dia1-32-cables-reconocidos-red-backbone.png]]
+
+Tipos de cable soportados por el Sistema de Cableado Siemon en **backbone**:
+- **Par trenzado balanceado de 100 Ω de 4 pares**.
+- **Multipar*** de par trenzado no blindado (**UTP**) de 100 Ω — **solo voz**.
+- **Fibra óptica multimodo: OM3, OM4 y OM5**.
+- **Fibra óptica monomodo: OS1 y OS2**.
+
+(Nota: OM1/OM2 no aparecen en la lista de backbone → el backbone MM arranca en OM3.)
+
+### Espacios de Telecomunicaciones — canalizaciones y cortafuegos `[V: diapositiva 36, día 1]`
+
+![[fotos/dia1-33-espacios-telecomunicaciones-cortafuegos.png]]
+
+**Regulaciones, códigos y estándares**
+- **3.60** Se deben cumplir todos los estándares, códigos y regulaciones aplicables.
+
+**Canalizaciones**
+- **3.61** Las **mangas, ranuras y perforaciones** no deben dejarse abiertas, salvo durante la instalación del cable; se usan **sistemas cortafuego** adecuados según los estándares/códigos/reglamentos, de tal forma que puedan **reabrirse y sellarse sin dañar la planta de cableado** instalada.
+- **3 tipos de materiales de aislamiento recinto a recinto (protección contra incendios)** `[V: dictado del instructor — falta precisar cuáles 3]` `[?]` → se anota: se pasan de un recinto a otro con sellos/aislamientos cortafuego; falta el nombre de los 3 materiales (candidatos típicos: espuma/masilla intumescente, almohadillas o cojines, collarines/cinta).
+- Fotos: peinado de cables en rack (izq.) y paso de bandejas por muro con **barrera cortafuego roja** en la penetración (der.).
+
+### Cableado Backbone — resumen de lo visto `[V: días 1]`
+
+- **Medios reconocidos (Siemon):** par trenzado balanceado 100 Ω 4 pares; multipar UTP 100 Ω (solo voz); fibra MM **OM3/OM4/OM5**; fibra SM **OS1/OS2**.
+- **Empalmes (3.51):** en backbone el número se limita al que aguante el **presupuesto de atenuación del enlace** — fusión **0.04–0.08 dB** vs mecánico **0.1–0.2 dB** típicos.
+- **Inventario:** hoja de atenuación (fibra + empalmes + conectores contra el presupuesto de 2 dB) y conteo de **hilos usados/reserva** del cable.
+- **Transceptores:** el presupuesto lo fija NVIDIA/el estándar: **≤2 dB por canal**, ≤4 interfaces (2 pares mated), MM 50 m / MPO SM 500 m / LC SM 2 km.
+- **Pendiente de ver en clase:** distancias máximas propias del backbone (ED→FD, FD→BD) y requisitos de backbone en fibra de un solo modo `[?]`.
+
 ### Notas sueltas
 - **Fibra externa en zona interna: máximo 15 m** `[? dato dictado en clase — falta contexto: ¿aplica a AOC/DAC activos, jumpers o fibra troncal dentro del cuarto?]`
   - Texto literal del apunte: "tengo datos de fibra externa máximo 15 mts en zona interna". Por ampliar con el instructor.
@@ -529,6 +527,8 @@ Fuente: *NVIDIA Interconnect Cabling Requirements for InfiniBand NDR/XDR and 400
 - [ ] IL máx. canal 2 dB: ¿el mismo límite rige para XDR y para 800G Ethernet?
 - [ ] DSX Ready (diapositiva 18): ¿cuántos módulos trae el panel (la imagen muestra 8) y si 3456 F (MMC16) / 576 F (MPO8) son por panel o por gabinete completo?
 
+
+---
 
 ---
 
