@@ -254,6 +254,19 @@ Fuente: *NVIDIA Interconnect Cabling Requirements for InfiniBand NDR/XDR and 400
 
 - Lectura: con **ULL** hay margen de sobra (0.8–1.25 dB), y con componentes estándar en LC a 2 km se **consume todo el presupuesto** (2.00 dB). Cada panel extra (par mated) o cada conector standard se come el margen → por eso NVIDIA exige ≤2 pares mated y por eso ULL no es opcional en IA.
 
+### Fiber Shuffle 8-Plane — Mapeo doble de fibra 4x4 (ruta 200G) `[V: diapositiva 17, día 1]`
+
+![[fotos/dia1-14-fiber-shuffle-8-plane-mapeo-4x4.png]]
+
+- **Configuración usada para Vera Rubin NVL72**: 4 trays con **GPU 1/1** y 4 trays con **GPU 1/2**; cada tray sale a **800G**. Cada GPU tiene **dos puertos CX-9 (ConnectX-9) NIC**.
+- **Shuttle 1** (trays 1–4) → **Planos 1–4**; **Shuttle 2** (trays 1–4) → **Planos 5–8** → 8 planos en total, con 64 puertos 1.6T LEAF por rail (Rail 1 de 4).
+- **Mapeo 4x4 (doble fibra)**: cada tray se reparte entre 4 planos/hojas distintos → **4 enlaces por tray**, 200G por ruta.
+- **Por qué conviene (idea del instructor)**: `[V: clase]`
+  - **Performance**: se suman los 4 caminos en paralelo (4 × 200G = 800G por tray) → más ancho de banda agregado.
+  - **Redundancia**: si se **daña 1 de los 4 enlaces**, no se pierde el total — se cae a **3/4 de la capacidad (75%)**; el tráfico sigue por los otros tres. Degradación parcial, no caída total.
+  - ¿Y si falla el switch/plano completo? Cada tray tiene presencia en 4 planos distintos → sobrevive con los otros 3 planos.
+- Nota de la lámina: *"everything from the same GPU will be on the same switch 'Rail'"* → los dos puertos CX-9 de una misma GPU van al mismo rail.
+
 ### Notas sueltas / preguntas al instructor
 - **Fibra externa en zona interna: máximo 15 m** `[? dato dictado en clase — falta contexto: ¿aplica a AOC/DAC activos, jumpers o fibra troncal dentro del cuarto?]`
   - Texto literal del apunte: "tengo datos de fibra externa máximo 15 mts en zona interna". Por ampliar con el instructor.
