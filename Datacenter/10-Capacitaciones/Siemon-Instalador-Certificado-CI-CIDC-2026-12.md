@@ -140,6 +140,23 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
   - **Empalme mecánico: 0.1 – 0.2 dB** (typical).
 - Lectura: el mecánico cuesta ~2–3× más pérdida que la fusión; con presupuesto de 2 dB, 4 empalmes de fusión (0.16–0.32 dB) casi no pesan, mientras 4 mecánicos (0.4–0.8 dB) ya se comen hasta el 40% del presupuesto.
 
+##### Inventario de atenuación e hilos (dictado del instructor) `[V: clase día 1]`
+
+- **Inventario de atenuación**: cada tramo de backbone lleva su **hoja de presupuesto** con lo que ya está gastado en dB: fibra (km × dB/km) + empalmes (fusión 0.05 dB o mecánico 0.15 dB típico) + conectores (LC/MPO ULL) → **lo que queda de los 2 dB** es lo que puede consumir el resto del enlace.
+  - Sin ese inventario no se puede decidir cuántos empalmes adicionales aguanta el tramo → por eso 3.51 dice "número aceptable según presupuesto aceptable".
+- **Inventario de hilos**: contar **fibras del cable** (12/16/24/…) y cuántas quedan **libres** tras asignar las del enlace; la reserva es lo que permite crecer o reponer un hilo dañado sin tender cable nuevo. Cada hilo usado y cada empalme quedan registrados en el plano/etiqueta.
+
+**Ejemplo de hoja** `[cálculo propio de ejemplo; valores típicos de la lámina]`:
+
+| Tramo SM | Fibra | Empalmes | Conectores (2× LC ULL) | Total | Margen de 2 dB |
+|---|---|---|---|---|---|
+| 500 m, 2 fusiones | 0.20 dB | 0.10 | 0.40 dB | **0.70 dB** | 1.30 dB |
+| 500 m, 4 fusiones | 0.20 dB | 0.20 | 0.40 dB | **0.80 dB** | 1.20 dB |
+| 500 m, 4 mecánicos (0.15) | 0.20 dB | 0.60 | 0.40 dB | **1.20 dB** | 0.80 dB |
+| 2 km, 2 fusiones | 0.80 dB | 0.10 | 0.40 dB | **1.30 dB** | 0.70 dB |
+
+- En **hilos**: cable de 12F con 1 enlace dúplex → **2 usados, 10 de reserva** (16F → 14 libres; 24F → 22 libres). `[cálculo]`
+
 ### Terminaciones de cobre
 - 
 
