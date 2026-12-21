@@ -109,6 +109,17 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 - Se permite una **interconexión o empalme** en la sala de telecomunicaciones entre el segmento **backbone intrabuilding** y el **horizontal** → da flexibilidad, manejabilidad y facilidad de migración a un sistema distribuido.
 - Diagrama: ER (equipment cabinet, *equipment cord or cross-connect equipment*) → **backbone cable** → TR → **horizontal cable** → TO → work area cord → equipo. La leyenda marca **Channel cabling — maximum length 100 m including cords**; `[?]` la etiqueta "cable backup" del ER no es legible.
 
+#### Cordones de Fibra Óptica (área de trabajo) `[V: diapositiva 32, día 1]`
+
+![[fotos/dia1-29-cordones-fibra-optica.png]]
+
+- **3.31** Los cordones de fibra óptica en el área de trabajo deben ser:
+  - **Construcción dúplex** (Ethernet 100 Mbps, 1 Gbps, 10 Gbps, 25 Gbps…).
+  - **Del mismo tipo de fibra que el cableado**.
+  - **Clasificados para el ambiente** donde se implementan: interior, interior/exterior u **OSP** (outdoor).
+- **3.32** El sistema de cableado Siemon exige que los cordones de equipo de fibra en el área de trabajo usen **conectores dúplex con posicionador de polaridad**: **estilo LC** y **estilo SC**.
+- Fotos: cordones dúplex LC/SC (colores azul/verde) y el kit de posicionador de polaridad.
+
 ### Terminaciones de cobre
 - 
 
