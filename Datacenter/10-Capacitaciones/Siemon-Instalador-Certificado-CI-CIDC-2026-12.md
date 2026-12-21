@@ -24,6 +24,9 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
   - Efecto: los DAC/AOC son buenas opciones y usar fibra **ULL** (Ultra Low Loss).
 
 ## Datos del curso
+
+![[fotos/flyer-curso-siemon.png]]
+
 - **Dicta:** The Siemon Company — Nelson Farfán, Siemon: Manager LATAM, RCDD, ATS DCDC/CDCD `[D: flyer]`
 - **Fechas:** 21, 22 y 23 de diciembre de 2026 (3 días) `[D: flyer]`
 - **Horario:** 8:00 a.m. – 5:00 p.m. `[D: flyer]`
