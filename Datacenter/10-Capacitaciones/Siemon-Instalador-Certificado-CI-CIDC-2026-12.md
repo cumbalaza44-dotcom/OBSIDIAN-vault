@@ -83,6 +83,14 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 - **Nota de la lámina:** para **cobre**, si la temperatura ambiente del edificio es **> 20 °C**, el cableado debe **reducirse** según el requisito de la norma aplicable (derating por temperatura).
 - Cierra el pendiente: **enlace permanente = 90 m máx.** → **canal = 100 m máx.** (los 10 m restantes son los cords).
 
+#### Longitud de jumpers / patch cords y cordones de equipo `[V: diapositiva 29, día 1]`
+
+![[fotos/dia1-26-longitud-jumpers-patch-cords.png]]
+
+- **3.12** La longitud **combinada** de los cordones (par trenzado balanceado o fibra óptica) usados para formar el **Distribuidor de Piso / Cross-connect Horizontal**, **incluyendo el cable del equipo**, **no excederá 5 m (16 ft)** en la instalación del cross-connect.
+- Diagrama: FD/HC → *Cross-connect facility patch/equipment cords or fibre jumper **5 m max*** → (TO) → *equipment cord*; en el caso inferior hay dos patch panels (cross-connect) y el jumper cuenta junto con los cords.
+- Lectura: el tope de 5 m es **patch cord + cordón de equipo en el lado del FD/HC**; el otro extremo (work area) sigue bajo la regla del canal de 100 m.
+
 ### Terminaciones de cobre
 - 
 
@@ -474,7 +482,7 @@ Fuente: *NVIDIA Interconnect Cabling Requirements for InfiniBand NDR/XDR and 400
 > Puntos marcados como `🎯` en las secciones; esta lista es el repaso rápido.
 
 - **Puntas de conectores / pulido:** PC y UPC = plano (multimodo y monomodo, housing azul); **APC = 8°**, monomodo, telecom/video/PON/DAS, mejora **RL (pérdida por retorno)**, housing verde; **todo MTP monomodo es APC**.
-- **Longitudes de canal:** 100 m (328 pies) Cat 5e–7A; **Cat 8.1/8.2 → 30 m**. **Enlace permanente / horizontal: 90 m máx.** (TO↔FD/HC, cobre o fibra); mínimo 3 m en Z-MAX Cat 6A TERA; cobre >20 °C → reducir por norma.
+- **Longitudes de canal:** 100 m (328 pies) Cat 5e–7A; **Cat 8.1/8.2 → 30 m**. **Enlace permanente / horizontal: 90 m máx.** (TO↔FD/HC, cobre o fibra); mínimo 3 m en Z-MAX Cat 6A TERA; cobre >20 °C → reducir por norma. **Jumpers/patch cords + cordón de equipo en FD/HC: 5 m máx. combinados** (3.12).
 - **IL máx. canal NVIDIA: 2 dB**, máx. 4 interfaces (2 pares mated), largos MM 50 m / MPO SM 500 m / LC SM 2 km.
 - **Largos DAC/ACC/AOC (200G/lane):** DAC 1.5 m, ACC 3 m, AOC >30 m.
 - **Código de colores (housing):** Multimodo → **Beige** OM1/OM2 · **Aqua** OM3/OM4 · **Erica Violet** OM4 · **Verde Lima** OM5. Monomodo → **Azul** PC/UPC · **Verde** APC.
