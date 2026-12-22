@@ -760,6 +760,23 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **5-20:** el cable de fibra de **tubo apretado (tight buffer) interior/exterior** puede instalarse en **conductos exteriores** con humedad o agua temporal, siempre que cumpla los requisitos de clasificación **interior**.
 - Lectura: se acabó la idea de "riser/plenum sirve para todo" — agua o losa en contacto con suelo exige cable calificado para húmedo (interior/exterior).
 
+### Pisos de concreto — recomendaciones `[V: diapositiva, día 2]`
+
+![[fotos/dia2-05-pisos-de-concreto.png]]
+
+**Lo que dice la lámina (5-16, continuación de Ubicaciones húmedas):**
+- Los cables **no deben colocarse directamente sobre pisos de concreto** que estén o puedan estar mojados o húmedos.
+- Si el piso se moja o humedece se producen **interacciones térmicas negativas** entre la cubierta del cable y el concreto → **degradación del cable**.
+
+**Recomendaciones prácticas** `[criterio de diseño]`
+- **Nunca cable en contacto directo con la losa**: usar bandeja, escalerilla, soportes tipo puente o canaleta elevada (mín. 50–100 mm de aire) y fijar con anclajes, no apoyar.
+- **Barrera de humedad**: si el piso puede humedecerse (losa a nivel, sótano, cuarto de aseo, zonas de riego), aplicar sellador/epóxico o lámina de polietileno bajo la canalización antes de tender.
+- **Cable interior/exterior (LSZH/OSP o tight-buffer I/E)** cuando no se puede evitar la zona húmeda; ver 5-16/5-20: riser, plenum y LSOH **no** califican para húmedo.
+- **Respetar el radio de curvatura** en el paso del piso a la bandeja (fibra 25 mm; cobre ≥ 4× diámetro) — la curva del "piso a pared" es donde más se dobla.
+- **Sellado y paso cortafuegos** en penetraciones de losa con sistema reabrible/resellable (3.61, visto el día 1).
+- **Concreto nuevo o recién vertido**: esperar curado antes de tender; la losa libera humedad durante semanas → timed release. `[criterio]`
+- **Inspección**: humedad = papel/aluminio (papel de baño) sellado 24 h sobre la losa; si se oscurece, hay vapor y hay que aislar antes de tender.
+
 ### Canalización en cielos falsos `[V: diapositiva, día 2]`
 
 ![[fotos/dia2-02-canalizacion-cielos-falsos.png]]
@@ -853,6 +870,7 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **RoCE:** RDMA sobre Ethernet convergente — mueve datos memoria-a-memoria con el NIC/controlador, sin copias TCP/IP; latencia < 1 µs; todas las velocidades de Ethernet.
 - **Canalizaciones (día 2):** fill ratio **≤ 50 %** del área; cielos falsos 75 mm sobre cielo falso / 150 mm apilamiento / 300 mm al techo; ubicaciones húmedas = losa a nivel, ducto enterrado → nada de riser/plenum/LSOH.
 - **Seguridad con fibra:** gafas con protección lateral, nunca mirar el extremo (salvo certeza de que no hay señal), trozos de fibra en contenedor seguro y marcado, no comer/beber/fumar en el área.
+- **Pisos de concreto (5-16):** nunca cable directo sobre losa que pueda humedecerse (degradación por interacción térmica); bandeja/soporte elevado o cable interior/exterior.
 - **Requisitos de autorización (5-4):** bastidores/gabinetes con los espacios libres que exijan códigos; distancia de servicio **≥ 1,2 m (4 ft)** para acceso de personas y equipos.
 
 ## 🌀 Notas de Ley de Murphy aplicadas al cableado y DC
