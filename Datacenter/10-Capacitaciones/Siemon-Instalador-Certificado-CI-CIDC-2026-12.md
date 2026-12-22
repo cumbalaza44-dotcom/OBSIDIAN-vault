@@ -1071,6 +1071,24 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Lectura:** cada paquete servidor-a-servidor sube **1 salto** hasta su leaf, cruza **1 spine**, baja al leaf destino y al servidor → **latencia predecible** y **varias rutas** (si cae un spine/enlace, el tráfico toma otro). Es la misma idea del *scale-out leaf-spine* del día 1 (diapositiva 14), ahora con los nombres de las áreas (MDA/HDA/EDA).
 - `[criterio]` Por qué fibra en switch-switch y cobre corto en servidor: la fibra da el alcance/velocidad entre pisos y salas, el DAC/cordón resuelve el último tramo a corta distancia y menor costo.
 
+### Tamaño de gabinetes y ancho de pasillos `[V: diapositiva, día 2]`
+
+![[fotos/dia2-24-tamano-gabinetes-ancho-pasillos.png]]
+
+- **7.2:** la distancia **entre gabinetes, marcos y racks** a través de un **pasillo frío/caliente** **no debería ser inferior a 1,2 m**.
+- **7.4:** para dar espacio adecuado a la organización del cableado y distribuidores de potencia, considerando las crecientes **profundidades de los equipos**, los gabinetes y racks **deberían ser de 1200 mm (48 in) de profundidad** para instalaciones nuevas.
+- **7.5:** para adaptarse a la organización del cableado y **evitar el enrutamiento de cables detrás de los escapes del equipo** donde pueden obstruir el flujo de aire, se recomienda que los gabinetes sean **superiores a 600 mm (24 in) de ancho**.
+- Foto: pasillo de gabinetes vistos desde arriba (pasillo de servicio, luminaria central).
+
+### Prueba de canal de par trenzado `[V: diapositiva, día 2]`
+
+![[fotos/dia2-25-prueba-canal-par-trenzado.png]]
+
+- **8.12:** los resultados de las pruebas para **Modelo de Canal** (cableado horizontal o backbone) deben ser **tomados/almacenados usando la configuración de Canal en el equipo de certificación**.
+- Diagrama: **Channel Link** = *Patch Lead* → **Outlet** → *Horizontal Cable* → **Outlet** → *Patch Lead*; en cada extremo un **Certifier Tester** (equipo de certificación).
+- Es decir: el **canal** incluye los **cordones** (patch leads) de ambos extremos + el cable horizontal + los outlets; por eso se prueba en modo **Canal**, no en modo enlace permanente (que excluye cordones). `[criterio]`
+- `[?]` Confirmar si la lámina nombró el modelo/equipo del certificador (aparece "Certifier Tester") y si aplica también al MPTL.
+
 ### Notas sueltas
 - 
 
@@ -1126,6 +1144,8 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Instalación troncal (5-48/5-49):** igual a cable típico pero cuidando conectores; vías con espacio para agarre de tracción; longitud A→B + holgura mínima (exceso = problema de almacenaje).
 - **Trunks MPO (día 2):** longitud = ruta instalada completa A-1+A-2+A-3+X+B-3+B-2+B-1 + margen; medir antes de pedir (no se estira).
 - **Limpieza (5-44/5-45):** tapas en puertos no usados y en extremos terminados; limpiar conector **y** adaptador antes de conectar (one-click / alcohol isopropílico 99 % + paño sin pelusa); inspeccionar con scope.
+- **Gabinetes (7.2/7.4/7.5):** pasillo frío/caliente ≥ **1,2 m**; gabinete **1200 mm (48 in) de fondo**; ancho > **600 mm (24 in)** para no encerrar cables tras los escapes de aire.
+- **Prueba de canal de cobre (8.12):** resultados con configuración **Canal** en el certificador (incluye patch leads + horizontal + outlets).
 - **Métodos de conexión A/B (día 2):** Método A dúplex = cordones de polaridad distinta en cada extremo + cable Type A (key up/key down en un lado); Método B dúplex = Type B + módulos de distinta polaridad en cada extremo; Método B paralelo = todos los componentes Type B, key up en todo.
 - **Polaridad de la fibra (método A):** cada par dúplex (1-2, 3-4, 5-6) **invertido entre paneles**; pares alternados con llave A/B (key up/down) en el conector; colores invertidos por par en el panel B.
 - **Polaridad óptica (5-43):** reverse pair positioning — Odd (1 azul) / Even (2 naranja); colores TIA-598: azul, naranja, verde, café, pizarra, blanco, rojo, negro, amarillo, violeta, rosa, aqua (ciclo de 12).
