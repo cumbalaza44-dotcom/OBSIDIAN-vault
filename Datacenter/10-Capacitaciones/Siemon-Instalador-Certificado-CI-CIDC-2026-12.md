@@ -980,12 +980,31 @@ Dos métodos aceptados (TIA-607/NEC):
 - `[criterio]` No usar soldadura blanda (estaño) ni conectores sueltos: se aflojan/oxidan y abren el circuito de tierra. Cualquiera de los dos métodos debe quedar accesible para inspección y medido (≤ 5 Ω).
 - Foto: unión exotérmica de 3 vías (arriba) y conector de compresión tipo C con dos conductores (abajo).
 
+### Equipamiento y Paneles de Conexión — bonding de racks (Ejemplos A, B, C) `[V: diapositiva, día 2]`
+
+![[fotos/dia2-19-equipamiento-paneles-conexion-rbb.png]]
+
+**Elementos comunes (rótulos de la lámina):**
+- **TBC** (*Telecommunications equipment bonding conductor*): conductor que va al **PBB/SBB**, con **conector de apriete irreversible** (clamp) — en la imagen sale por arriba hacia la izquierda.
+- **Rack bonding conductor (RBC)**: conductor del rack; *todos los conductores van ruteados al PBB/SBB*.
+- **Individual equipment bonding conductors**: de cada equipo al conductor/barra de bonding del rack.
+- **Rack bonding conductor extendido al fondo del rack** para **crecimiento futuro** (Ej. A).
+- **Rack isolation pads** (si aplica): aislantes en la base.
+
+**Los tres arreglos:**
+- **Ejemplo A — RBC directo:** un conductor de bonding baja por el rack (extendido hasta abajo), los equipos se unen a él con conductores individuales.
+- **Ejemplo B — RBB montado arriba (*top-mounted RBB*):** barra de bonding de rack en la parte superior, con **unit bonding conductors** que bajan a cada unidad/equipo.
+- **Ejemplo C — RBB montado verticalmente:** barra de bonding vertical en el costado del rack, con **terminal de tierra de cada equipo** y conductores de unidad a lo largo de la barra.
+
+- **Regla:** cada equipo del rack debe tener su **individual equipment grounding terminal** enlazado al **RBB/RBC** del rack → y ese al **SBB/PBB**; nunca en cadena entre equipos.
+- `[ ]` **PENDIENTE (Jair):** confirmar cómo están realmente puestas las tierras en el **DC de hardware** (TBB/PBB/SBB, barra del rack, conductor del equipo, continuidad ≤ 5 Ω).
+
 ### Notas sueltas
 - 
 
 ### ❓ Preguntas — Día 2
 > Se nutre con cada diapositiva agregada. Marcar con ✅ cuando se responda.
-- [ ] 
+- [ ] Confirmar cómo están realmente puestas las tierras del DC de hardware (PBB/SBB, barra de rack, terminal de cada equipo).
 
 ---
 
@@ -1026,6 +1045,7 @@ Dos métodos aceptados (TIA-607/NEC):
 - **RoCE:** RDMA sobre Ethernet convergente — mueve datos memoria-a-memoria con el NIC/controlador, sin copias TCP/IP; latencia < 1 µs; todas las velocidades de Ethernet.
 - **Canalizaciones (día 2):** fill ratio **≤ 50 %** del área; cielos falsos 75 mm sobre cielo falso / 150 mm apilamiento / 300 mm al techo; ubicaciones húmedas = losa a nivel, ducto enterrado → nada de riser/plenum/LSOH.
 - **Seguridad con fibra:** gafas con protección lateral, nunca mirar el extremo (salvo certeza de que no hay señal), trozos de fibra en contenedor seguro y marcado, no comer/beber/fumar en el área.
+- **Bonding de racks (Ej. A/B/C):** RBC directo o RBB (arriba/vertical) → cada equipo a su terminal de bonding → PBB/SBB; TBC con clamp irreversible; `[ ]` confirmar tierras reales del DC de hardware.
 - **Uniones de tierra (día 2):** soldadura exotérmica (fundición, permanente, enterrado/crítico) vs crimpado mecánico (a presión, tipo C, UL 467, torque calibrado, cuartos).
 - **Canalizaciones metálicas (6.6/6.8/6.9):** cada cuarto con SBB; toda canalización y cada sección de bandeja unida a SBB/PBB con puentes de bonding → si una fase toca la bandeja, dispara el breaker.
 - **Tierra día 2 (TIA-607):** SBB por piso → TBB (columna) → PBB en TER → TBC → electrodo de tierra; BBC = bonding del troncal.
