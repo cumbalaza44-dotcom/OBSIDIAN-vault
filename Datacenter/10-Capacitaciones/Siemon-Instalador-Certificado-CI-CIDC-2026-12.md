@@ -764,11 +764,30 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 
 ![[fotos/dia2-02-canalizacion-cielos-falsos.png]]
 
+**Lo que exige la lámina (cielo falso suspendido, bandeja sobre el cielo raso):**
 - **Fill ratio máximo 50 %**: el área ocupada por los cables no debe superar la mitad del área de la canalización. `[V: dictado del instructor]`
-- **75 mm de espacio libre** entre la bandeja/canalización y el **cielo falso suspendido** (clearence above suspended ceiling).
-- **150 mm de altura de apilamiento** máximo (stacking high) de la bandeja.
-- **300 mm de espacio libre** de la parte superior al **techo estructural** (ceiling).
-- Lectura: 50 % de área + holguras de 75/150/300 mm → ventilación, expansión y acceso para mantenimiento.
+- **75 mm (3 in)** de espacio libre entre la bandeja y el **cielo falso suspendido** (clearance above suspended ceiling).
+- **150 mm (6 in)** máximo de **apilamiento** en altura (stacking high).
+- **300 mm (12 in)** de espacio libre de la parte superior al **techo estructural**.
+
+**Análisis — por qué cada número:**
+- **50 % de ocupación:** deja la otra mitad para crecimiento futuro (agregar/mover cables sin rehacer la bandeja) y para que el aire circule; un tendido al 100 % sobrecalienta (la atenuación del cobre sube con la temperatura) y hace casi imposible retirar un cable sin empujar el resto.
+- **150 mm de apilamiento:** evita columnas altas de cables que se comprimen en la base, aplastan pares (retorno de pérdida y NEXT) y pesan sobre los soportes; capas bajas y anchas disipan mejor.
+- **75 mm sobre el cielo falso:** que el peso y la presión no recaigan sobre las láminas; permite mover paneles y trabajar sin desarmar el cielo.
+- **300 mm al techo estructural:** paso de aire, acceso para inspección y que corrugado/ducha no golpee ni moje la bandeja; los sprinklers deben quedar despejados.
+- **Ambiente plenum:** si el cielo falso se usa como cámara de retorno de aire, todo cable allí debe ser **plenum-rated** (ver *Ubicaciones húmedas*: riser/LSOH no califican para plenum). `[criterio de diseño]`
+
+**Cálculo de ejemplo** `[cálculo]` — bandeja de 300 mm de ancho con 150 mm de apilamiento máximo:
+- Sección ocupada = 300 × 150 = **45 000 mm²** → al 50 % el tendido efectivo es **22 500 mm²**.
+- Cable Cat 6A de Ø 7,5 mm ≈ 44 mm² por cable → **~510 cables** en esa bandeja; si se agota el 50 %, la siguiente decisión es **más bandeja o bandeja más ancha**, no más apilamiento.
+
+**Checklist práctico para inspección:**
+- Medir la altura del tendido (≤ 150 mm) y que la bandeja esté a ≥ 75 mm del cielo raso y ≥ 300 mm del techo estructural.
+- Que el cableado no toque las láminas ni los sprinklers; soportes sin doblar el radio mínimo de curvatura (fibra: 25 mm en la salida; cobre: ≥ 4× el diámetro del cable).
+- Separación de energía vs. datos (bandejas distintas o barrera según código); pasos cortafuego sellados si la bandeja atraviesa muros.
+- Cableado trenzado sin cinchar; abrazaderas **velcro** (no bridas apretadas).
+
+- `[?]` Confirmar con el instructor si el 50 % de fill se aplica igual a **bandejas** (tipo malla/charola) y a **ductos/conductos**, o sólo a conductos según TIA-569; y si la altura de 150 mm es del túmulo de cables o de la bandeja.
 
 ### Seguridad al trabajar con fibra óptica `[V: diapositiva, día 2]`
 
