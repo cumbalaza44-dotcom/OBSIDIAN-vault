@@ -889,6 +889,24 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - Es la misma lógica de **5-43 (reverse pair positioning)** del día 2: la polaridad vive en el conector y en el orden de las posiciones del panel, y debe **respetarse en cada panel intermedio**; en un enlace con 2 patch panels, cada cruce cuenta (par = 1 inversión por extremo).
 - `[?]` Confirmar si el instructor lo nombró como **Método A** (pares alternados) y si mencionó los métodos B/C con MPO trunk (Type A/B/C del día 1).
 
+### Limpieza del conector / adaptador `[V: diapositiva, día 2]`
+
+![[fotos/dia2-12-limpieza-conector-adaptador.png]]
+
+- **5-44:** una vez terminadas las terminaciones de fibra, los **puertos adaptadores no utilizados** deben tener **tapas protectoras** puestas, y también el **extremo del conector** terminado. (polvo y suciedad = la primera causa de IL/RL malos)
+- **5-45:** antes de instalar cualquier conector de fibra en los puertos del adaptador, **tanto el extremo del conector como el adaptador deben limpiarse adecuadamente**.
+- Foto: micrografía de férula sucia (restos azules/rojos = polvo y pelusa) frente al conector de limpieza (one-click) y conectores LC/APC verdes.
+
+**Tips de limpieza (práctica resonada con la lámina)** `[criterio]`
+- **Inspeccionar antes de conectar**: microscopio de 200×–400×; si no hay scope, linterna + buena luz, pero el scope es la única prueba real.
+- **Conector (macho):** limpiador **one-click** (limpieza seca) o **paño libre de pelusa** con alcohol isopropílico **99 %**, en un solo movimiento; dejar secar; nunca reutilizar el paño.
+- **Adaptador (hembra):** limpiador de puerto (stick/pen de espuma); no usar hisopo que deje pelusa; soplar con aire filtrado o bombita solo si no hay limpiador.
+- **Siempre los dos extremos**: limpiar conector y adaptador — si solo limpia uno, el polvo del otro pasa al enlace.
+- **Al terminar:** tapa en el conector y en todo puerto del adaptador sin uso (5-44); **nunca tocar la férula** con los dedos.
+- **No reusar tapas** guardadas en bolsillos (traen pelusa); tapas nuevas o limpias.
+- **Cada vez** que se desconecta y reconecta: limpiar de nuevo antes de conectar.
+- Gold tip: en proyectos, limpiar **y documentar** con scope antes de pruebas; la falla de "IL de 1 dB fantasma" suele ser suciedad, no fibra. `[criterio]`
+
 ### Notas sueltas
 - 
 
@@ -935,6 +953,7 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **RoCE:** RDMA sobre Ethernet convergente — mueve datos memoria-a-memoria con el NIC/controlador, sin copias TCP/IP; latencia < 1 µs; todas las velocidades de Ethernet.
 - **Canalizaciones (día 2):** fill ratio **≤ 50 %** del área; cielos falsos 75 mm sobre cielo falso / 150 mm apilamiento / 300 mm al techo; ubicaciones húmedas = losa a nivel, ducto enterrado → nada de riser/plenum/LSOH.
 - **Seguridad con fibra:** gafas con protección lateral, nunca mirar el extremo (salvo certeza de que no hay señal), trozos de fibra en contenedor seguro y marcado, no comer/beber/fumar en el área.
+- **Limpieza (5-44/5-45):** tapas en puertos no usados y en extremos terminados; limpiar conector **y** adaptador antes de conectar (one-click / alcohol isopropílico 99 % + paño sin pelusa); inspeccionar con scope.
 - **Polaridad de la fibra (método A):** cada par dúplex (1-2, 3-4, 5-6) **invertido entre paneles**; pares alternados con llave A/B (key up/down) en el conector; colores invertidos por par en el panel B.
 - **Polaridad óptica (5-43):** reverse pair positioning — Odd (1 azul) / Even (2 naranja); colores TIA-598: azul, naranja, verde, café, pizarra, blanco, rojo, negro, amarillo, violeta, rosa, aqua (ciclo de 12).
 - **Jack blindado Cat 6A (día 2):** cuerpo zamak con alas, bloque IDC de 8 posiciones, placa metálica central entre pares, drenaje del cable al cuerpo → continuidad a tierra.
