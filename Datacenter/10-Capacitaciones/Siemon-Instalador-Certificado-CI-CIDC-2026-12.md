@@ -1150,6 +1150,20 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Lectura / contraste con el día 1:** ese ejemplo da **2.45 dB** — ya **supera** el presupuesto de **2 dB de canal** de la diapositiva 16 (NVIDIA June 2025): con la regla de 0.75 dB por conector se sopla el tope; de ahí la necesidad de **componentes ULL** (IL 0.35/0.25 dB por interfaz) y de **fusiones** (0.04–0.08 dB) en vez de empalmes mecánicos (0.1–0.2 dB) para entrar en 2 dB. `[cálculo/criterio]`
 - Nota de prueba: el cálculo de tolerancia es el **límite teórico** contra el que se compara el OLTS (medido en una dirección con 2 cordones de referencia, 1 jumper reference method).
 
+### Conectores Z-PLUG — macho y hembra, salida de 90° y/o 45° `[V: muestra en mano, día 2]`
+
+![[fotos/dia2-33-zplug-cat6a-blindado-lengueta.png]]
+
+![[fotos/dia2-34-zplug-siemon-boot-rojo.png]]
+
+![[fotos/dia2-35-zplug-45-90-grados-laptop.png]]
+
+- **Qué es:** conector modular de campo **Siemon Z-PLUG** — disponible en versión **macho** (plug RJ45) y **hembra** (acoplamiento), con **salida recta, a 90° y/o a 45°** según la referencia.
+- **Fotos:** macho **blindado Cat 6A** (rótulo "CAT 6A 26-316" en el cuerpo metálico) con **lengüeta/clip** de retención y cable **violeta**; cara con el **logo Siemon** y **boot rojo**; la foto 3 muestra el conector **en ángulo contra el borde del portátil** (salida a 90°/45° según la versión) — evita doblar el cable al conectar en espacios estrechos.
+- **Para qué sirve el ángulo:** en tomas de pared, equipos pegados al muro, gabinetes poco profundos o patch panels, la salida recta obliga a un radio de curvatura apretado; la salida a 45°/90° deja el cable salir paralelo a la superficie → **respeta el radio de curvatura** (fibra/cobre).
+- **Relación con MPTL:** el Z-PLUG es el conector de campo que se poncha en cable sólido para MPTL (jack en un extremo, plug en el otro); la variante con **PCB interno** es la que se mencionó en la sección MPTL. `[criterio]`
+- `[?]` Confirmar referencias exactas Siemon: hembra vs macho, grados (90°/45°) y categoría (Cat 6A blindado).
+
 ### Notas sueltas
 - 
 
@@ -1204,6 +1218,7 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Tierra día 2 (TIA-607):** SBB por piso → TBB (columna) → PBB en TER → TBC → electrodo de tierra; BBC = bonding del troncal.
 - **Instalación troncal (5-48/5-49):** igual a cable típico pero cuidando conectores; vías con espacio para agarre de tracción; longitud A→B + holgura mínima (exceso = problema de almacenaje).
 - **Trunks MPO (día 2):** longitud = ruta instalada completa A-1+A-2+A-3+X+B-3+B-2+B-1 + margen; medir antes de pedir (no se estira).
+- **Z-PLUG (día 2):** macho/hembra, salida recta, **45° y/o 90°**; Cat 6A blindado (CAT 6A 26-316), con lengüeta y boot rojo; ángulo respeta el radio de curvatura en espacios estrechos.
 - **Límites atenuación (8.32–8.34):** horizontal MM 100 % hilos a 850 **o** 1300 nm; backbone MM 850 **y** 1300, SM 1310 **y** 1550; OLTS, ≥1 dirección; enlace = cable + conectores + empalmes (ej. OM3 100 m: 0.35+1.50+0.60 = **2.45 dB**).
 - **Prueba de troncales MPO/MTP:** procedimiento de campo, test cord n.1/n.2, link under test con adaptadores female; resultado **por fibra**; protocolos paralelos/dúplex (40GBASE-SR, 100–800G).
 - **Conector metalizado (alta durabilidad):** cuerpo metálico en cordones de referencia Fluke (EF, OM3 50/125) — resiste ciclos de conectar/desconectar; los de campo son plásticos.
