@@ -1,6 +1,6 @@
 ---
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 source: "Mr. Jair — Telegram + flyer del curso"
 tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 ---
@@ -9,6 +9,10 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 
 > Nota viva del curso. Los apuntes se van agregando día a día.
 > Marcas: `[V]` visto/escuchado en clase · `[D]` dicho por el instructor · `[?]` por confirmar.
+
+**Índice**
+- [[#📝 Día 1 — Lunes 21/12]] · [[#📝 Día 2 — Martes 22/12]] · [[#📝 Día 3 — Miércoles 23/12]]
+- [[#🎯 Notas para el examen]] · [[#🌀 Notas de Ley de Murphy aplicadas al cableado y DC]] · [[#🗂️ Glosario rápido]]
 
 ## Introducción — ¿Qué tienen de diferente las redes de IA? `[V: diapositiva 1, día 1]`
 
@@ -34,7 +38,7 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 - **Contacto:** maria_herrera@siemon.com `[D: flyer]`
 - **Enfoque:** capacitación teórico-práctica — diseño, instalación y nuevas arquitecturas de conectividad para centros de datos `[D: flyer]`
 
-## Programa (5 temas del flyer)
+## Programa (6 temas del flyer)
 1. Sistemas de cableado estructurado y mejores prácticas de instalación
 2. Terminaciones de cobre y fibra óptica
 3. Estándares y arquitecturas de conectividad para Data Centers
@@ -50,10 +54,10 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 - El **cableado estructurado** (cableado fijo/horizontal) se valida como **enlace permanente**: se certifica sin los jumpers. `[V: clase día 1]`
   - **Enlace permanente** = cableado fijo (backbone + horizontal) hasta el patch panel / outlet, sin patch cords.
   - **Jumpers** (patch cords / latiguillos) = tramo flexible que se agrega al final; se miden aparte y forman el **canal** junto con el enlace permanente.
-  - Pendiente de ampliar: longitud máxima del enlace permanente vs. canal, y por qué se certifica sin jumpers.
+  - ✅ Resuelto en las diapositivas 28–29 (día 1): **enlace permanente 90 m**, **canal 100 m** (incluye jumpers), **jumpers ≤ 5 m combinados** (3.12).
 
 ### Terminaciones de cobre
-- 
+- *(Sin láminas propias en el día 1; el tema 2 del programa se desarrolla en el día 2: jack blindado Cat 6A, MPTL, Z-PLUG, limpieza y pruebas.)*
 
 ### Energía y refrigeración — KW máx. por bastidor (chips NVIDIA) `[V: diapositiva 6, día 1]`
 
@@ -581,7 +585,7 @@ Tipos de cable soportados por el Sistema de Cableado Siemon en **backbone**:
 - **3 tipos de materiales de aislamiento recinto a recinto (protección contra incendios)** `[V: dictado del instructor — falta precisar cuáles 3]` `[?]` → se anota: se pasan de un recinto a otro con sellos/aislamientos cortafuego; falta el nombre de los 3 materiales (candidatos típicos: espuma/masilla intumescente, almohadillas o cojines, collarines/cinta).
 - Fotos: peinado de cables en rack (izq.) y paso de bandejas por muro con **barrera cortafuego roja** en la penetración (der.).
 
-### Cableado Backbone — resumen de lo visto `[V: días 1]`
+### Cableado Backbone — resumen de lo visto `[V: día 1]`
 
 - **Medios reconocidos (Siemon):** par trenzado balanceado 100 Ω 4 pares; multipar UTP 100 Ω (solo voz); fibra MM **OM3/OM4/OM5**; fibra SM **OS1/OS2**.
 - **Empalmes (3.51):** en backbone el número se limita al que aguante el **presupuesto de atenuación del enlace** — fusión **0.04–0.08 dB** vs mecánico **0.1–0.2 dB** típicos.
@@ -738,17 +742,18 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 ## 📝 Día 2 — Martes 22/12
 
 ### Estándares y arquitecturas para Data Centers
-- 
+- Bloque del **día 2**: las láminas de esta sesión están abajo (ubicaciones, canalizaciones, tierras, polaridad, pruebas, transceptores, VSFF, Gaudi 3 y estándares ANSI/TIA-568.3-E-2022).
+- Normas citadas: **ANSI/TIA-568.3-E-2022** (fibra: componentes y polaridad) · **TIA-607** (tierras) · **TIA-568.2-D** (cobre/MPTL).
 
 ### Tecnologías de alta velocidad (Infiniband, RoCE, DAC, AEC, ACC, AOC)
 | Sigla | Qué es | Notas |
 |---|---|---|
-| INFINIBAND |  |  |
-| RoCE |  |  |
-| DAC |  |  |
-| AEC |  |  |
-| ACC |  |  |
-| AOC |  |  |
+| INFINIBAND | Red InfiniBand (IBTA): alto rendimiento, baja latencia, RDMA nativo; en IA el cableado de fibra es el mismo que Ethernet pero los DAC/AOC deben ser **IBTA** | `[V: día 1, introducción]` |
+| RoCE | **RDMA over Converged Ethernet**: RDMA sobre Ethernet convergente; descarga la CPU, latencia < 1 µs | `[V: día 1, láminas RoCE]` |
+| DAC | *Direct Attach Copper*: cable de cobre pasivo, corto (1.5 m en 200G/lane) | `[V: día 1]` |
+| AEC | *Active Electrical Cable*: cobre con electrónica activa (retime/amplificación), más largo que el DAC | `[dato de industria]` |
+| ACC | *Active Copper Cable*: cobre activo, típico 3 m en 200G/lane | `[V: día 1]` |
+| AOC | *Active Optical Cable*: fibra con transceptores integrados, alcances > 30 m | `[V: día 1]` |
 
 ### Ubicaciones húmedas y mojadas `[V: diapositiva, día 2]`
 
@@ -1286,7 +1291,7 @@ Dos métodos aceptados (TIA-607/NEC):
 - `[?]` Confirmar si el instructor pidió aplicar este cambio ya en los diseños del día 1 (Base-8 Type B en leaf-spine) — el método B no cambia.
 
 ### Notas sueltas
-- 
+- *(Sin notas sueltas pendientes; cada dictado quedó en su sección.)*
 
 ### ❓ Preguntas — Día 2
 > Se nutre con cada diapositiva agregada. Marcar con ✅ cuando se responda.
@@ -1297,16 +1302,16 @@ Dos métodos aceptados (TIA-607/NEC):
 ## 📝 Día 3 — Miércoles 23/12
 
 ### Arquitecturas de referencia para IA
-- 
+- *(Pendiente — se llena el miércoles 23/12)*
 
 ### Plug & Play, MPO/MTP
-- 
+- *(Pendiente — se llena el miércoles 23/12)*
 
 ### Pruebas y garantías Siemon
-- 
+- *(Pendiente — se llena el miércoles 23/12)*
 
 ### Cierre / examen / certificado
-- 
+- *(Pendiente — se llena el miércoles 23/12)*
 
 ### ❓ Preguntas — Día 3
 > Se nutre con cada diapositiva agregada. Marcar con ✅ cuando se responda.
