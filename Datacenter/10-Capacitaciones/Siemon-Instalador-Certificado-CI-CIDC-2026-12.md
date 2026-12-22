@@ -813,6 +813,8 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **Tierras (TIA-607):** cada rack con **rack bonding conductor** (cobre verde, ~6 AWG) a la barra (TGB/TMGB), nunca en cadena; **≤5 Ω** entre puntos del sistema; todo equipo y rack aterrizados.
 - **Transceptores:** SFP 1× (hasta 25G) · **SFP DD 2×** (50/100G) · QSFP 4× · **QSFP-DD 8×** en jaula QSFP (400/800G) · **OSFP 8×**, más grande y térmico (800G/1.6T 8×200G). La jaula del puerto manda.
 - **Fibre Channel:** Gen 3–9 (10GFC→256GFC), P = paralelo 8 fibras (6P 128G / 7P 256G); nomenclatura `800-SM-LC-S` = velocidad-medio-transceiver-distancia; Brocade X7 hasta 512 puertos 64G.
+- **RoCE:** RDMA sobre Ethernet convergente — mueve datos memoria-a-memoria con el NIC/controlador, sin copias TCP/IP; latencia < 1 µs; todas las velocidades de Ethernet.
+- **Canalizaciones (día 2):** fill ratio **≤ 50 %** del área; cielos falsos 75 mm sobre cielo falso / 150 mm apilamiento / 300 mm al techo; ubicaciones húmedas = losa a nivel, ducto enterrado → nada de riser/plenum/LSOH.
 
 ## 🗂️ Glosario rápido
 - **RCDD:** Registered Communications Distribution Designer
