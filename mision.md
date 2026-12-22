@@ -1,6 +1,6 @@
 ---
 created: 2026-05-25
-updated: 2026-11-10
+updated: 2026-12-22
 source: "Mr. Jair — iOS / Telegram"
 ---
 
@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `20 Dic 2026 — 20:15 (Planificación Semanal H.E.L.E.N.)`
+### Última actualización: `22 Dic 2026 — 01:00 (Rolloque Silencioso H.E.L.E.N.)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
@@ -19,17 +19,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Lunes 21/12
-> 🎯 Lunes 21/12 — Semana 9: arranque. Cierre de arrastres administrativos y datacenter.
-
-### 🧠 AM — ADMIN
-- [ ] 💰 Presupuesto — cerrar bolsillo del TV + registrar pizzas y moto
-- [ ] 🗂️ Notas Fabricato — los 5 pendientes de [[tarjetas-fabricato]] (con planos al frente)
-
----
-
-## 📅 MAÑANA — Martes 22/12
-
+## 🔥 HOY — Martes 22/12
 > Martes 22/12 — Meta Ads: nicho Fitness decisión final.
 
 ### 📢 META ADS
@@ -37,9 +27,21 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 📅 MIÉRCOLES 23/12
+## 📅 MAÑANA — Miércoles 23/12
 
+> Miércoles 23/12 — Arrastres de Lunes 21 + prioridad del día.
+
+### 🔁 ARRASTRES (Lun 21/12)
+- [>] 21/12 💰 Presupuesto — cerrar bolsillo del TV + registrar pizzas y moto
+- [>] 21/12 🗂️ Notas Fabricato — los 5 pendientes de [[tarjetas-fabricato]] (con planos al frente)
+
+### 📦 PRIORIDAD DEL DÍA
+- [ ] 🔬 Prototipo X — decidir sensor o pausar formal
 - [ ] 📱 SIM Card — gestión y comparación de operadores (prepago, cobertura, velocidad): evaluar Tigo, Claro, Movistar vs. alternativas y elegir la que más convenga
+
+---
+
+
 
 ---
 
@@ -227,7 +229,7 @@ _ (sin registros — arranca 9/12)_
 
 | Hábito | Frecuencia | Último registro |
 |--------|------------|-----------------|
-| 📚 Lectura diaria | Diario | 21/11 ✅ *([>] no hechas 23–30/11, 1–12/12, 13–18/12 — retoma 19/12)* |
+| 📚 Lectura diaria | Diario | 22/12 ✅ *([>] no hechas 23–30/11, 1–12/12, 13–18/12 — retoma 19/12)* |
 | 💊 Creatina 3-5g | Diario (noche) | ⏸️ pausada 8–25/11 *([>] no retomada 26–30/11, 1–12/12, 13–18/12 — retoma 19/12)* |
 | 🏋️ Gym | ✅ retomado | Sesión Lun 14/12 ✅ + Mar 15/12 ✅ + Mié 16/12 ⏳ + Jue 17/12 ⏳ + Vie 18/12 ⏳ + Sáb 19/12 ⏳ |
 | 🔬 Prototipo X | ⏸️ pausado | Pausado — prioridad DC |
