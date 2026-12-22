@@ -959,6 +959,17 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - Es el "circuito de tierra" de telecomunicaciones: **SBB → TBB → PBB → TBC → electrodo**; cada nivel es aditivo (estrella por piso, no daisy-chain).
 - Enlace con el día 1: **TIA-607**, TMGB/PBB, TGB/SBB, rack bonding conductor ~6 AWG, **≤ 5 Ω** entre puntos del sistema. `[V: día 1 — tierras]`
 
+### Canalizaciones metálicas — bonding y puesta a tierra `[V: diapositiva, día 2]`
+
+![[fotos/dia2-17-canalizaciones-metalicas-tierra.png]]
+
+- **6.6:** cada **Cuarto de Telecomunicaciones** deberá contener su **Barra de Puesta a Tierra de Telecomunicaciones (SBB)**.
+- **6.8:** **todas las canalizaciones dedicadas a telecomunicaciones** deberán estar **unidas a un SBB o PBB**.
+- **6.9:** **todas las secciones de la bandeja de cables** deben estar **unidas a un SBB o PBB** (puentes de continuidad entre tramos — perno/abrazadera de bonding).
+- Fotos: uniones de bandeja con **puente de cobre verde** entre secciones (izq.), **conector/abrazadera de bonding tipo perno partido** (centro), y **bandeja de malla/wire mesh con puentes de bonding** (der.).
+- **Por qué** `[V: dictado del instructor]`: la canalización metálica se aterriza para que, si **una fase entra en contacto** con la bandeja o tubería, la corriente tenga camino a tierra y **dispare el breaker** (protección) en vez de quedar la canalización energizada y matar a quien la toque o dañar el cableado.
+- `[criterio]` La continuidad no es opcional: cada tramo, curva y unión de bandeja cuenta (el puente entre secciones mantiene la conductividad); medir continuidad ≤ 5 Ω por el sistema y no confiar en que el tornillo de montaje hace contacto eléctrico.
+
 ### Notas sueltas
 - 
 
@@ -1005,6 +1016,7 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **RoCE:** RDMA sobre Ethernet convergente — mueve datos memoria-a-memoria con el NIC/controlador, sin copias TCP/IP; latencia < 1 µs; todas las velocidades de Ethernet.
 - **Canalizaciones (día 2):** fill ratio **≤ 50 %** del área; cielos falsos 75 mm sobre cielo falso / 150 mm apilamiento / 300 mm al techo; ubicaciones húmedas = losa a nivel, ducto enterrado → nada de riser/plenum/LSOH.
 - **Seguridad con fibra:** gafas con protección lateral, nunca mirar el extremo (salvo certeza de que no hay señal), trozos de fibra en contenedor seguro y marcado, no comer/beber/fumar en el área.
+- **Canalizaciones metálicas (6.6/6.8/6.9):** cada cuarto con SBB; toda canalización y cada sección de bandeja unida a SBB/PBB con puentes de bonding → si una fase toca la bandeja, dispara el breaker.
 - **Tierra día 2 (TIA-607):** SBB por piso → TBB (columna) → PBB en TER → TBC → electrodo de tierra; BBC = bonding del troncal.
 - **Instalación troncal (5-48/5-49):** igual a cable típico pero cuidando conectores; vías con espacio para agarre de tracción; longitud A→B + holgura mínima (exceso = problema de almacenaje).
 - **Trunks MPO (día 2):** longitud = ruta instalada completa A-1+A-2+A-3+X+B-3+B-2+B-1 + margen; medir antes de pedir (no se estira).
