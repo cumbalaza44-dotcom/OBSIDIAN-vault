@@ -852,6 +852,27 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **Qué debe hacer el instalador:** destrenzar lo mínimo (≤ 13 mm por par), respetar el código de color B (T568B) de la leyenda, asentar los hilos hasta el fondo de cada ranura, cerrar las alas en orden y verificar **continuidad del blindaje** y pruebas de categoría.
 - `[?]` Confirmar referencia exacta del jack (parece Siemon **Z-MAX** blindado 6A) si el instructor la nombró. `[criterio]`
 
+### Polaridad óptica y codificación de colores `[V: diapositiva, día 2]`
+
+![[fotos/dia2-10-polaridad-optica-codificacion-colores.png]]
+
+- **5-43:** las terminaciones de fibra se realizan usando **posicionamiento de par inverso** (*reverse pair positioning*): el par dúplex va en las posiciones **1 (Odd)** y **2 (Even)**; en un extremo el **Odd** queda arriba y en el otro **invertido** (Odd abajo) — así el **Tx de un lado llega al Rx del otro** (A↔B). No se cruzan hilos: se invierte la posición/llaveado del conector. `[V: dictado]`
+- El diagrama de abajo muestra el resultado: el hilo azul y el naranja **se "cruzan"** de vista, aunque cada uno sigue en su posición normativa en cada extremo.
+
+**Código de colores de fibra (TIA-598, 1–12)** `[D: norma]`
+
+| Hilo | Color | Hilo | Color |
+|---|---|---|---|
+| 1 | **Azul** (Blue) | 7 | **Rojo** (Red) |
+| 2 | **Naranja** (Orange) | 8 | **Negro** (Black) |
+| 3 | **Verde** (Green) | 9 | **Amarillo** (Yellow) |
+| 4 | **Café** (Brown) | 10 | **Violeta** (Violet) |
+| 5 | **Pizarra** (Slate) | 11 | **Rosa** (Rose) |
+| 6 | **Blanco** (White) | 12 | **Aqua** (Aqua) |
+
+- El ciclo se repite cada **12 hilos** (también por tubos en cables multifibra); en un dúplex el **1–2** (azul/naranja) es el par base: 1 = transmite (Tx), 2 = recibe (Rx). `[criterio]`
+- Relación con lo visto: los conectores **LC/SC dúplex** llevan el posicionador de polaridad (3.32, día 1); en **MPO** la polaridad se maneja con método A/B/C (cables Type A/B/C del día 1) — `[?]` confirmar si el instructor enlazó 5-43 con los métodos de MPO.
+
 ### Notas sueltas
 - 
 
@@ -898,6 +919,7 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **RoCE:** RDMA sobre Ethernet convergente — mueve datos memoria-a-memoria con el NIC/controlador, sin copias TCP/IP; latencia < 1 µs; todas las velocidades de Ethernet.
 - **Canalizaciones (día 2):** fill ratio **≤ 50 %** del área; cielos falsos 75 mm sobre cielo falso / 150 mm apilamiento / 300 mm al techo; ubicaciones húmedas = losa a nivel, ducto enterrado → nada de riser/plenum/LSOH.
 - **Seguridad con fibra:** gafas con protección lateral, nunca mirar el extremo (salvo certeza de que no hay señal), trozos de fibra en contenedor seguro y marcado, no comer/beber/fumar en el área.
+- **Polaridad óptica (5-43):** reverse pair positioning — Odd (1 azul) / Even (2 naranja); colores TIA-598: azul, naranja, verde, café, pizarra, blanco, rojo, negro, amarillo, violeta, rosa, aqua (ciclo de 12).
 - **Jack blindado Cat 6A (día 2):** cuerpo zamak con alas, bloque IDC de 8 posiciones, placa metálica central entre pares, drenaje del cable al cuerpo → continuidad a tierra.
 - **Radio de curvatura / tracción (5.27–5.28):** fibra horizontal 25 mm sin carga / 50 mm a 222 N; troncal 10×Ø / 20×Ø, tracción máx. ~2670 N (600 lbf).
 - **Pisos de concreto (5-16):** nunca cable directo sobre losa que pueda humedecerse (degradación por interacción térmica); bandeja/soporte elevado o cable interior/exterior.
