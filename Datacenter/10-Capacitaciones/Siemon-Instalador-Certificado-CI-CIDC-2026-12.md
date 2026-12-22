@@ -769,6 +769,7 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **BICSI 002:** 5 clases de disponibilidad **Class 0–4** (0 ruta única incompleta · 1 ruta única sin redundancia · 2 redundante N+1 · 3 concurrently maintainable · 4 fault tolerant); Class 1–4 ≈ Tier I–IV · y confiabilidad **F0–F4**.
 - **Tierras (TIA-607):** cada rack con **rack bonding conductor** (cobre verde, ~6 AWG) a la barra (TGB/TMGB), nunca en cadena; **≤5 Ω** entre puntos del sistema; todo equipo y rack aterrizados.
 - **Transceptores:** SFP 1× (hasta 25G) · **SFP DD 2×** (50/100G) · QSFP 4× · **QSFP-DD 8×** en jaula QSFP (400/800G) · **OSFP 8×**, más grande y térmico (800G/1.6T 8×200G). La jaula del puerto manda.
+- **Fibre Channel:** Gen 3–9 (10GFC→256GFC), P = paralelo 8 fibras (6P 128G / 7P 256G); nomenclatura `800-SM-LC-S` = velocidad-medio-transceiver-distancia; Brocade X7 hasta 512 puertos 64G.
 
 ## 🗂️ Glosario rápido
 - **RCDD:** Registered Communications Distribution Designer
