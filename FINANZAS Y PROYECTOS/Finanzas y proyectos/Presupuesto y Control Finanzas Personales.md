@@ -1,6 +1,6 @@
 ---
 created: 2026-11-26
-updated: 2026-12-21
+updated: 2026-12-22
 type: proyecto
 proyecto: finanzas
 estado: activo
@@ -10,7 +10,7 @@ tags: [finanzas, presupuesto, bolsillos]
 # 💰 Presupuesto y Control — Finanzas Personales
 
 > [!abstract] En una línea
-> Ciclo **25 Nov – 25 Dic** · Ingresos **$4.690.000** · Gastado **$4.203.600 (127%)** · Saldo teórico **$486.400** · ⚠️ diferencia por cuadrar **$493.600**
+> Ciclo **25 Nov – 25 Dic** · Ingresos **$4.690.000** · Gastado **$4.213.600 (128%)** · Saldo teórico **$476.400** · ⚠️ diferencia por cuadrar **$503.600**
 
 **Índice**
 - [[#📊 Estado del ciclo]]
@@ -29,25 +29,25 @@ tags: [finanzas, presupuesto, bolsillos]
 
 ## 📊 Estado del ciclo
 
-**20/12 · ciclo 25 Nov – 25 Dic (faltan 5 días)**
+**22/12 · ciclo 25 Nov – 25 Dic (faltan 3 días)**
 
 | Concepto | Valor |
 |---|---:|
 | Ingresos del ciclo | $4.690.000 |
-| Gastado | $4.203.600 |
-| % del presupuesto base | 127% 🔴 |
-| Saldo teórico | $486.400 |
+| Gastado | $4.213.600 |
+| % del presupuesto base | 128% 🔴 |
+| Saldo teórico | $476.400 |
 | Saldo reportado (20/12) | $980.000 |
-| Diferencia por explicar | $493.600 ⚠️ |
+| Diferencia por explicar | $503.600 ⚠️ |
 
 - **Ingresos:** salario base $3.300.000 + prima laboral $1.390.000 (11/12).
-- **Sobregiros:** brutos $1.045.600 (Variables $997.100 + Servicios $48.500) − $142.000 sin usar (gym $50.000 · móvil $3.000 · hetzner $39.000 · formación $50.000) = **faltante neto $903.600**, cubierto por la prima y el saldo.
-- **🔴 Bolsillos pasados:** Variables $1.197.100 / $200.000 (599%) · Servicios $178.500 / $130.000 (137%).
-- **Por confirmar:** Hetzner ($50.000 dicho vs $39.000 libro) · saldo reportado $980.000 vs $486.400 del libro.
+- **Sobregiros:** brutos $1.055.600 (Variables $1.007.100 + Servicios $48.500) − $142.000 sin usar (gym $50.000 · móvil $3.000 · hetzner $39.000 · formación $50.000) = **faltante neto $913.600**, cubierto por la prima y el saldo.
+- **🔴 Bolsillos pasados:** Variables $1.207.100 / $200.000 (604%) · Servicios $178.500 / $130.000 (137%).
+- **Por confirmar:** Hetzner ($50.000 dicho vs $39.000 libro) · saldo reportado $980.000 vs $476.400 del libro.
 
 > [!warning] Cuadre pendiente (20/12)
-> Mr. Jair reporta **$980.000** ($830.000 en cuenta + $150.000 en bolsillos: 50 gym · 50 formación · 50 hetzner). El libro da **$486.400** → diferencia **$493.600**.
-> **Cómo cerrarlo:** verificar el saldo real de la cuenta en el banco. Si es ≈$344.000, el libro cuadra; si es $830.000, los $476.000 del casco no salieron de la plata real → revertir el ajuste del casco.
+> Mr. Jair reporta **$980.000** ($830.000 en cuenta + $150.000 en bolsillos: 50 gym · 50 formación · 50 hetzner). El libro da **$476.400** → diferencia **$503.600**.
+> **Cómo cerrarlo:** verificar el saldo real de la cuenta en el banco. Si es ≈$334.400, el libro cuadra; si es $830.000, los $476.000 del casco no salieron de la plata real → revertir el ajuste del casco.
 
 > [!note] Nota única
 > Mr. Jair reporta gasto → se anota el mismo día en [[#📒 Movimientos]]. Corte **25–25**. Todo peso y activo se orienta a las metas.
@@ -95,22 +95,22 @@ Semáforo: 🟢 <90% · 🟡 90–100% · 🔴 >100%
 |---|---:|---:|---:|---:|:--:|
 | Semillas | $660.000 | $660.000 | $0 | 100% | 🟡 |
 | Colchón (aporte) | $400.000 | $400.000 | $0 | 100% | 🟡 |
-| Variables | $200.000 | $1.197.100 | −$997.100 | 599% | 🔴 |
+| Variables | $200.000 | $1.207.100 | −$1.007.100 | 604% | 🔴 |
 | Buffer hogar | $65.000 | $65.000 | $0 | 100% | 🟡 |
 | Formación | $50.000 | $0 | $50.000 | 0% | 🟢 |
-| **Subtotal crecimiento** | **$1.375.000** | **$2.322.100** | **−$947.100** | **169%** | 🔴 |
+| **Subtotal crecimiento** | **$1.375.000** | **$2.332.100** | **−$957.100** | **170%** | 🔴 |
 
 ### Total del ciclo
 
 | Tope | Gastado | Diferencia | % |
 |---:|---:|---:|---:|
-| **$3.300.000** | **$4.203.600** | **−$903.600** | **127% 🔴** |
+| **$3.300.000** | **$4.213.600** | **−$913.600** | **128% 🔴** |
 
 > [!warning] Casco — ajuste 20/12
 > Los saldos que quedaban en Semillas ($345.000), Colchón ($85.000) y Buffer hogar ($46.000) se consumieron en el casco: **$1.106.000** en total ($630.000 + $476.000). Nada queda en esos bolsillos.
 
 > [!info] La prima
-> La prima ($1.390.000) cubre el faltante de −$903.600 y deja **$486.400** de saldo teórico (dictado: $980.000 · diferencia $493.600).
+> La prima ($1.390.000) cubre el faltante de −$913.600 y deja **$476.400** de saldo teórico (dictado: $980.000 · diferencia $503.600).
 
 ---
 
@@ -142,7 +142,7 @@ Semáforo: 🟢 <90% · 🟡 90–100% · 🔴 >100%
 | 30/11 | Comida calle | Variables | $9.000 |
 | 30/11 | Comida calle | Variables | $7.900 |
 
-### Dic 1–20
+### Dic 1–22
 
 | Fecha | Concepto | Categoría | Monto |
 |---|---|---|---:|
@@ -185,8 +185,9 @@ Semáforo: 🟢 <90% · 🟡 90–100% · 🔴 >100%
 | 20/12 | Conectividad / redes | Telefonía móvil | $12.000 |
 | 20/12 | Pago de servicios | Servicios | $110.000 |
 | 20/12 | Barbería | Barbería | $25.000 |
+| 22/12 | Parqueadero (exámenes médicos) | Variables | $10.000 |
 
-**Total del ciclo: $4.203.600** · Nov 25–30: $1.061.400 · Dic 1–20: $3.142.200
+**Total del ciclo: $4.213.600** · Nov 25–30: $1.061.400 · Dic 1–22: $3.152.200
 
 > [!note] Confirmado por Mr. Jair (20/12)
 > - Internet hogar $60.000 (10/12) · conectividad $12.000 → Telefonía móvil · barbería 2 × $25.000 = $50.000 · extensión + broca $19.000 → Buffer hogar (mejoras del hogar) · Semillas y Colchón se usaron para el casco y quedaron vacíos.
@@ -202,14 +203,14 @@ Semáforo: 🟢 <90% · 🟡 90–100% · 🔴 >100%
 
 ### La foto
 
-- Gasto **$4.203.600** contra ingreso base **$3.300.000** = **127%**. El ciclo solo cerró en positivo por la **prima ($1.390.000)**. Sin prima, el déficit era **−$903.600**: más de lo que había en cuenta. **La prima tapó la hemorragia, no la curó.**
-- **Variables: $1.197.100 contra un tope de $200.000 = 599%.** Es el desfase central. Desglose: **comida fuera $476.900 (40%)** · **moto $324.000 (27%)** · casa/salud/otros $216.200 (18%) · préstamo a Don Iván $180.000 (15%, debe retornar).
+- Gasto **$4.213.600** contra ingreso base **$3.300.000** = **128%**. El ciclo solo cerró en positivo por la **prima ($1.390.000)**. Sin prima, el déficit era **−$913.600**: más de lo que había en cuenta. **La prima tapó la hemorragia, no la curó.**
+- **Variables: $1.207.100 contra un tope de $200.000 = 604%.** Es el desfase central. Desglose: **comida fuera $476.900 (40%)** · **moto $324.000 (27%)** · casa/salud/otros $216.200 (18%) · préstamo a Don Iván $180.000 (15%, debe retornar).
 - **Servicios 137%** ($178.500 / $130.000): solo internet ($60.000) + pago de servicios ($110.000) ya suman $170.000 → **el tope nace mal calibrado**, no es un exceso de consumo.
 - **Fijos al 98%**: la estructura se come casi todo el ingreso (Arriendo 100%, Alimentación 100%, Deuda 100%, Barbería 100%, Combustible 100%, Móvil 91%).
 - **Semillas $660.000 y Colchón $400.000: consumidos al 100% en el casco** (junto con el Buffer): el capital de crecimiento terminó subsidiando la vida diaria. Se rompió la regla "Semillas no se toca".
 - **Casco = $1.106.000 efectivos:** los $630.000 anotados + $476.000 de saldos restantes de Semillas, Colchón y Buffer que también se tomaron para reponerlo. Nada queda allí.
 - **Fuga de Hetzner:** hay $50.000 en el bolsillo y el libro dice $39.000 → ~$11.000 sin explicar = registro incompleto.
-- **Diferencia $493.600** vs tu saldo reportado ($980.000): el libro da $486.400. Se atribuye a impuestos chicos y a que el saldo reportado puede venir neto del casco — a confirmar.
+- **Diferencia $503.600** vs tu saldo reportado ($980.000): el libro da $476.400. Se atribuye a impuestos chicos y a que el saldo reportado puede venir neto del casco — a confirmar.
 
 ### Riesgos, por orden de impacto
 
@@ -237,7 +238,7 @@ $300.000.000 = **$25.000.000/mes**. Con ingreso base de $3.300.000 y gasto ~$4.2
 
 ### Conclusión
 
-El ciclo 25 Nov–25 Dic fue un mes de **gasto pagado con la prima**: 127% del presupuesto base, con el exceso cubierto por el ingreso extraordinario. Lo bueno: la cuenta ya está escrita, auditable y al día — el dato existe. Lo malo: el patrón sigue siendo "gastar lo que entra". La vara para el ciclo que arranca el 25: el ingreso ordinario cubre fijos + colchón + semillas, y todo ingreso extra va a capital. Tres palancas mueven la aguja: **(1) tope real a la comida fuera, (2) topes recalibrados a la realidad, (3) Semillas se aparta el día 25 y no se toca.** Sin esas tres, el presupuesto es un registro de lo que pasó, no un instrumento de control.
+El ciclo 25 Nov–25 Dic fue un mes de **gasto pagado con la prima**: 128% del presupuesto base, con el exceso cubierto por el ingreso extraordinario. Lo bueno: la cuenta ya está escrita, auditable y al día — el dato existe. Lo malo: el patrón sigue siendo "gastar lo que entra". La vara para el ciclo que arranca el 25: el ingreso ordinario cubre fijos + colchón + semillas, y todo ingreso extra va a capital. Tres palancas mueven la aguja: **(1) tope real a la comida fuera, (2) topes recalibrados a la realidad, (3) Semillas se aparta el día 25 y no se toca.** Sin esas tres, el presupuesto es un registro de lo que pasó, no un instrumento de control.
 
 ---
 
@@ -305,7 +306,8 @@ El ciclo 25 Nov–25 Dic fue un mes de **gasto pagado con la prima**: 127% del p
 
 ## 📚 Historial de cruces
 
-- **20/12:** ingreso total $4.690.000 − gasto $4.203.600 = **$486.400** vs dictado $980.000 ($830.000 cuenta + $150.000 bolsillos) → faltan $493.600 por identificar
+- **22/12:** ingreso total $4.690.000 − gasto $4.213.600 = **$476.400** vs dictado $980.000 ($830.000 cuenta + $150.000 bolsillos) → faltan $503.600 por identificar
+- **20/12:** ingreso total $4.690.000 − gasto $4.203.600 = **$486.400** vs dictado $980.000 → faltaban $493.600 por identificar
 - **06/12:** saldo real en cuenta $1.707.000 verificado · gasto registrado $1.603.400 · diferencia +$10.400 (0,6%) ✅
 - **30/11:** en cuenta $2.256.500 (verificado) — **dato previo, no vigente**
 
@@ -313,7 +315,7 @@ El ciclo 25 Nov–25 Dic fue un mes de **gasto pagado con la prima**: 127% del p
 
 ## ⏭️ Pendientes
 
-- [ ] **Verificar saldo real de la cuenta (banco):** libro $486.400 → $344.400 en cuenta + $142.000 en bolsillos · reporte de Mr. Jair: $830.000 en cuenta + $150.000 en bolsillos. Si el banco dice ≈$344.000 cuadra; si dice $830.000 hay $485.600 sin explicar
+- [ ] **Verificar saldo real de la cuenta (banco):** libro $476.400 → $334.400 en cuenta + $142.000 en bolsillos · reporte de Mr. Jair: $830.000 en cuenta + $150.000 en bolsillos. Si el banco dice ≈$334.400 cuadra; si dice $830.000 hay $503.600 sin explicar
 - [ ] Hetzner: hay $50.000 en el bolsillo vs $39.000 del libro → fuga de ~$11.000 sin identificar; revisar movimientos
 - [ ] Confirmar cuotas restantes de la deuda + tasa
 - [ ] Abrir contador de avance de las metas: 300M acumulado · Cámara
