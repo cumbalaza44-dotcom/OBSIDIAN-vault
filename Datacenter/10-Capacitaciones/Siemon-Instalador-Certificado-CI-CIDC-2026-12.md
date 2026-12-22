@@ -692,6 +692,27 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
   - Lectura: con SFP-DD (dual density) el switch suma 64G adicionales por puerto físico, alineado con la densidad del día 1 (SFP DD 2 carriles).
 - Fotos: chasis de director de alta capacidad y switches 1U/2U.
 
+### Introducción a RoCE (RDMA over Converged Ethernet) `[V: diapositiva, día 1]`
+
+![[fotos/dia1-40-roce-introduccion.png]]
+
+- **RDMA a través de Ethernet convergente**.
+- Mejora rendimiento y eficiencia de las aplicaciones mediante la **descarga del movimiento de datos** y **mayor disponibilidad de recursos de CPU** para la aplicación.
+- Se beneficia de las capacidades de **RDMA** sin abandonar el **sistema de gestión de red y transporte de Ethernet**.
+- Módulo 3: Data Center Applications & Technologies (`www.siemon.com/CDCI`).
+
+### ¿Cómo funciona el RoCE? `[V: diapositiva, día 1]`
+
+![[fotos/dia1-41-como-funciona-roce.png]]
+
+- **RDMA** (Remote Direct Memory Access) = acceso directo a memoria remota: mueve datos entre servidores con **poca participación de la CPU**.
+  - Datos tradicionales: **TCP/IP**, muchas copias y sobrecarga significativa de CPU.
+  - RDMA: **lectura o escritura directa en la memoria de una aplicación** con un **controlador especializado**.
+  - La descarga de hardware mueve los datos **más rápido y con sobrecarga mucho menor** → la CPU trabaja en otras aplicaciones.
+- **Disponible a todas las velocidades de Ethernet**.
+- Latencia servidor-a-servidor de **menos de microsegundos** → reduce los tiempos de espera.
+- Diagrama (lectura): *tradicional* = Application → Buffer → Sockets → Buffer → Transport Protocol Driver → NIC driver → NIC (varios saltos/copias); *RoCE* = Application → Buffer → **RoCE NIC Driver → RoCE NIC** (camino directo, initiator ↔ target).
+
 ### Notas sueltas
 - **Fibra externa en zona interna: máximo 15 m** `[? dato dictado en clase — falta contexto: ¿aplica a AOC/DAC activos, jumpers o fibra troncal dentro del cuarto?]`
   - Texto literal del apunte: "tengo datos de fibra externa máximo 15 mts en zona interna". Por ampliar con el instructor.
@@ -728,6 +749,26 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 | AEC |  |  |
 | ACC |  |  |
 | AOC |  |  |
+
+### Ubicaciones húmedas y mojadas `[V: diapositiva, día 2]`
+
+![[fotos/dia2-01-ubicaciones-humedas-mojadas.png]]
+
+- **5-16:** todos los cables deben ser **adecuados para el entorno** en el que están instalados.
+- Los cables **LSOH, Riser y plenum NO son adecuados para ubicaciones húmedas**, y también pueden verse afectados si se colocan **directamente sobre pisos de concreto sin tratar**.
+- Los diseños de edificio **"losa a nivel"** con ducterías **bajo tierra** o en losas de concreto vertidas **en contacto directo con el suelo** se consideran **lugares húmedos**.
+- **5-20:** el cable de fibra de **tubo apretado (tight buffer) interior/exterior** puede instalarse en **conductos exteriores** con humedad o agua temporal, siempre que cumpla los requisitos de clasificación **interior**.
+- Lectura: se acabó la idea de "riser/plenum sirve para todo" — agua o losa en contacto con suelo exige cable calificado para húmedo (interior/exterior).
+
+### Canalización en cielos falsos `[V: diapositiva, día 2]`
+
+![[fotos/dia2-02-canalizacion-cielos-falsos.png]]
+
+- **Fill ratio máximo 50 %**: el área ocupada por los cables no debe superar la mitad del área de la canalización. `[V: dictado del instructor]`
+- **75 mm de espacio libre** entre la bandeja/canalización y el **cielo falso suspendido** (clearence above suspended ceiling).
+- **150 mm de altura de apilamiento** máximo (stacking high) de la bandeja.
+- **300 mm de espacio libre** de la parte superior al **techo estructural** (ceiling).
+- Lectura: 50 % de área + holguras de 75/150/300 mm → ventilación, expansión y acceso para mantenimiento.
 
 ### Notas sueltas
 - 
