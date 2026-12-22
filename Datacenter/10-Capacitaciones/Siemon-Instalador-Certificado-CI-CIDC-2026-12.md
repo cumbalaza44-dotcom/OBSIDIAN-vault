@@ -837,6 +837,21 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - Se recomienda que las **distancias de servicio no sean inferiores a 1,2 m (4 pies)** donde se requiera acceso de personas y equipos. `[V: dictado]`
 - Diagrama: planta con 3 filas de gabinetes y pasillos de acceso; cotas en pies — **10.80** (ancho de pasillo/espacio libre), **32.40** de ancho total y **14.03** de frente a respaldo; cuadrícula = 1 ft por celda. `[cálculo: 10.80 ft = 3.29 m; 14.03 ft = 4.28 m]`
 
+### Jack modular blindado Cat 6A de campo — cómo es por dentro `[V: muestra en mano, día 2]`
+
+![[fotos/dia2-07-jack-blindado-abierto.png]]
+
+![[fotos/dia2-08-jack-blindado-rj45-cable.png]]
+
+![[fotos/dia2-09-jack-blindado-interior-idc.png]]
+
+- **Conjunto blindado de campo (field-terminable):** cuerpo en **zamak niquelado** con alas articuladas que abren/cierran el jack; se monta sin herramienta de impacto.
+- **Foto 1 — abierto:** alas con bisagras y el bloque interior a la vista; el cordón flexible sostiene la posición de trabajo.
+- **Foto 2 — cerrado (cara RJ45):** clip de retención y entrada del cable **azul S/FTP Cat 6A**; el **hilo de drenaje del blindaje** se conecta al cuerpo metálico → continuidad del blindaje a tierra (enlace con el tema de tierras, TIA-607).
+- **Foto 3 — interior del bloque IDC:** pieza blanca con **8 posiciones IDC** (2 filas de 4), guía de pares con flechas, y una **placa metálica central** que separa los pares (apantallamiento par-a-par, reduce NEXT/diáfonia); a un costado la palanca de cierre y al otro la cuna de alivio de tensión.
+- **Qué debe hacer el instalador:** destrenzar lo mínimo (≤ 13 mm por par), respetar el código de color B (T568B) de la leyenda, asentar los hilos hasta el fondo de cada ranura, cerrar las alas en orden y verificar **continuidad del blindaje** y pruebas de categoría.
+- `[?]` Confirmar referencia exacta del jack (parece Siemon **Z-MAX** blindado 6A) si el instructor la nombró. `[criterio]`
+
 ### Notas sueltas
 - 
 
@@ -883,6 +898,7 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **RoCE:** RDMA sobre Ethernet convergente — mueve datos memoria-a-memoria con el NIC/controlador, sin copias TCP/IP; latencia < 1 µs; todas las velocidades de Ethernet.
 - **Canalizaciones (día 2):** fill ratio **≤ 50 %** del área; cielos falsos 75 mm sobre cielo falso / 150 mm apilamiento / 300 mm al techo; ubicaciones húmedas = losa a nivel, ducto enterrado → nada de riser/plenum/LSOH.
 - **Seguridad con fibra:** gafas con protección lateral, nunca mirar el extremo (salvo certeza de que no hay señal), trozos de fibra en contenedor seguro y marcado, no comer/beber/fumar en el área.
+- **Jack blindado Cat 6A (día 2):** cuerpo zamak con alas, bloque IDC de 8 posiciones, placa metálica central entre pares, drenaje del cable al cuerpo → continuidad a tierra.
 - **Radio de curvatura / tracción (5.27–5.28):** fibra horizontal 25 mm sin carga / 50 mm a 222 N; troncal 10×Ø / 20×Ø, tracción máx. ~2670 N (600 lbf).
 - **Pisos de concreto (5-16):** nunca cable directo sobre losa que pueda humedecerse (degradación por interacción térmica); bandeja/soporte elevado o cable interior/exterior.
 - **Requisitos de autorización (5-4):** bastidores/gabinetes con los espacios libres que exijan códigos; distancia de servicio **≥ 1,2 m (4 ft)** para acceso de personas y equipos.
