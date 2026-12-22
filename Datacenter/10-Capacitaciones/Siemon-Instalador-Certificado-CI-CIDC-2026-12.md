@@ -1115,6 +1115,21 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Uso:** son el **cordón de referencia (TRC)** del certificador para pruebas **monomodo/multimodo optimizadas** (Encircled Flux para MM), no cableado del cliente; los cordones "desechables" de campo son los de plástico.
 - `[?]` Confirmar si el instructor los presentó como "conector metalizado para alta durabilidad" en el bloque de pruebas (día 2/3) y la norma de referencia (IEC 61300 durability: cientos de ciclos de acoplamiento).
 
+### Prueba de troncales MPO/MTP `[V: diapositiva, día 2]`
+
+![[fotos/dia2-30-prueba-troncales-mpo-mtp.png]]
+
+- **Texto de la lámina:** el manual describe procedimientos de **prueba de campo** para los enlaces de fibra en arreglos, incluidos los conectores **MPO / MTP**. Este tipo de conectividad se adopta cada vez más en el **centro de datos**, con el fin de implementar **troncales de fibra multifibra** entre gabinetes, troncales capaces de admitir protocolos ópticos **paralelos y dúplex de alta velocidad** (ej.: **40GBASE-SR, 100 a 800G**).
+- **Esquema de la prueba:**
+  - **Test cord n.1** y **Test cord n.2** (cordones de prueba) desde cada **tester/certificador** al enlace.
+  - **Link under test** = el troncal (cable MPO/MTP); en cada extremo se muestra el adaptador **"Female"** (férula hembra del acoplamiento) del que conecta el test cord.
+  - Dos equipos midiendo **pérdida de inserción por hilo** (y longitud/retardo) — resultado **por fibra**, no un único valor.
+- **Qué implica en campo** `[criterio]`:
+  - Un troncal MPO de 12/16/24 fibras se certifica **hilo por hilo**: bajar el reporte completo de las N fibras y marcar las que queden fuera de presupuesto (no rechazar por promedio).
+  - Usar **cordones de prueba MPO con polaridad y tipo de conector correctos** (macho/hembra, Type A/B) y **herramientas de limpieza MPO** (5-46, 8.24) antes de cada medición.
+  - El presupuesto de atenuación del día 1 (2 dB de canal, 16) manda sobre el criterio de aceptación; la lámina del 16 muestra máximo 4 interfaces = 2 pares acoplados.
+- `[?]` Confirmar si el instructor nombró el estándar de prueba (IEC 61280-4-1/4-2, TIA-526-14/7) y el máximo de pérdida por conector del lado MPO.
+
 ### Notas sueltas
 - 
 
@@ -1169,6 +1184,7 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Tierra día 2 (TIA-607):** SBB por piso → TBB (columna) → PBB en TER → TBC → electrodo de tierra; BBC = bonding del troncal.
 - **Instalación troncal (5-48/5-49):** igual a cable típico pero cuidando conectores; vías con espacio para agarre de tracción; longitud A→B + holgura mínima (exceso = problema de almacenaje).
 - **Trunks MPO (día 2):** longitud = ruta instalada completa A-1+A-2+A-3+X+B-3+B-2+B-1 + margen; medir antes de pedir (no se estira).
+- **Prueba de troncales MPO/MTP:** procedimiento de campo, test cord n.1/n.2, link under test con adaptadores female; resultado **por fibra**; protocolos paralelos/dúplex (40GBASE-SR, 100–800G).
 - **Conector metalizado (alta durabilidad):** cuerpo metálico en cordones de referencia Fluke (EF, OM3 50/125) — resiste ciclos de conectar/desconectar; los de campo son plásticos.
 - **Limpieza fibra (8.24/8.25):** en seco con bastoncillos antiestáticos (LC/SC/MPO/MTP); muy sucio → solvente húmedo y **siempre terminar en seco**; limpio antes de probar o usar.
 - **Limpieza (5-44/5-45):** tapas en puertos no usados y en extremos terminados; limpiar conector **y** adaptador antes de conectar (one-click / alcohol isopropílico 99 % + paño sin pelusa); inspeccionar con scope.
