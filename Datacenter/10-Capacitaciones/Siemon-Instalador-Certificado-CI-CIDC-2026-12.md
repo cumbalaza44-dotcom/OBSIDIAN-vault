@@ -999,6 +999,26 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Regla:** cada equipo del rack debe tener su **individual equipment grounding terminal** enlazado al **RBB/RBC** del rack → y ese al **SBB/PBB**; nunca en cadena entre equipos.
 - `[ ]` **PENDIENTE (Jair):** confirmar cómo están realmente puestas las tierras en el **DC de hardware** (TBB/PBB/SBB, barra del rack, conductor del equipo, continuidad ≤ 5 Ω).
 
+### MPTL — Modular Plug Terminated Link (y su diferencia con el patch cord de cobre) `[V: clase, día 2]` `[D: TIA-568.2-D]`
+
+**Qué es:** enlace permanente **terminado con jack en un extremo y conector modular (plug) en el otro**. Sustituye el par "panel + outlet + cordón" por un **conector de campo directo al dispositivo** (cámara IP, AP Wi-Fi, luminaria PoE, sensor).
+
+| | **Enlace permanente (jack–jack)** | **MPTL (jack–plug)** | **Patch cord / cordón** |
+|---|---|---|---|
+| Extremos | Jack – jack | Jack – **plug RJ45 de campo** | Plug – plug (flexible) |
+| Cable | Sólido, fijo | Sólido, fijo | Estrandado, flexible |
+| Largo máx. | **90 m** | **90 m** (es un permanent link) | **≤ 5 m** combinados (3.12) |
+| Canal | 100 m incl. cordones | 100 m incluido el cordón del extremo activo | — |
+| Dónde termina | En el outlet/TO | **Directo en el equipo** | Entre panel y switch, o equipo |
+| Certificación | Permanent link | Permanent link **con adaptador plug (margen MPTL)** | Patch cord test |
+
+**Puntos clave:**
+- **MPTL = permanent link** según **TIA-568.2-D** (y en ISO/IEC 11801 con configuración equivalente): se prueba con el mismo límite de 90 m, pero **con la configuración de prueba de plug** (no confundir con probar un canal).
+- **Ventaja:** elimina 2 puntos de conexión (outlet + cordón) en sitios de difícil acceso o fijos (CCTV, AP, IoT, LED) → menos conectores donde fallar, menos costo y menos espacio.
+- **Riesgo / diferencia con el patch cord:** un plug de campo mal crimpado en cable sólido es el punto débil (peor NEXT/RL que un jack); exige conector **certificado para cable sólido** (no el RJ45 de cordón) y herramienta de campo adecuada.
+- El **patch cord** de cobre es el cordón flexible de **≤ 5 m** que va del panel al switch o del outlet al equipo (3.12, día 1) — no una alternativa a MPTL, sino el otro extremo del enlace.
+- `[criterio]` Para MPTL en sitio húmedo/exterior usar el conector de campo adecuado y la protección IP del dispositivo; `[?]` confirmar si el instructor mostró el adaptador/estándar de prueba MPTL en el día 2.
+
 ### Notas sueltas
 - 
 
@@ -1045,6 +1065,7 @@ Dos métodos aceptados (TIA-607/NEC):
 - **RoCE:** RDMA sobre Ethernet convergente — mueve datos memoria-a-memoria con el NIC/controlador, sin copias TCP/IP; latencia < 1 µs; todas las velocidades de Ethernet.
 - **Canalizaciones (día 2):** fill ratio **≤ 50 %** del área; cielos falsos 75 mm sobre cielo falso / 150 mm apilamiento / 300 mm al techo; ubicaciones húmedas = losa a nivel, ducto enterrado → nada de riser/plenum/LSOH.
 - **Seguridad con fibra:** gafas con protección lateral, nunca mirar el extremo (salvo certeza de que no hay señal), trozos de fibra en contenedor seguro y marcado, no comer/beber/fumar en el área.
+- **MPTL (TIA-568.2-D):** permanent link jack–plug, máx. **90 m**, directo al dispositivo (CCTV/AP/IoT); patch cord = cordón flexible ≤ 5 m; se prueba con adaptador de plug.
 - **Bonding de racks (Ej. A/B/C):** RBC directo o RBB (arriba/vertical) → cada equipo a su terminal de bonding → PBB/SBB; TBC con clamp irreversible; `[ ]` confirmar tierras reales del DC de hardware.
 - **Uniones de tierra (día 2):** soldadura exotérmica (fundición, permanente, enterrado/crítico) vs crimpado mecánico (a presión, tipo C, UL 467, torque calibrado, cuartos).
 - **Canalizaciones metálicas (6.6/6.8/6.9):** cada cuarto con SBB; toda canalización y cada sección de bandeja unida a SBB/PBB con puentes de bonding → si una fase toca la bandeja, dispara el breaker.
