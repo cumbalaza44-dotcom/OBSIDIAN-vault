@@ -1191,6 +1191,38 @@ Dos métodos aceptados (TIA-607/NEC):
 - Foto: troncal **MTO/MPO-16** (conector verde con cuerpo magenta/rojo) que se divide en **2 × MTP-8** y luego jumpers LC dúplex (aqua MM y amarillo SM).
 - Relación con el día 1: el día 1 vimos **Base-8 Type B** (128F trunk) para leaf-spine; **Base-16** (MTP-16) es la generación para 400/800G junto con MMC16 de alta densidad (diapositiva 18). `[criterio]`
 
+### MTP®16 Jumpers `[V: diapositiva, día 2]`
+
+![[fotos/dia2-38-mtp16-jumpers.png]]
+
+- Utiliza el conector **MTP16/APC** con la **guía de desplazamiento** (conector aqua, cuerpo deslizante).
+- Se utiliza en aplicaciones **400 y 800G, 16F**.
+- Disponible en **OS2 y OM4**:
+  - **OM4** disponible en estándar y **ultra baja pérdida (ULL)**.
+  - OM4 disponible con cable **Aqua** o **Erika Violet**.
+  - **OS2** disponible en pérdida estándar con **cable amarillo**.
+- (La lámina tiene un "l." suelto al final — sin contenido.)
+
+### MTP®16 Cordones de conversión `[V: diapositiva, día 2]`
+
+![[fotos/dia2-39-mtp16-cordones-conversion.png]]
+
+- **Unidad de 1 × MTP-16 a 2 × MTP-8** (cordón de conversión/breakout).
+- Los cordones de conversión se fabrican **bajo pedido** debido a las opciones de longitud:
+  - Se puede especificar la **longitud total** y la **longitud de las fibras terminales** al conector.
+- Disponible en **OS2 y OM4** (OM4 estándar y ULL, Aqua o Erika Violet; OS2 estándar con cable amarillo).
+- **Chaquetas Plenum y LS0H** disponibles.
+- **Férulas APC** disponibles tanto para OS2 como para OM4; **férulas PC** disponibles para los extremos **Base-8 OM4**.
+- Foto: jumper MTP-16 a 2× MTP-8 en cable amarillo (SM) con férulas APC verdes.
+
+#### Aplicación #2 — del 800G-DR8 a 2× 400G-DR4
+
+![[fotos/dia2-40-mtp16-conversion-application-2.png]]
+
+- Ruta: **MTP-16** (transceptor **800G-DR8**) → **cordón de conversión 1×MTP-16 a 2×MTP-8** → **Base-8** (dos ramas con jumpers verde/aqua) → **2 × 400G-DR4** (conectores MTP-8).
+- **Lectura:** un puerto **800G-DR8** (8 hilos paralelos en MTP-16) se parte en **dos enlaces 400G-DR4** (4 hilos cada uno, MTP-8) usando el troncal **Base-8 existente** — así el cliente reutiliza su red Base-8 sin recablear todo.
+- `[criterio]` Este es el "1 × Base-16 a 2 × Base-8 + jumper" de la diapositiva anterior, dibujado con los transceptores reales.
+
 ### Notas sueltas
 - 
 
@@ -1246,6 +1278,8 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Instalación troncal (5-48/5-49):** igual a cable típico pero cuidando conectores; vías con espacio para agarre de tracción; longitud A→B + holgura mínima (exceso = problema de almacenaje).
 - **Trunks MPO (día 2):** longitud = ruta instalada completa A-1+A-2+A-3+X+B-3+B-2+B-1 + margen; medir antes de pedir (no se estira).
 - **Módulos UHD (día 2):** ULL + polaridad universal + shutters LC + unpinned; 8/12 MTP→LC OM4/OS2 (refs LSF8-…/LSF12-…).
+- **MTP16 jumpers (día 2):** conector MTP16/APC con guía de desplazamiento; 400/800G 16F; OM4 estándar/ULL (aqua o Erika Violet), OS2 estándar amarillo.
+- **MTP16 cordones de conversión:** 1×MTP-16 → 2×MTP-8 bajo pedido (largo total y largo de fibras terminales); plenum/LS0H; APC OS2/OM4, PC en Base-8 OM4; aplicación 800G-DR8 → 2×400G-DR4 sobre Base-8.
 - **Soluciones Base-16 (día 2):** 400/800G; jumper directo Base-16 o aprovechar troncal Base-8 con 1×Base-16 → 2×Base-8 + jumper.
 - **Z-PLUG (día 2):** macho/hembra, salida recta, **45° y/o 90°**; Cat 6A blindado (CAT 6A 26-316), con lengüeta y boot rojo; ángulo respeta el radio de curvatura en espacios estrechos.
 - **Límites atenuación (8.32–8.34):** horizontal MM 100 % hilos a 850 **o** 1300 nm; backbone MM 850 **y** 1300, SM 1310 **y** 1550; OLTS, ≥1 dirección; enlace = cable + conectores + empalmes (ej. OM3 100 m: 0.35+1.50+0.60 = **2.45 dB**).
