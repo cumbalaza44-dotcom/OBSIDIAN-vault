@@ -76,9 +76,9 @@ _ (sin registros — arranca 9/12)_
 | 1 | 💰 Presupuesto — cerrar bolsillo TV + registrar pizzas y moto | Lun 21 | Admin/Hogar | [>] 21/12 arrastra a 22/12 |
 | 2 | 🗂️ Notas Fabricato — 5 pendientes tarjetas-fabricato | Lun 21 | Datacenter | [>] 21/12 arrastra a 22/12 |
 | 3 | 📢 Meta Ads — Nicho Fitness: decisión final o archivar | Mar 22 | Meta Ads | ⏳ hoy 22/12 |
-| 4 | 🔬 Prototipo X — decidir sensor o pausar formal | Mié 23 | Prototipo X |
-| 5 | 🏋️📚💊 Hábitos — Gimnasio + Lectura + Creatina | Vie 25 | Hábitos |
-| 6 | 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 | Sáb 26 | General | |
+| 4 | 🔬 Prototipo X — decidir sensor o pausar formal | Mié 23 | Prototipo X | ⏳ pendiente |
+| 5 | 🏋️📚💊 Hábitos — Gimnasio + Lectura + Creatina | Vie 25 | Hábitos | ⏳ pendiente |
+| 6 | 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 | Sáb 26 | General | ⏳ pendiente | |
 
 > 💡 Máximo 1 tarea nueva por proyecto. Si Lunes–Martes no cierra Presupuesto/Fabricato/nicho, se archivan y se libera carga.
 
