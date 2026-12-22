@@ -1237,6 +1237,28 @@ Dos métodos aceptados (TIA-607/NEC):
 - Fotos: conectores azules **SN** (doble férula) y **MDC** (con lengüeta azul, cuerpo compacto) con sus boots.
 - `[criterio]` SN (Senko) y MDC (US Conec) son los dos estándares VSFF competidores; para elegir módulo/transceptor hay que mirar qué interfaz trae el NIC/switch (SN o MDC) — no son intercambiables entre sí. `[?]` confirmar si el instructor nombró fabricantes y la referencia de transceptores 1.6T/800G que usan VSFF.
 
+### Arquitectura de clúster Intel Gaudi® 3 — subclúster de 16 nodos `[V: diapositiva, día 2]`
+
+![[fotos/dia2-42-gaudi3-subcluster-16-nodos.png]]
+
+- **3 × Leaf Switch** (azul, morado, amarillo) arriba.
+- **96 × OSFP 800GbE** — puertos OSFP de 800G (la fila de puertos donde bajan los cables).
+- **128 × Accelerators** (Gaudi 3) y **16 nodos** (node 01 … node 16).
+- **Lectura:** cada nodo aporta **8 aceleradores** (16 × 8 = 128); los tres colores de leaf reparten sus enlaces hacia todos los nodos en patrón **malla** (cada color baja a los 16 nodos) → 3 leaf switches × 32 puertos 800G = 96 OSFP 800GbE.
+- `[cálculo]` 96 / 16 = **6 enlaces 800G por nodo** (2 por cada leaf, uno por color).
+
+### Arquitectura de clúster Intel Gaudi® 3 — clúster de 512 nodos `[V: diapositiva, día 2]`
+
+![[fotos/dia2-43-gaudi3-cluster-512-nodos.png]]
+
+- **48 × Spine Switches de 64 puertos 800 Gb** (3 grupos de 16: azul, morado, amarillo de la lámina anterior).
+- **2 × 800 GbE por cada conexión** (cada enlace leaf–spine es un par de 800G).
+- **96 × Leaf Switches** (3 por clúster/subclúster).
+- **512 × nodos · 4096 × aceleradores** → **Cluster 01 … Cluster 32** (32 subclústeres de 16 nodos: 32 × 16 = 512; 512 × 8 = 4096).
+- **Lectura:** los 32 subclústeres (cada uno con 3 leaf) suben a los **48 spines** (cada subclúster se conecta a los 3 grupos de spines) → red **clos/fat-tree de dos niveles** con enlaces redundantes de 2×800G.
+- `[cálculo]` cables leaf–spine: 96 leaf × 48 spines... por la lámina cada leaf se conecta a los 3 grupos; 48 spines × 64 puertos = 3072 puertos de spine. Consistente con 96 leaf × 32 enlaces (2×800G → 64 hilos/leaf? `[?]` número exacto por confirmar).
+- **Estándar de la industria** `[?]`: la lámina siguiente (pendiente) es la de estándares — se agrega cuando llegue la foto.
+
 ### Notas sueltas
 - 
 
@@ -1292,6 +1314,7 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Instalación troncal (5-48/5-49):** igual a cable típico pero cuidando conectores; vías con espacio para agarre de tracción; longitud A→B + holgura mínima (exceso = problema de almacenaje).
 - **Trunks MPO (día 2):** longitud = ruta instalada completa A-1+A-2+A-3+X+B-3+B-2+B-1 + margen; medir antes de pedir (no se estira).
 - **Módulos UHD (día 2):** ULL + polaridad universal + shutters LC + unpinned; 8/12 MTP→LC OM4/OS2 (refs LSF8-…/LSF12-…).
+- **Gaudi 3 (día 2):** subclúster 16 nodos = 3 leaf + 96 OSFP 800GbE + 128 aceleradores (8/nodo); clúster 512 nodos = 48 spine (64×800G) + 96 leaf + 4096 aceleradores (32 subclústeres), 2×800G por conexión.
 - **VSFF 2F (día 2):** conectores muy pequeños (≈½ LC), breakouts de 4 puntas, listados en todos los MSA; SN-Dual/MDC-Dual para SFP-DD, SN-Quad/MDC-Quad para QSFP-DD.
 - **MTP16 jumpers (día 2):** conector MTP16/APC con guía de desplazamiento; 400/800G 16F; OM4 estándar/ULL (aqua o Erika Violet), OS2 estándar amarillo.
 - **MTP16 cordones de conversión:** 1×MTP-16 → 2×MTP-8 bajo pedido (largo total y largo de fibras terminales); plenum/LS0H; APC OS2/OM4, PC en Base-8 OM4; aplicación 800G-DR8 → 2×400G-DR4 sobre Base-8.
