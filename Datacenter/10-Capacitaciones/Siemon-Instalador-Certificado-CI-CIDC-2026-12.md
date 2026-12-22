@@ -1387,8 +1387,19 @@ Dos métodos aceptados (TIA-607/NEC):
 - **CI:** Certified Installer (Siemon)
 - **CIDC:** Certified Installer Data Center (Siemon)
 - **DCDC / CDCD:** Data Center Design Consultant
-- **MPO/MTP:** conectores de fibra multimodo de alta densidad (Multi-fiber Push-On / Multifiber Termination Push-on)
-- 
+- **MPO/MTP:** conectores de fibra de alta densidad (Multi-fiber Push-On / Multifiber Termination Push-on), 8/12/16 fibras
+- **MPTL:** Modular Plug Terminated Link — enlace permanente con jack en un extremo y plug de campo en el otro (máx. 90 m)
+- **VSFF:** Very Small Form Factor — conectores dúplex muy pequeños (SN, MDC); 2F
+- **ULL:** Ultra Low Loss (componentes de pérdida ultra baja)
+- **GFC:** Gigabit Fibre Channel (8GFC = 8 Gb/s)
+- **SPE:** Single Pair Ethernet (Ethernet sobre 1 par; 10BASE-T1L hasta 1000 m)
+- **PoDL:** Power over Data Lines (IEEE 802.3bu) — PoE por un solo par
+- **APC / UPC:** pulido en ángulo 8° (verde) / plano (azul)
+- **TBB / SBB / PBB:** Telecommunications Bonding Backbone / Secondary / Primary Bonding Busbar (TIA-607)
+- **OLTS:** Optical Loss Test Set (equipo de prueba de pérdida óptica)
+- **EF:** Encircled Flux (condición de lanzamiento en fibra multimodo)
+- **Z-PLUG:** conector modular de campo Siemon (macho/hembra, 45°/90°, blindado)
+- **Tier / Class:** niveles de disponibilidad de infraestructura (TIA-942 Tier I–IV; BICSI 002 Class 0–4)
 
 ## 🔗 Relacionadas
 - [[Mapa-Maestro-DC-Fabricato]]
