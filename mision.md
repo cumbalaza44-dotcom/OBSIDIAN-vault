@@ -41,10 +41,6 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-
-
----
-
 ## 🔁 TELEMETRÍA — Patrón del Ser
 
 > Una línea por día. La escribe el End-of-Day (23:55). Fuente: [[Patron del Ser - Base]] §10.
