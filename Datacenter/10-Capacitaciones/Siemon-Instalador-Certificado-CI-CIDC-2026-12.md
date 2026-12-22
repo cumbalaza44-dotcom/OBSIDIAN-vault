@@ -927,6 +927,15 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **Limpieza antes de conectar** (5-46, lámina anterior): todo MTP se limpia con bastoncillo antiestático antes de acoplar; los conectores del trunk vienen con tapa y se mantienen tapados hasta la instalación. `[V: diapositiva 5-46]`
 - Lectura del esquema: cables azules dentro del gabinete = cordones/troncales de fibra entre el panel y la base; la etiqueta roja sobre Side B marca el extremo con conectores MPO.
 
+#### Instalación del cable troncal `[V: diapositiva, día 2]`
+
+![[fotos/dia2-15-instalacion-cable-troncal.png]]
+
+- **5-48:** el proceso de instalación de cables troncales es **similar a la instalación típica de cables**; salvo que se debe tener **especial cuidado para evitar daños en los conectores de los extremos de los trunks**.
+- **5-49:** las **vías para distribuir los conjuntos troncales** deben tener tamaño suficiente para que haya espacio para el **agarre de tracción** y el paso sin dañar los conectores.
+- **Longitud del pedido**: debe cumplir la distancia entre los puntos de **origen (A)** y **destino (B)** más una **cantidad mínima de holgura** para almacenar. **Holgura excesiva** es muy difícil de almacenar y crea dificultades para administrar el cable adicional.
+- **Práctica** `[criterio]`: jalar siempre por el **agarre de tracción/ojal** del trunk, nunca por el conector MPO; un solo jalón con el conector doblado arruina varios hilos y no se repara en campo; la holgura mínima va en el gabinete (una vuelta de servicio), no "20 m de más por si acaso".
+
 ### Notas sueltas
 - 
 
@@ -973,6 +982,7 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **RoCE:** RDMA sobre Ethernet convergente — mueve datos memoria-a-memoria con el NIC/controlador, sin copias TCP/IP; latencia < 1 µs; todas las velocidades de Ethernet.
 - **Canalizaciones (día 2):** fill ratio **≤ 50 %** del área; cielos falsos 75 mm sobre cielo falso / 150 mm apilamiento / 300 mm al techo; ubicaciones húmedas = losa a nivel, ducto enterrado → nada de riser/plenum/LSOH.
 - **Seguridad con fibra:** gafas con protección lateral, nunca mirar el extremo (salvo certeza de que no hay señal), trozos de fibra en contenedor seguro y marcado, no comer/beber/fumar en el área.
+- **Instalación troncal (5-48/5-49):** igual a cable típico pero cuidando conectores; vías con espacio para agarre de tracción; longitud A→B + holgura mínima (exceso = problema de almacenaje).
 - **Trunks MPO (día 2):** longitud = ruta instalada completa A-1+A-2+A-3+X+B-3+B-2+B-1 + margen; medir antes de pedir (no se estira).
 - **Limpieza (5-44/5-45):** tapas en puertos no usados y en extremos terminados; limpiar conector **y** adaptador antes de conectar (one-click / alcohol isopropílico 99 % + paño sin pelusa); inspeccionar con scope.
 - **Polaridad de la fibra (método A):** cada par dúplex (1-2, 3-4, 5-6) **invertido entre paneles**; pares alternados con llave A/B (key up/down) en el conector; colores invertidos por par en el panel B.
