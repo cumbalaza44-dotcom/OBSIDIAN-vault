@@ -895,6 +895,11 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 
 - **5-44:** una vez terminadas las terminaciones de fibra, los **puertos adaptadores no utilizados** deben tener **tapas protectoras** puestas, y también el **extremo del conector** terminado. (polvo y suciedad = la primera causa de IL/RL malos)
 - **5-45:** antes de instalar cualquier conector de fibra en los puertos del adaptador, **tanto el extremo del conector como el adaptador deben limpiarse adecuadamente**.
+- **5-46:** los métodos de **limpieza en seco** deben usar **bastoncillos de limpieza que minimicen la estática**, diseñados para el extremo de la fibra, disponibles para conectores **MTP multifibra**, así como **LC y SC**, y para adaptadores de **extremo de conector y de módulos**.
+
+![[fotos/dia2-13-limpieza-en-seco-baston-5-46.png]]
+
+- Foto: bastoncillos/limpiadores de un solo clic (one-click) en azul; punta de espuma para puerto y para extremo de conector.
 - Foto: micrografía de férula sucia (restos azules/rojos = polvo y pelusa) frente al conector de limpieza (one-click) y conectores LC/APC verdes.
 
 **Tips de limpieza (alineados con la lámina)** `[criterio]`
