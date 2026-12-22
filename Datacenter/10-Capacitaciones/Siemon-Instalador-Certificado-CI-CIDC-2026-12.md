@@ -760,6 +760,19 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **5-20:** el cable de fibra de **tubo apretado (tight buffer) interior/exterior** puede instalarse en **conductos exteriores** con humedad o agua temporal, siempre que cumpla los requisitos de clasificación **interior**.
 - Lectura: se acabó la idea de "riser/plenum sirve para todo" — agua o losa en contacto con suelo exige cable calificado para húmedo (interior/exterior).
 
+### Radio de curvatura y tensión de tracción `[V: diapositiva, día 2]`
+
+![[fotos/dia2-06-radio-curvatura-tension-traccion.png]]
+
+| Cable | Radio mínimo sin carga | Radio mínimo bajo tracción máx. | Tracción máx. |
+|---|---|---|---|
+| **Fibra horizontal** (2 y 4 hilos / núcleo) | **25 mm (1 in)** | **50 mm** | **222 N (50 lbf)** |
+| **Fibra troncal** (edificio/campus) | **10 × Ø exterior** (o el del fabricante) | **20 × Ø exterior** | **2670 N (600 lbf)** (generalmente) |
+
+- **5.27:** fibra horizontal de 2 y 4 hilos/núcleo → radio mínimo **25 mm** en condiciones sin carga; bajo carga de tracción máxima de **222 N (50 lbf)** el radio mínimo sube a **50 mm**.
+- **5.28:** fibra troncal de edificio/campus → el radio que recomiende el **fabricante**; si no lo da, **10× el diámetro exterior** sin carga y **20×** bajo tracción hasta la clasificación del cable, **generalmente 2670 N (600 lbf)**. `[?]` la lámina tapa parte de la cifra; confirmar 600 lbf con el instructor.
+- Práctica: la regla del "radio = 10×/20× Ø" también aplica a cobre (≥ 4× Ø como guía general); al jalar, medir con dinamómetro y no exceder la tracción — una fibra estirada no vuelve a su atenuación original. `[criterio]`
+
 ### Pisos de concreto — recomendaciones `[V: diapositiva, día 2]`
 
 ![[fotos/dia2-05-pisos-de-concreto.png]]
@@ -870,6 +883,7 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **RoCE:** RDMA sobre Ethernet convergente — mueve datos memoria-a-memoria con el NIC/controlador, sin copias TCP/IP; latencia < 1 µs; todas las velocidades de Ethernet.
 - **Canalizaciones (día 2):** fill ratio **≤ 50 %** del área; cielos falsos 75 mm sobre cielo falso / 150 mm apilamiento / 300 mm al techo; ubicaciones húmedas = losa a nivel, ducto enterrado → nada de riser/plenum/LSOH.
 - **Seguridad con fibra:** gafas con protección lateral, nunca mirar el extremo (salvo certeza de que no hay señal), trozos de fibra en contenedor seguro y marcado, no comer/beber/fumar en el área.
+- **Radio de curvatura / tracción (5.27–5.28):** fibra horizontal 25 mm sin carga / 50 mm a 222 N; troncal 10×Ø / 20×Ø, tracción máx. ~2670 N (600 lbf).
 - **Pisos de concreto (5-16):** nunca cable directo sobre losa que pueda humedecerse (degradación por interacción térmica); bandeja/soporte elevado o cable interior/exterior.
 - **Requisitos de autorización (5-4):** bastidores/gabinetes con los espacios libres que exijan códigos; distancia de servicio **≥ 1,2 m (4 ft)** para acceso de personas y equipos.
 
