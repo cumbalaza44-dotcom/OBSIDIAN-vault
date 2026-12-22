@@ -855,6 +855,21 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **Seguridad con fibra:** gafas con protección lateral, nunca mirar el extremo (salvo certeza de que no hay señal), trozos de fibra en contenedor seguro y marcado, no comer/beber/fumar en el área.
 - **Requisitos de autorización (5-4):** bastidores/gabinetes con los espacios libres que exijan códigos; distancia de servicio **≥ 1,2 m (4 ft)** para acceso de personas y equipos.
 
+## 🌀 Notas de Ley de Murphy aplicadas al cableado y DC
+
+> Recopilación propia `[criterio]` a partir de las reglas del curso: cada punto conecta una regla con lo que pasa cuando se ignora. Si el instructor dio una frase exacta, agregarla aquí con `[V: clase]`.
+
+- **El cable que no etiquetaste es el que hay que rastrear** — sin etiqueta en ambos extremos (regla 3.22, MUTOA) el mantenimiento se vuelve arqueología. Etiquetar es lo primero que se omite y lo primero que falla.
+- **El 50 % de canalización existe porque el cable que agregues después no cabe** — si llenas la bandeja al 100 %, la próxima expansión obliga a retirar todo; el margen es para ese día.
+- **El radio de curvatura se respeta hasta que "es un poquito más"** — doblar la fibra en la esquina de la bandeja (25 mm en TO, 3.38) es la causa silenciosa de atenuación que aparece meses después.
+- **El conector que no limpiaste es el que da falla intermitente** — polvo en la férula (Fig. 2-7/2-8) da IL y RL erráticos que "a veces funciona"; en campo se culpa al transceptor.
+- **La fibra que miras de frente es la que tiene señal** — nunca asumir que está apagada (láser invisible 850/1310/1550 nm); y el trozo de vidrio que cae al piso va a acabar en una mano o en un zapato.
+- **El rack que no se aterrizó es el que da choque en mantenimiento** — sin bonding conductor a TMGB/TGB (TIA-607) el chasis flota; el fallo aparece cuando alguien toca el gabinete o al conectar una PDU.
+- **El extremo que sobra es el que se rompe** — presupuesto de atenuación (2 dB de canal, 16) con 0 dB de margen falla en la primera fusión fuera de rango; siempre ajustar a fusión 0.04–0.08 dB antes que a mecánico 0.1–0.2 dB.
+- **El cable "plenum" que usaron no lo es** — poner riser/LSOH en cielo de retorno o losa a nivel (5-16, 5-20) es el hallazgo de la primera inspección de bomberos.
+- **El 90 m + 10 m de cordones se respeta solo en planos** — el enlace real suma el patch panel, la canaleta y el cordón del equipo (≤5 m, 3.12); un "ya no llega" se corrige con política, no con más cable.
+- **El sistema que "nunca falla" es el que no se probó** — documentar, probar y etiquetar antes de que sea urgente: si no está en el as-built, no existe.
+
 ## 🗂️ Glosario rápido
 - **RCDD:** Registered Communications Distribution Designer
 - **CI:** Certified Installer (Siemon)
