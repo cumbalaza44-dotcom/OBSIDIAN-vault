@@ -629,6 +629,67 @@ Tipos de cable soportados por el Sistema de Cableado Siemon en **backbone**:
 
 - **Mensaje del instructor** `[V: dictado]`: **ningún** equipo ni rack se deja sin tierra; un equipo sin aterrizaje es un riesgo de seguridad y de falla. `[?]` pendiente la lámina de tierra para foto/`[V]`.
 
+### Fibre Channel Speeds — velocidades por generación `[V: diapositiva, día 1]`
+
+![[fotos/dia1-37-fibre-channel-speeds.png]]
+
+Cierra el bloque del día 1 sobre lanes/velocidad por carril (diapositivas 12–15: DAC/AOC/transceptor, 200G por lane PAM4).
+
+| Gen | Product Naming | # de fibras | T11 Spec Complete* | Market Availability* |
+|---|---|---|---|---|
+| 3 | 10GFC (ISL2) | 2 | 2003 | 2009 |
+| 4 | 8GFC | 2 | 2006 | 2008 |
+| 5 | 16GFC | 2 | 2009 | 2011 |
+| 6 | 32GFC | 2 | 2013 | 2016 |
+| **6P** | **128GFC (ISL)** | **8** | 2014 | 2016 |
+| 7 | 64GFC | 2 | 2017 | 2020 |
+| **7P** | **256GFC (ISL)** | **8** | 2018 | 2020 |
+| 8 | 128GFC | 2 | 2022 | 2024 |
+| 9 | 256GFC | 2 | 2025 | Market Demand |
+
+- **P = paralelo (ISL)**: 6P 128GFC = 4×32G por 8 fibras; 7P 256GFC = 4×64G por 8 fibras. Sin "P" (2 fibras) = 1 lane dúplex.
+- **Gen 9 (256GFC)** ya logra 256G en **2 fibras** → mismo ancho de banda que 7P pero con la cuarta parte de fibras (menos fibras por puerto, más densidad).
+- **Compatibilidad hacia atrás:** cada velocidad mantiene compatibilidad con **al menos las dos generaciones anteriores** (ej. 32GFC es compatible con 16GFC y 8GFC).
+- `*` Fechas futuras estimadas. Generaciones marcadas en rojo en la lámina: 6P y 7P (los "paralelos").
+
+### Nomenclatura de Fibre Channel (< 64GFC) `[V: diapositiva, día 1]`
+
+![[fotos/dia1-38-nomenclatura-fibre-channel.png]]
+
+Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
+
+**1) Velocidad de aplicación**
+- **3200** = 32GFC · **1600** = 16GFC · **800** = 8GFC
+
+**2) Medio (media)**
+- **M6** = OM1 · **M5** = OM2 · **M5E** = OM3 · **M5F** = OM4 · **SM** = single-mode
+
+**3) Transceiver** (tipo de láser)
+- **SN** = Short wave LASER (850 nm)¹
+- **SA** = Short wave LASER (850 nm)
+- **LC** = Long wave LASER (1310 nm)¹˒²
+- **LL** = Long wave LASER (1310 nm)¹
+- ¹ With limiting optical receiver · ² Cost reduced
+
+**4) Distancia**
+- **S** = Short (**≤ 70 m**)
+- **I** = Intermediate (**≤ 2 km**)
+
+- Ejemplo leído: `800-SM-LC-S` = **8GFC**, fibra **monomodo**, láser **long wave 1310 nm** con receptor limitante, alcance **corto ≤ 70 m**.
+
+### Brocade — directores X7 y switches de 7.ª generación `[V: diapositiva, día 1]`
+
+![[fotos/dia1-39-brocade-x7-directores-switches-gen7.png]]
+
+- **Directores Brocade X7**: hasta **(512) puertos 64G**.
+  - **Tres generaciones de compatibilidad** para conectividad con productos **8G, 16G y 32G** Fibre Channel.
+  - Admite **blades de mezcla y combinación** → se pueden instalar blades **Gen 6 y Gen 7** en el mismo chasis.
+- **Switches de 7.ª generación**:
+  - Hasta **(64) puertos de 64G en 1U**.
+  - **(48) puertos SFP+ de 64G** + **(8) puertos SFP-DD de doble densidad de 2×64G** (= 16 puertos lógicos extra en 8 jaulas).
+  - Lectura: con SFP-DD (dual density) el switch suma 64G adicionales por puerto físico, alineado con la densidad del día 1 (SFP DD 2 carriles).
+- Fotos: chasis de director de alta capacidad y switches 1U/2U.
+
 ### Notas sueltas
 - **Fibra externa en zona interna: máximo 15 m** `[? dato dictado en clase — falta contexto: ¿aplica a AOC/DAC activos, jumpers o fibra troncal dentro del cuarto?]`
   - Texto literal del apunte: "tengo datos de fibra externa máximo 15 mts en zona interna". Por ampliar con el instructor.
@@ -655,54 +716,6 @@ Tipos de cable soportados por el Sistema de Cableado Siemon en **backbone**:
 
 ### Estándares y arquitecturas para Data Centers
 - 
-
-### Fibre Channel Speeds — velocidades por generación `[V: diapositiva, día 2]`
-
-![[fotos/dia2-01-fibre-channel-speeds.png]]
-
-Relacionado con lo visto el día 1 sobre lanes/velocidad por carril (diapositivas 12–15: DAC/AOC/transceptor, 200G por lane PAM4).
-
-| Gen | Product Naming | # de fibras | T11 Spec Complete* | Market Availability* |
-|---|---|---|---|---|
-| 3 | 10GFC (ISL2) | 2 | 2003 | 2009 |
-| 4 | 8GFC | 2 | 2006 | 2008 |
-| 5 | 16GFC | 2 | 2009 | 2011 |
-| 6 | 32GFC | 2 | 2013 | 2016 |
-| **6P** | **128GFC (ISL)** | **8** | 2014 | 2016 |
-| 7 | 64GFC | 2 | 2017 | 2020 |
-| **7P** | **256GFC (ISL)** | **8** | 2018 | 2020 |
-| 8 | 128GFC | 2 | 2022 | 2024 |
-| 9 | 256GFC | 2 | 2025 | Market Demand |
-
-- **P = paralelo (ISL)**: 6P 128GFC = 4×32G por 8 fibras; 7P 256GFC = 4×64G por 8 fibras. Sin "P" (2 fibras) = 1 lane dúplex.
-- **Gen 9 (256GFC)** ya logra 256G en **2 fibras** → mismo ancho de banda que 7P pero con la cuarta parte de fibras (menos fibras por puerto, más densidad).
-- **Compatibilidad hacia atrás:** cada velocidad mantiene compatibilidad con **al menos las dos generaciones anteriores** (ej. 32GFC es compatible con 16GFC y 8GFC).
-- `*` Fechas futuras estimadas. Generaciones marcadas en rojo en la lámina: 6P y 7P (los "paralelos").
-
-### Nomenclatura de Fibre Channel (< 64GFC) `[V: diapositiva, día 2]`
-
-![[fotos/dia2-02-nomenclatura-fibre-channel.png]]
-
-Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
-
-**1) Velocidad de aplicación**
-- **3200** = 32GFC · **1600** = 16GFC · **800** = 8GFC
-
-**2) Medio (media)**
-- **M6** = OM1 · **M5** = OM2 · **M5E** = OM3 · **M5F** = OM4 · **SM** = single-mode
-
-**3) Transceiver** (tipo de láser)
-- **SN** = Short wave LASER (850 nm)¹
-- **SA** = Short wave LASER (850 nm)
-- **LC** = Long wave LASER (1310 nm)¹˒²
-- **LL** = Long wave LASER (1310 nm)¹
-- ¹ With limiting optical receiver · ² Cost reduced
-
-**4) Distancia**
-- **S** = Short (**≤ 70 m**)
-- **I** = Intermediate (**≤ 2 km**)
-
-- Ejemplo leído: `800-SM-LC-S` = **8GFC**, fibra **monomodo**, láser **long wave 1310 nm** con receptor limitante, alcance **corto ≤ 70 m**.
 
 ### Tecnologías de alta velocidad (Infiniband, RoCE, DAC, AEC, ACC, AOC)
 | Sigla | Qué es | Notas |
