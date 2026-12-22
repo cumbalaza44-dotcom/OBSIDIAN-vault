@@ -1017,6 +1017,7 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Ventaja:** elimina 2 puntos de conexión (outlet + cordón) en sitios de difícil acceso o fijos (CCTV, AP, IoT, LED) → menos conectores donde fallar, menos costo y menos espacio.
 - **Riesgo / diferencia con el patch cord:** un plug de campo mal crimpado en cable sólido es el punto débil (peor NEXT/RL que un jack); exige conector **certificado para cable sólido** (no el RJ45 de cordón) y herramienta de campo adecuada.
 - El **patch cord** de cobre es el cordón flexible de **≤ 5 m** que va del panel al switch o del outlet al equipo (3.12, día 1) — no una alternativa a MPTL, sino el otro extremo del enlace.
+- **Diferencia vital (dictado del instructor):** el **cable rígido/sólido** (el del MPTL y del enlace permanente) se usa para **dispositivos que casi no se conectan y desconectan** (fijo, terminal atornillado o AP fijo); el **cable flexible** (patch cord) es para conexiones que se mueven o se desconectan con frecuencia (switch, PC, laptop, pruebas). Conectar/desconectar repetido un cable sólido con plug de campo fatiga el conductor y termina en falla. `[V: dictado]`
 - `[criterio]` Para MPTL en sitio húmedo/exterior usar el conector de campo adecuado y la protección IP del dispositivo; `[?]` confirmar si el instructor mostró el adaptador/estándar de prueba MPTL en el día 2.
 
 ### Notas sueltas
