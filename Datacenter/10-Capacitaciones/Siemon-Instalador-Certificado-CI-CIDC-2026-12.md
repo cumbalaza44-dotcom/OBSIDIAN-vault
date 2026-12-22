@@ -1257,7 +1257,33 @@ Dos métodos aceptados (TIA-607/NEC):
 - **512 × nodos · 4096 × aceleradores** → **Cluster 01 … Cluster 32** (32 subclústeres de 16 nodos: 32 × 16 = 512; 512 × 8 = 4096).
 - **Lectura:** los 32 subclústeres (cada uno con 3 leaf) suben a los **48 spines** (cada subclúster se conecta a los 3 grupos de spines) → red **clos/fat-tree de dos niveles** con enlaces redundantes de 2×800G.
 - `[cálculo]` cables leaf–spine: 96 leaf × 48 spines... por la lámina cada leaf se conecta a los 3 grupos; 48 spines × 64 puertos = 3072 puertos de spine. Consistente con 96 leaf × 32 enlaces (2×800G → 64 hilos/leaf? `[?]` número exacto por confirmar).
-- **Estándar de la industria** `[?]`: la lámina siguiente (pendiente) es la de estándares — se agrega cuando llegue la foto.
+- **Estándar de la industria:** ver sección *Estándares de la industria — ANSI/TIA-568.3-E-2022* y *Los estándares para la polaridad dúplex han cambiado* (más abajo).
+
+### Estándares de la industria — ANSI/TIA-568.3-E-2022 `[V: diapositiva, día 2]`
+
+![[fotos/dia2-44-estandares-industria-tia-568-3-e.png]]
+
+- **ANSI/TIA-568.3-E-2022, Optical Fiber Cabling and Components Standard**:
+  - **Define los componentes** (cable de fibra, conectores, adaptadores, cordones).
+  - **Proporciona métodos de polaridad del sistema de muestra** (los métodos A/B/C/U1/U2 y el tipo de cable/adaptador/transition/jumper).
+- Es la norma que soporta el bloque de polaridad de este día y el código de colores TIA-598 (5-43).
+
+### Los estándares para la polaridad dúplex han cambiado `[V: diapositiva, día 2]`
+
+![[fotos/dia2-45-estandares-polaridad-duplex-cambiado.png]]
+
+| Método de conectividad | Array Cable Type | Array Adapter Type | Transition Type | Duplex Jumper Type |
+|---|---|---|---|---|
+| **A** | Type-A | Type-A | Type-A | **(1) A-to-A & (1) A-to-B** |
+| **B** | Type-B | Type-B | Type-A | A-to-B |
+| **C** | Type-C | Type-A | Type-A | A-to-B |
+| **U1** *(nuevo)* | Type-B | Type-A | **Type-U1** | A-to-B |
+| **U2** *(nuevo)* | Type-B | Type-B | **Type-U2** | A-to-B |
+
+- **Filas nuevas:** **U1** y **U2** (métodos universales); **columna nueva:** **Transition Type** (U1/U2).
+- **Cambio clave en el Método A:** el cordón dúplex ya **no es A-to-B en ambos extremos** — ahora exige **un A-to-A y un A-to-B** (celda resaltada en rojo en la lámina, "(1) A-to-A & (1) A-to-B").
+- **Lectura práctica:** al diseñar un canal con array (MPO), anotar **método (A/B/C/U1/U2) + tipos de cable, adaptador, transición y jumper**; el jumper correcto depende del método — usar la tabla anterior (Método A: mismo A-to-B en ambos lados) con el estándar nuevo deja el enlace mal polarizado. `[criterio]`
+- `[?]` Confirmar si el instructor pidió aplicar este cambio ya en los diseños del día 1 (Base-8 Type B en leaf-spine) — el método B no cambia.
 
 ### Notas sueltas
 - 
@@ -1314,6 +1340,7 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Instalación troncal (5-48/5-49):** igual a cable típico pero cuidando conectores; vías con espacio para agarre de tracción; longitud A→B + holgura mínima (exceso = problema de almacenaje).
 - **Trunks MPO (día 2):** longitud = ruta instalada completa A-1+A-2+A-3+X+B-3+B-2+B-1 + margen; medir antes de pedir (no se estira).
 - **Módulos UHD (día 2):** ULL + polaridad universal + shutters LC + unpinned; 8/12 MTP→LC OM4/OS2 (refs LSF8-…/LSF12-…).
+- **TIA-568.3-E-2022 (día 2):** define componentes y métodos de polaridad; cambio: **Método A** ahora usa (1) A-to-A + (1) A-to-B; nuevos métodos **U1/U2** y columna **Transition Type**.
 - **Gaudi 3 (día 2):** subclúster 16 nodos = 3 leaf + 96 OSFP 800GbE + 128 aceleradores (8/nodo); clúster 512 nodos = 48 spine (64×800G) + 96 leaf + 4096 aceleradores (32 subclústeres), 2×800G por conexión.
 - **VSFF 2F (día 2):** conectores muy pequeños (≈½ LC), breakouts de 4 puntas, listados en todos los MSA; SN-Dual/MDC-Dual para SFP-DD, SN-Quad/MDC-Quad para QSFP-DD.
 - **MTP16 jumpers (día 2):** conector MTP16/APC con guía de desplazamiento; 400/800G 16F; OM4 estándar/ULL (aqua o Erika Violet), OS2 estándar amarillo.
