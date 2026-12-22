@@ -1164,6 +1164,33 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Relación con MPTL:** el Z-PLUG es el conector de campo que se poncha en cable sólido para MPTL (jack en un extremo, plug en el otro); la variante con **PCB interno** es la que se mencionó en la sección MPTL. `[criterio]`
 - `[?]` Confirmar referencias exactas Siemon: hembra vs macho, grados (90°/45°) y categoría (Cat 6A blindado).
 
+### Soluciones de módulos UHD `[V: diapositiva, día 2]`
+
+![[fotos/dia2-36-soluciones-modulos-uhd.png]]
+
+- **Opciones/configuraciones de módulos** (cassettes) de Siemon con estas características específicas:
+  - **Pérdida ultra baja (ULL)**
+  - **Polaridad universal**
+  - **Shuttered LCs** (adaptadores LC con obturador)
+  - **Unpinned** (sin pines de guía en el MPO)
+  - **Mantener plazos de entrega cortos** (*keep lead times short*)
+- **Referencias de la lámina (ejemplos):**
+  - `LSF8-LS8V-04U` / `LSF8-LS8M-04U`: *Module, 8 MTP to LC, Ultra low loss, OM4, XGLD 550, Shutter, Aqua LC adapters, Universal polarity, Unpinned, Aqua MTP adapters*.
+  - `LSF12-LS9V1U` / `LSF12-LS9M1U`: *Module, 12 MTP to LC, Ultra low loss, OS2 XGLD, Shutter, Blue LC adapters, Universal polarity, Unpinned, Black MTP adapters*.
+  - Línea: módulos **8 MTP** y **12 MTP** a LC, en OM4 (aqua) y OS2 (azul/negro).
+- `[criterio]` Unpinned + polaridad universal = el módulo sirve en el método A/B sin comprar referencia distinta; obturador protege la férula cuando no hay cordón; ULL es lo que permite entrar en el presupuesto de 2 dB del día 1.
+
+### Soluciones Base-16 `[V: diapositiva, día 2]`
+
+![[fotos/dia2-37-soluciones-base-16.png]]
+
+- **Enfocada a los clientes que buscan adoptar velocidades de 400 y 800G.**
+- **La solución actual admite:**
+  - **Conexión directa mediante jumper Base-16** (MTP-16).
+  - **Aprovecha una red troncal Base-8** mediante el método: **1 × Base-16 a 2 × Base-8 + jumper** (breakout).
+- Foto: troncal **MTO/MPO-16** (conector verde con cuerpo magenta/rojo) que se divide en **2 × MTP-8** y luego jumpers LC dúplex (aqua MM y amarillo SM).
+- Relación con el día 1: el día 1 vimos **Base-8 Type B** (128F trunk) para leaf-spine; **Base-16** (MTP-16) es la generación para 400/800G junto con MMC16 de alta densidad (diapositiva 18). `[criterio]`
+
 ### Notas sueltas
 - 
 
@@ -1218,6 +1245,8 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Tierra día 2 (TIA-607):** SBB por piso → TBB (columna) → PBB en TER → TBC → electrodo de tierra; BBC = bonding del troncal.
 - **Instalación troncal (5-48/5-49):** igual a cable típico pero cuidando conectores; vías con espacio para agarre de tracción; longitud A→B + holgura mínima (exceso = problema de almacenaje).
 - **Trunks MPO (día 2):** longitud = ruta instalada completa A-1+A-2+A-3+X+B-3+B-2+B-1 + margen; medir antes de pedir (no se estira).
+- **Módulos UHD (día 2):** ULL + polaridad universal + shutters LC + unpinned; 8/12 MTP→LC OM4/OS2 (refs LSF8-…/LSF12-…).
+- **Soluciones Base-16 (día 2):** 400/800G; jumper directo Base-16 o aprovechar troncal Base-8 con 1×Base-16 → 2×Base-8 + jumper.
 - **Z-PLUG (día 2):** macho/hembra, salida recta, **45° y/o 90°**; Cat 6A blindado (CAT 6A 26-316), con lengüeta y boot rojo; ángulo respeta el radio de curvatura en espacios estrechos.
 - **Límites atenuación (8.32–8.34):** horizontal MM 100 % hilos a 850 **o** 1300 nm; backbone MM 850 **y** 1300, SM 1310 **y** 1550; OLTS, ≥1 dirección; enlace = cable + conectores + empalmes (ej. OM3 100 m: 0.35+1.50+0.60 = **2.45 dB**).
 - **Prueba de troncales MPO/MTP:** procedimiento de campo, test cord n.1/n.2, link under test con adaptadores female; resultado **por fibra**; protocolos paralelos/dúplex (40GBASE-SR, 100–800G).
