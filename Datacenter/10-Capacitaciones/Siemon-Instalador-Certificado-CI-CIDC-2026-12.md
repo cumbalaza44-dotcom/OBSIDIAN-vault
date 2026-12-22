@@ -940,7 +940,7 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 
 ![[fotos/dia2-16-acometida-cuartos-circuito-tierra-tbb.png]]
 
-**Ejemplo ilustrativo — edificio grande de varios pisos** (EDIFICIO = Acometida y Cuartos de Telecomunicaciones, "Acometida y Cuartos de Telecomunicaciones"; versión de la lámina parcialmente tapada).
+**Ejemplo ilustrativo — edificio grande de varios pisos** (lámina "Acometida y Cuartos de Telecomunicaciones", título tapado en parte por el encabezado del proyector).
 
 | N.º | Elemento (inglés) | Qué es |
 |---|---|---|
