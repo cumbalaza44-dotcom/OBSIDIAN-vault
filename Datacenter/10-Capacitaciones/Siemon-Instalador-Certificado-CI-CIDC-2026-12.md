@@ -1130,6 +1130,26 @@ Dos métodos aceptados (TIA-607/NEC):
   - El presupuesto de atenuación del día 1 (2 dB de canal, 16) manda sobre el criterio de aceptación; la lámina del 16 muestra máximo 4 interfaces = 2 pares acoplados.
 - `[?]` Confirmar si el instructor nombró el estándar de prueba (IEC 61280-4-1/4-2, TIA-526-14/7) y el máximo de pérdida por conector del lado MPO.
 
+### Límites de desempeño — Atenuación (8.32–8.34) `[V: diapositivas, día 2]`
+
+![[fotos/dia2-31-limites-atenuacion-pruebas-100-ventanas.png]]
+
+- **8.32 — fibra multimodo horizontal:** todos los enlaces deben someterse a prueba de atenuación del **100 % de los hilos** a **850 nm o 1300 nm**, en **al menos una dirección**, con un equipo de prueba de pérdida óptica (**OLTS**).
+- **8.33 — backbone monomodo o multimodo:** prueba del **100 %** a **850 nm y 1300 nm** (multimodo) o **1310 nm y 1550 nm** (monomodo), en **al menos una dirección**, con **OLTS**.
+- **El backbone se prueba en ambas ventanas** (dos λ): *"Backbone requires testing at both windows"*.
+
+![[fotos/dia2-32-limites-atenuacion-calculo-tolerancia.png]]
+
+- **8.34:** la **tolerancia de atenuación del enlace** se calcula como:
+  - **Link attenuation = cable attenuation + connector insertion loss + splice insertion loss**
+- **Ejemplo de la lámina** (OM3, 100 m, 2 conectores, 2 empalmes):
+  - Cable loss (OM3 100 m) = **0.35 dB**
+  - Connector loss = 2 × 0.75 = **1.50 dB**
+  - Splice loss = 2 × 0.30 = **0.60 dB**
+  - **Total = 0.35 + 1.50 + 0.60 = 2.45 dB**
+- **Lectura / contraste con el día 1:** ese ejemplo da **2.45 dB** — ya **supera** el presupuesto de **2 dB de canal** de la diapositiva 16 (NVIDIA June 2025): con la regla de 0.75 dB por conector se sopla el tope; de ahí la necesidad de **componentes ULL** (IL 0.35/0.25 dB por interfaz) y de **fusiones** (0.04–0.08 dB) en vez de empalmes mecánicos (0.1–0.2 dB) para entrar en 2 dB. `[cálculo/criterio]`
+- Nota de prueba: el cálculo de tolerancia es el **límite teórico** contra el que se compara el OLTS (medido en una dirección con 2 cordones de referencia, 1 jumper reference method).
+
 ### Notas sueltas
 - 
 
@@ -1184,6 +1204,7 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Tierra día 2 (TIA-607):** SBB por piso → TBB (columna) → PBB en TER → TBC → electrodo de tierra; BBC = bonding del troncal.
 - **Instalación troncal (5-48/5-49):** igual a cable típico pero cuidando conectores; vías con espacio para agarre de tracción; longitud A→B + holgura mínima (exceso = problema de almacenaje).
 - **Trunks MPO (día 2):** longitud = ruta instalada completa A-1+A-2+A-3+X+B-3+B-2+B-1 + margen; medir antes de pedir (no se estira).
+- **Límites atenuación (8.32–8.34):** horizontal MM 100 % hilos a 850 **o** 1300 nm; backbone MM 850 **y** 1300, SM 1310 **y** 1550; OLTS, ≥1 dirección; enlace = cable + conectores + empalmes (ej. OM3 100 m: 0.35+1.50+0.60 = **2.45 dB**).
 - **Prueba de troncales MPO/MTP:** procedimiento de campo, test cord n.1/n.2, link under test con adaptadores female; resultado **por fibra**; protocolos paralelos/dúplex (40GBASE-SR, 100–800G).
 - **Conector metalizado (alta durabilidad):** cuerpo metálico en cordones de referencia Fluke (EF, OM3 50/125) — resiste ciclos de conectar/desconectar; los de campo son plásticos.
 - **Limpieza fibra (8.24/8.25):** en seco con bastoncillos antiestáticos (LC/SC/MPO/MTP); muy sucio → solvente húmedo y **siempre terminar en seco**; limpio antes de probar o usar.
