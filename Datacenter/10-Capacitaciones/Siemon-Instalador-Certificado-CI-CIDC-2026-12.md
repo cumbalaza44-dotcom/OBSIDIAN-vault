@@ -889,6 +889,37 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - Es la misma lógica de **5-43 (reverse pair positioning)** del día 2: la polaridad vive en el conector y en el orden de las posiciones del panel, y debe **respetarse en cada panel intermedio**; en un enlace con 2 patch panels, cada cruce cuenta (par = 1 inversión por extremo).
 - `[?]` Confirmar si el instructor lo nombró como **Método A** (pares alternados) y si mencionó los métodos B/C con MPO trunk (Type A/B/C del día 1).
 
+### Métodos de conexión — A y B (dúplex y paralelo) `[V: diapositivas, día 2]`
+
+#### Método A – Dúplex
+
+![[fotos/dia2-21-metodo-a-duplex.png]]
+
+- **Regla de la lámina:** *«Cordones dúplex de polaridad diferente en cada extremo»*.
+- **Cable:** **Type-A-1-1 array connector cable** (MPO/array Type A) — el array queda en **A** en ambos extremos (posición 1 arriba, 12 abajo en los dos).
+- **Cordones de parcheo:** en un extremo **A-to-B** (arriba, Rx/Tx invertido) y en el otro **A-to-A** (abajo) → **diferente polaridad en cada extremo**.
+- **Acoples al transceptor:** *Key up mated connection* (key up con key up) en ambos; en el panel *key up to key up* en un lado y *key up to key down* en el otro.
+- El cruce se resuelve en el **cordón dúplex**, no en el cable.
+
+#### Método B – Dúplex
+
+![[fotos/dia2-22-metodo-b-duplex.png]]
+
+- **Regla de la lámina:** *«Módulos de polaridad diferente en cada extremo»*.
+- **Cable:** **Type-B-1-1 array connector cable** (array Type B: posición 1 vs 12 invertida en el extremo opuesto).
+- **Cordones:** **A-to-B en ambos extremos**; acoples *key up* arriba y *key down* abajo; módulos/cassettes en rojo = polaridad distinta en el módulo de cada lado.
+- *Example optical path*: la ruta óptica se traza punteada.
+
+#### Método B – Paralelo
+
+![[fotos/dia2-23-metodo-b-paralelo.png]]
+
+- **Regla de la lámina:** *«Todos los componentes del canal tienen la misma polaridad»*.
+- **Cable y cordones:** **Type-B-1-1** en todo: *array connector cable* + *array connector patch cord* (arriba y abajo); todas las conexiones *key up to key up*.
+- La inversión ocurre **una sola vez** (en el cable Type B), no en los cordones.
+- **Resumen de consistencia:** Método A → cordones **A-to-B** en un extremo y **A-to-A** en el otro (no mezclar); Método B → todo **Type B** y clave **key up** en todos los acoples; un canal debe ser **consistente en todo su recorrido** — si cambia el método en el camino, se rompe la polaridad.
+- `[criterio]` En campo: antes de instalar, verificar el **código tipo** del cable (Type A/B/C) y así elegir método sin adivinar; las etiquetas suelen traer la letra.
+
 ### Limpieza del conector / adaptador `[V: diapositiva, día 2]`
 
 ![[fotos/dia2-12-limpieza-conector-adaptador.png]]
@@ -1095,6 +1126,7 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Instalación troncal (5-48/5-49):** igual a cable típico pero cuidando conectores; vías con espacio para agarre de tracción; longitud A→B + holgura mínima (exceso = problema de almacenaje).
 - **Trunks MPO (día 2):** longitud = ruta instalada completa A-1+A-2+A-3+X+B-3+B-2+B-1 + margen; medir antes de pedir (no se estira).
 - **Limpieza (5-44/5-45):** tapas en puertos no usados y en extremos terminados; limpiar conector **y** adaptador antes de conectar (one-click / alcohol isopropílico 99 % + paño sin pelusa); inspeccionar con scope.
+- **Métodos de conexión A/B (día 2):** Método A dúplex = cordones de polaridad distinta en cada extremo + cable Type A (key up/key down en un lado); Método B dúplex = Type B + módulos de distinta polaridad en cada extremo; Método B paralelo = todos los componentes Type B, key up en todo.
 - **Polaridad de la fibra (método A):** cada par dúplex (1-2, 3-4, 5-6) **invertido entre paneles**; pares alternados con llave A/B (key up/down) en el conector; colores invertidos por par en el panel B.
 - **Polaridad óptica (5-43):** reverse pair positioning — Odd (1 azul) / Even (2 naranja); colores TIA-598: azul, naranja, verde, café, pizarra, blanco, rojo, negro, amarillo, violeta, rosa, aqua (ciclo de 12).
 - **Jack blindado Cat 6A (día 2):** cuerpo zamak con alas, bloque IDC de 8 posiciones, placa metálica central entre pares, drenaje del cable al cuerpo → continuidad a tierra.
