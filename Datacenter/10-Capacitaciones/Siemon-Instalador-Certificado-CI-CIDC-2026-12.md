@@ -1025,6 +1025,21 @@ Dos métodos aceptados (TIA-607/NEC):
 - A continuación: **ponchado de Z-Plug con conector MPTL** (prueba práctica). `[ ]` PENDIENTE: incluir la imagen de la práctica cuando llegue.
 - Longitudes `[V: dictado]`: **máximo 100 m por canal**; **mínimo 15 m** por el **retorno** (reflexión/eco de la señal); la **electrónica pasiva del conector** puede reducir ese mínimo a **5 m**. `[?]` Confirmar el nombre técnico del límite mínimo de 15 m y la condición exacta (¿mínimo de canal con jerarquía de enlace / auto-negociación?).
 
+### Arquitectura Leaf-Spine — Fat-Tree (revisión) `[V: diapositiva, día 2]`
+
+![[fotos/dia2-20-arquitectura-leaf-spine-fat-tree.png]]
+
+- **Título:** *Arquitectura de Fabric de Switches Fat-Tree (Leaf-Spine)* — **ejemplo de conexión servidor a servidor** (tráfico **Este-Oeste**, East-West).
+- **Niveles de la lámina (de arriba abajo):**
+  - **MDA (Main Distribution Area):** **Interconnection Switch** = los **spine** (2 en el dibujo), interconectados en malla.
+  - **HDA o EDA:** **Access Switch** = los **leaf** (4 en el dibujo) — cada leaf conecta a **todos** los spines (malla completa).
+  - **EDA:** **Servers** (8 en el dibujo) — cada servidor cuelga de un leaf con un enlace corto.
+- **Conexiones:**
+  - **Azul** = conexiones **activas switch a switch** (fibra óptica) — leaf-spine y spine-spine.
+  - **Rojo** = conexiones de **servidores** (usualmente **tramos cortos** — DAC/cordón corto).
+- **Lectura:** cada paquete servidor-a-servidor sube **1 salto** hasta su leaf, cruza **1 spine**, baja al leaf destino y al servidor → **latencia predecible** y **varias rutas** (si cae un spine/enlace, el tráfico toma otro). Es la misma idea del *scale-out leaf-spine* del día 1 (diapositiva 14), ahora con los nombres de las áreas (MDA/HDA/EDA).
+- `[criterio]` Por qué fibra en switch-switch y cobre corto en servidor: la fibra da el alcance/velocidad entre pisos y salas, el DAC/cordón resuelve el último tramo a corta distancia y menor costo.
+
 ### Notas sueltas
 - 
 
@@ -1071,6 +1086,7 @@ Dos métodos aceptados (TIA-607/NEC):
 - **RoCE:** RDMA sobre Ethernet convergente — mueve datos memoria-a-memoria con el NIC/controlador, sin copias TCP/IP; latencia < 1 µs; todas las velocidades de Ethernet.
 - **Canalizaciones (día 2):** fill ratio **≤ 50 %** del área; cielos falsos 75 mm sobre cielo falso / 150 mm apilamiento / 300 mm al techo; ubicaciones húmedas = losa a nivel, ducto enterrado → nada de riser/plenum/LSOH.
 - **Seguridad con fibra:** gafas con protección lateral, nunca mirar el extremo (salvo certeza de que no hay señal), trozos de fibra en contenedor seguro y marcado, no comer/beber/fumar en el área.
+- **Leaf-Spine Fat-Tree (día 2):** MDA = spines (interconnection), HDA/EDA = leaves (access), EDA = servidores; azul fibra switch-switch, rojo cordón corto a servidores; tráfico Este-Oeste de 1 salto entre hojas.
 - **MPTL (TIA-568.2-D):** permanent link jack–plug, máx. **90 m**, directo al dispositivo (CCTV/AP/IoT); patch cord = cordón flexible ≤ 5 m; se prueba con adaptador de plug.
 - **Bonding de racks (Ej. A/B/C):** RBC directo o RBB (arriba/vertical) → cada equipo a su terminal de bonding → PBB/SBB; TBC con clamp irreversible; `[ ]` confirmar tierras reales del DC de hardware.
 - **Uniones de tierra (día 2):** soldadura exotérmica (fundición, permanente, enterrado/crítico) vs crimpado mecánico (a presión, tipo C, UL 467, torque calibrado, cuartos).
