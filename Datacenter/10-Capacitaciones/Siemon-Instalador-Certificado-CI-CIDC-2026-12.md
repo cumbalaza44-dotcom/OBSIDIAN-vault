@@ -780,6 +780,14 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **No comer, beber ni fumar** cerca del área de trabajo: las partículas de fibra pueden ser dañinas si se ingieren.
 - Foto: técnica con gafas y kit de trabajo (cortadora, limpiadores, alcohol).
 
+### Requisitos de autorización — distancias de servicio `[V: diapositiva, día 2]`
+
+![[fotos/dia2-04-requisitos-autorizacion-distancias-1.2m.png]]
+
+- **5-4:** los **bastidores, gabinetes y cierres (enclosures) de equipos** deben instalarse de manera que los **espacios libres** sean los requeridos por las normas, códigos y regulaciones aplicables.
+- Se recomienda que las **distancias de servicio no sean inferiores a 1,2 m (4 pies)** donde se requiera acceso de personas y equipos. `[V: dictado]`
+- Diagrama: planta con 3 filas de gabinetes y pasillos de acceso; cotas en pies — **10.80** (ancho de pasillo/espacio libre), **32.40** de ancho total y **14.03** de frente a respaldo; cuadrícula = 1 ft por celda. `[cálculo: 10.80 ft = 3.29 m; 14.03 ft = 4.28 m]`
+
 ### Notas sueltas
 - 
 
@@ -826,6 +834,7 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **RoCE:** RDMA sobre Ethernet convergente — mueve datos memoria-a-memoria con el NIC/controlador, sin copias TCP/IP; latencia < 1 µs; todas las velocidades de Ethernet.
 - **Canalizaciones (día 2):** fill ratio **≤ 50 %** del área; cielos falsos 75 mm sobre cielo falso / 150 mm apilamiento / 300 mm al techo; ubicaciones húmedas = losa a nivel, ducto enterrado → nada de riser/plenum/LSOH.
 - **Seguridad con fibra:** gafas con protección lateral, nunca mirar el extremo (salvo certeza de que no hay señal), trozos de fibra en contenedor seguro y marcado, no comer/beber/fumar en el área.
+- **Requisitos de autorización (5-4):** bastidores/gabinetes con los espacios libres que exijan códigos; distancia de servicio **≥ 1,2 m (4 ft)** para acceso de personas y equipos.
 
 ## 🗂️ Glosario rápido
 - **RCDD:** Registered Communications Distribution Designer
