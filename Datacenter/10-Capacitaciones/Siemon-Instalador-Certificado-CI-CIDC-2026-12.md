@@ -825,6 +825,7 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **Fibre Channel:** Gen 3–9 (10GFC→256GFC), P = paralelo 8 fibras (6P 128G / 7P 256G); nomenclatura `800-SM-LC-S` = velocidad-medio-transceiver-distancia; Brocade X7 hasta 512 puertos 64G.
 - **RoCE:** RDMA sobre Ethernet convergente — mueve datos memoria-a-memoria con el NIC/controlador, sin copias TCP/IP; latencia < 1 µs; todas las velocidades de Ethernet.
 - **Canalizaciones (día 2):** fill ratio **≤ 50 %** del área; cielos falsos 75 mm sobre cielo falso / 150 mm apilamiento / 300 mm al techo; ubicaciones húmedas = losa a nivel, ducto enterrado → nada de riser/plenum/LSOH.
+- **Seguridad con fibra:** gafas con protección lateral, nunca mirar el extremo (salvo certeza de que no hay señal), trozos de fibra en contenedor seguro y marcado, no comer/beber/fumar en el área.
 
 ## 🗂️ Glosario rápido
 - **RCDD:** Registered Communications Distribution Designer
