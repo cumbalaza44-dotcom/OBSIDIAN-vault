@@ -936,6 +936,29 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **Longitud del pedido**: debe cumplir la distancia entre los puntos de **origen (A)** y **destino (B)** más una **cantidad mínima de holgura** para almacenar. **Holgura excesiva** es muy difícil de almacenar y crea dificultades para administrar el cable adicional.
 - **Práctica** `[criterio]`: jalar siempre por el **agarre de tracción/ojal** del trunk, nunca por el conector MPO; un solo jalón con el conector doblado arruina varios hilos y no se repara en campo; la holgura mínima va en el gabinete (una vuelta de servicio), no "20 m de más por si acaso".
 
+### Acometida y cuartos — circuito de puesta a tierra (TBB, TIA-607) `[V: diapositiva, día 2]`
+
+![[fotos/dia2-16-acometida-cuartos-circuito-tierra-tbb.png]]
+
+**Ejemplo ilustrativo — edificio grande de varios pisos** (EDIFICIO = Acometida y Cuartos de Telecomunicaciones, "Acometida y Cuartos de Telecomunicaciones"; versión de la lámina parcialmente tapada).
+
+| N.º | Elemento (inglés) | Qué es |
+|---|---|---|
+| 1 | **Secondary bonding busbar (SBB)** | Barra secundaria de bonding en cada cuarto de distribución (FD) — recibe el bonding de racks/bandejas del piso. |
+| 2 | **Primary bonding busbar (PBB)** | Barra primaria en el **cuarto de entrada de telecomunicaciones (TER)** — punto central. |
+| 3 | **Telecommunications bonding conductor (TBC)** | Conductor que une el PBB al sistema de tierra de la edificación. |
+| 4 | **Grounding electrode conductor** | Conductor del cuarto eléctrico al **electrodo de tierra**. |
+| 5 | **Grounding electrode system** | Sistema de electrodos de tierra de la edificación (varillas/loop). |
+| 6 | **Backbone bonding conductor (BBC)** | Conductor de bonding del troncal (acometidas/elevadores/canalizaciones). |
+| 7 | **Telecommunications bonding backbone (TBB)** | **Columna vertebral de bonding**: conducto de cobre continuo que baja por los pisos uniendo los **SBB** de cada cuarto con el **PBB** del TER. |
+
+**Lectura del diagrama (de arriba abajo):**
+- Cada *distributor room* (piso) tiene su **SBB (1)**; los pisos se conectan entre sí en vertical por el **TBB (7)** hasta el **PBB (2)** del cuarto de entrada de telecomunicaciones (**TEF**).
+- El PBB (**2**) queda bonded al **TBC (3)** → **grounding electrode conductor (4)** → **grounding electrode system (5)** del cuarto eléctrico.
+- El **BBC (6)** cubre el bonding del troncal de edificio/acometida.
+- Es el "circuito de tierra" de telecomunicaciones: **SBB → TBB → PBB → TBC → electrodo**; cada nivel es aditivo (estrella por piso, no daisy-chain).
+- Enlace con el día 1: **TIA-607**, TMGB/PBB, TGB/SBB, rack bonding conductor ~6 AWG, **≤ 5 Ω** entre puntos del sistema. `[V: día 1 — tierras]`
+
 ### Notas sueltas
 - 
 
@@ -982,6 +1005,7 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **RoCE:** RDMA sobre Ethernet convergente — mueve datos memoria-a-memoria con el NIC/controlador, sin copias TCP/IP; latencia < 1 µs; todas las velocidades de Ethernet.
 - **Canalizaciones (día 2):** fill ratio **≤ 50 %** del área; cielos falsos 75 mm sobre cielo falso / 150 mm apilamiento / 300 mm al techo; ubicaciones húmedas = losa a nivel, ducto enterrado → nada de riser/plenum/LSOH.
 - **Seguridad con fibra:** gafas con protección lateral, nunca mirar el extremo (salvo certeza de que no hay señal), trozos de fibra en contenedor seguro y marcado, no comer/beber/fumar en el área.
+- **Tierra día 2 (TIA-607):** SBB por piso → TBB (columna) → PBB en TER → TBC → electrodo de tierra; BBC = bonding del troncal.
 - **Instalación troncal (5-48/5-49):** igual a cable típico pero cuidando conectores; vías con espacio para agarre de tracción; longitud A→B + holgura mínima (exceso = problema de almacenaje).
 - **Trunks MPO (día 2):** longitud = ruta instalada completa A-1+A-2+A-3+X+B-3+B-2+B-1 + margen; medir antes de pedir (no se estira).
 - **Limpieza (5-44/5-45):** tapas en puertos no usados y en extremos terminados; limpiar conector **y** adaptador antes de conectar (one-click / alcohol isopropílico 99 % + paño sin pelusa); inspeccionar con scope.
