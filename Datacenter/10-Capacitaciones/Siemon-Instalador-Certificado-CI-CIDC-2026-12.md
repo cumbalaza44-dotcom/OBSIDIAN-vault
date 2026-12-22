@@ -1100,6 +1100,20 @@ Dos métodos aceptados (TIA-607/NEC):
 - Es decir: el **canal** incluye los **cordones** (patch leads) de ambos extremos + el cable horizontal + los outlets; por eso se prueba en modo **Canal**, no en modo enlace permanente (que excluye cordones). `[criterio]`
 - `[?]` Confirmar si la lámina nombró el modelo/equipo del certificador (aparece "Certifier Tester") y si aplica también al MPTL.
 
+### Conectores metalizados para alta durabilidad `[V: muestra en mano, día 2]`
+
+![[fotos/dia2-27-conector-metalizado-cordones-referencia-fluke.png]]
+
+![[fotos/dia2-28-conector-metalizado-detalle.png]]
+
+![[fotos/dia2-29-conector-metalizado-par-referencia-om3.png]]
+
+- **Qué son:** conectores de fibra con **cuerpo metálico** (en vez de plástico) para uso intenso — **alta durabilidad** y resisten más ciclos de **conectar/desconectar** y más torque.
+- **En las fotos:** **cordones de referencia Fluke Networks** *Encircled Flux Test Reference Cord* **OM3 50/125 µm**, con un extremo de conector **metálico** (fijación de clip, cuerpo de acero) y otro **SC** (beige/red boot) o **LC**; etiquetas "PIE" / "FLE" / "AAM" para identificar el cordón de referencia.
+- **Por qué metálico aquí:** los cordones de referencia se conectan y desconectan muchas veces durante la calibración y las pruebas de certificación → el conector de plástico se desgasta (férula se mueve, IL sube); el cuerpo metálico mantiene la geometría y la repetibilidad. `[criterio]`
+- **Uso:** son el **cordón de referencia (TRC)** del certificador para pruebas **monomodo/multimodo optimizadas** (Encircled Flux para MM), no cableado del cliente; los cordones "desechables" de campo son los de plástico.
+- `[?]` Confirmar si el instructor los presentó como "conector metalizado para alta durabilidad" en el bloque de pruebas (día 2/3) y la norma de referencia (IEC 61300 durability: cientos de ciclos de acoplamiento).
+
 ### Notas sueltas
 - 
 
@@ -1154,6 +1168,7 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Tierra día 2 (TIA-607):** SBB por piso → TBB (columna) → PBB en TER → TBC → electrodo de tierra; BBC = bonding del troncal.
 - **Instalación troncal (5-48/5-49):** igual a cable típico pero cuidando conectores; vías con espacio para agarre de tracción; longitud A→B + holgura mínima (exceso = problema de almacenaje).
 - **Trunks MPO (día 2):** longitud = ruta instalada completa A-1+A-2+A-3+X+B-3+B-2+B-1 + margen; medir antes de pedir (no se estira).
+- **Conector metalizado (alta durabilidad):** cuerpo metálico en cordones de referencia Fluke (EF, OM3 50/125) — resiste ciclos de conectar/desconectar; los de campo son plásticos.
 - **Limpieza fibra (8.24/8.25):** en seco con bastoncillos antiestáticos (LC/SC/MPO/MTP); muy sucio → solvente húmedo y **siempre terminar en seco**; limpio antes de probar o usar.
 - **Limpieza (5-44/5-45):** tapas en puertos no usados y en extremos terminados; limpiar conector **y** adaptador antes de conectar (one-click / alcohol isopropílico 99 % + paño sin pelusa); inspeccionar con scope.
 - **Gabinetes (7.2/7.4/7.5):** pasillo frío/caliente ≥ **1,2 m**; gabinete **1200 mm (48 in) de fondo**; ancho > **600 mm (24 in)** para no encerrar cables tras los escapes de aire.
