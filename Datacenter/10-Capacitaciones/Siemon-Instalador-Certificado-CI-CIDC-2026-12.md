@@ -897,7 +897,7 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **5-45:** antes de instalar cualquier conector de fibra en los puertos del adaptador, **tanto el extremo del conector como el adaptador deben limpiarse adecuadamente**.
 - Foto: micrografía de férula sucia (restos azules/rojos = polvo y pelusa) frente al conector de limpieza (one-click) y conectores LC/APC verdes.
 
-**Tips de limpieza (práctica resonada con la lámina)** `[criterio]`
+**Tips de limpieza (alineados con la lámina)** `[criterio]`
 - **Inspeccionar antes de conectar**: microscopio de 200×–400×; si no hay scope, linterna + buena luz, pero el scope es la única prueba real.
 - **Conector (macho):** limpiador **one-click** (limpieza seca) o **paño libre de pelusa** con alcohol isopropílico **99 %**, en un solo movimiento; dejar secar; nunca reutilizar el paño.
 - **Adaptador (hembra):** limpiador de puerto (stick/pen de espuma); no usar hisopo que deje pelusa; soplar con aire filtrado o bombita solo si no hay limpiador.
