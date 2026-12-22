@@ -1021,6 +1021,10 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Además trae circuito impreso (PCB) para automatización y Power over Ethernet** `[V: dictado]`: el conector de campo lleva una **tarjeta/PCB interna** que hace la terminación y el contacto de forma automatizada (sin punzado manual de cada hilo) y soporta **PoE** — por eso sirve para alimentar por el mismo cable CCTV, AP, luminaria o sensor. `[?]` Confirmar con el instructor la referencia exacta del conector con PCB (Siemon) y su clasificación PoE (tipo IEEE 802.3af/at/bt).
 - `[criterio]` Para MPTL en sitio húmedo/exterior usar el conector de campo adecuado y la protección IP del dispositivo; `[?]` confirmar si el instructor mostró el adaptador/estándar de prueba MPTL en el día 2.
 
+**Práctica de ponchado Z-Plug + MPTL** `[V: dictado — clase en curso]`
+- A continuación: **ponchado de Z-Plug con conector MPTL** (prueba práctica). `[ ]` PENDIENTE: incluir la imagen de la práctica cuando llegue.
+- Longitudes `[V: dictado]`: **máximo 100 m por canal**; **mínimo 15 m** por el **retorno** (reflexión/eco de la señal); la **electrónica pasiva del conector** puede reducir ese mínimo a **5 m**. `[?]` Confirmar el nombre técnico del límite mínimo de 15 m y la condición exacta (¿mínimo de canal con jerarquía de enlace / auto-negociación?).
+
 ### Notas sueltas
 - 
 
