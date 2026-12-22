@@ -873,6 +873,22 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - El ciclo se repite cada **12 hilos** (también por tubos en cables multifibra); en un dúplex el **1–2** (azul/naranja) es el par base: 1 = transmite (Tx), 2 = recibe (Rx). `[criterio]`
 - Relación con lo visto: los conectores **LC/SC dúplex** llevan el posicionador de polaridad (3.32, día 1); en **MPO** la polaridad se maneja con método A/B/C (cables Type A/B/C del día 1) — `[?]` confirmar si el instructor enlazó 5-43 con los métodos de MPO.
 
+### Polaridad de la Fibra — inversión de pares dúplex entre paneles (Método A) `[V: diapositiva, día 2]`
+
+![[fotos/dia2-11-polaridad-fibra-metodo-a-pares-alternados.png]]
+
+**Lectura del diagrama (panel A ↔ cable ↔ panel B, 6 hilos = 3 pares dúplex):**
+- Orden de colores en el **reverso del panel A**: 1 Blue · 2 Yellow · 3 Red · 4 White · 5 Green · 6 Violet.
+- En el **reverso del panel B** cada pareja queda **invertida**: 2 Yellow · 1 Blue · 4 White · 3 Red · 6 Violet · 5 Green.
+- **Frente de cada panel:** las posiciones **pares** (2, 4, 6) tienen la llave/posición **invertida** (recuadro negro, símbolo B) respecto a las impares (1, 3, 5 — símbolo A) → *pares alternados frente a frente*.
+- **Cordones:** en panel A los pares van A en la 1 y B en la 2 (y así 3/4, 5/6); en panel B se invierte (B en la 1, A en la 2) para que el **Tx quede con el Rx** del lado opuesto.
+
+**Qué significa para la instalación:**
+- Cada **par dúplex (1-2, 3-4, 5-6)** debe quedar **invertido de extremo a extremo**: se logra **key up / key down** (posicionador de polaridad) en el conector LC/SC, no cruzando los hilos dentro del panel.
+- Si **todos** los pares van con la misma orientación en ambos extremos → el enlace no transmite (Tx-Tx); si se invierte **un** par y no el otro → dúplex cruzado.
+- Es la misma lógica de **5-43 (reverse pair positioning)** del día 2: la polaridad vive en el conector y en el orden de las posiciones del panel, y debe **respetarse en cada panel intermedio**; en un enlace con 2 patch panels, cada cruce cuenta (par = 1 inversión por extremo).
+- `[?]` Confirmar si el instructor lo nombró como **Método A** (pares alternados) y si mencionó los métodos B/C con MPO trunk (Type A/B/C del día 1).
+
 ### Notas sueltas
 - 
 
@@ -919,6 +935,7 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **RoCE:** RDMA sobre Ethernet convergente — mueve datos memoria-a-memoria con el NIC/controlador, sin copias TCP/IP; latencia < 1 µs; todas las velocidades de Ethernet.
 - **Canalizaciones (día 2):** fill ratio **≤ 50 %** del área; cielos falsos 75 mm sobre cielo falso / 150 mm apilamiento / 300 mm al techo; ubicaciones húmedas = losa a nivel, ducto enterrado → nada de riser/plenum/LSOH.
 - **Seguridad con fibra:** gafas con protección lateral, nunca mirar el extremo (salvo certeza de que no hay señal), trozos de fibra en contenedor seguro y marcado, no comer/beber/fumar en el área.
+- **Polaridad de la fibra (método A):** cada par dúplex (1-2, 3-4, 5-6) **invertido entre paneles**; pares alternados con llave A/B (key up/down) en el conector; colores invertidos por par en el panel B.
 - **Polaridad óptica (5-43):** reverse pair positioning — Odd (1 azul) / Even (2 naranja); colores TIA-598: azul, naranja, verde, café, pizarra, blanco, rojo, negro, amarillo, violeta, rosa, aqua (ciclo de 12).
 - **Jack blindado Cat 6A (día 2):** cuerpo zamak con alas, bloque IDC de 8 posiciones, placa metálica central entre pares, drenaje del cable al cuerpo → continuidad a tierra.
 - **Radio de curvatura / tracción (5.27–5.28):** fibra horizontal 25 mm sin carga / 50 mm a 222 N; troncal 10×Ø / 20×Ø, tracción máx. ~2670 N (600 lbf).
