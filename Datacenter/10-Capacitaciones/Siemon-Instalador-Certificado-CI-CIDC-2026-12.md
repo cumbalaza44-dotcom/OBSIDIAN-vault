@@ -679,6 +679,31 @@ Relacionado con lo visto el día 1 sobre lanes/velocidad por carril (diapositiva
 - **Compatibilidad hacia atrás:** cada velocidad mantiene compatibilidad con **al menos las dos generaciones anteriores** (ej. 32GFC es compatible con 16GFC y 8GFC).
 - `*` Fechas futuras estimadas. Generaciones marcadas en rojo en la lámina: 6P y 7P (los "paralelos").
 
+### Nomenclatura de Fibre Channel (< 64GFC) `[V: diapositiva, día 2]`
+
+![[fotos/dia2-02-nomenclatura-fibre-channel.png]]
+
+Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
+
+**1) Velocidad de aplicación**
+- **3200** = 32GFC · **1600** = 16GFC · **800** = 8GFC
+
+**2) Medio (media)**
+- **M6** = OM1 · **M5** = OM2 · **M5E** = OM3 · **M5F** = OM4 · **SM** = single-mode
+
+**3) Transceiver** (tipo de láser)
+- **SN** = Short wave LASER (850 nm)¹
+- **SA** = Short wave LASER (850 nm)
+- **LC** = Long wave LASER (1310 nm)¹˒²
+- **LL** = Long wave LASER (1310 nm)¹
+- ¹ With limiting optical receiver · ² Cost reduced
+
+**4) Distancia**
+- **S** = Short (**≤ 70 m**)
+- **I** = Intermediate (**≤ 2 km**)
+
+- Ejemplo leído: `800-SM-LC-S` = **8GFC**, fibra **monomodo**, láser **long wave 1310 nm** con receptor limitante, alcance **corto ≤ 70 m**.
+
 ### Tecnologías de alta velocidad (Infiniband, RoCE, DAC, AEC, ACC, AOC)
 | Sigla | Qué es | Notas |
 |---|---|---|
