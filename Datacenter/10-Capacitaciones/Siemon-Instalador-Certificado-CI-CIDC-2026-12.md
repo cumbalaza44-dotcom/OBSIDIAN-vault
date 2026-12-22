@@ -656,6 +656,29 @@ Tipos de cable soportados por el Sistema de Cableado Siemon en **backbone**:
 ### Estándares y arquitecturas para Data Centers
 - 
 
+### Fibre Channel Speeds — velocidades por generación `[V: diapositiva, día 2]`
+
+![[fotos/dia2-01-fibre-channel-speeds.png]]
+
+Relacionado con lo visto el día 1 sobre lanes/velocidad por carril (diapositivas 12–15: DAC/AOC/transceptor, 200G por lane PAM4).
+
+| Gen | Product Naming | # de fibras | T11 Spec Complete* | Market Availability* |
+|---|---|---|---|---|
+| 3 | 10GFC (ISL2) | 2 | 2003 | 2009 |
+| 4 | 8GFC | 2 | 2006 | 2008 |
+| 5 | 16GFC | 2 | 2009 | 2011 |
+| 6 | 32GFC | 2 | 2013 | 2016 |
+| **6P** | **128GFC (ISL)** | **8** | 2014 | 2016 |
+| 7 | 64GFC | 2 | 2017 | 2020 |
+| **7P** | **256GFC (ISL)** | **8** | 2018 | 2020 |
+| 8 | 128GFC | 2 | 2022 | 2024 |
+| 9 | 256GFC | 2 | 2025 | Market Demand |
+
+- **P = paralelo (ISL)**: 6P 128GFC = 4×32G por 8 fibras; 7P 256GFC = 4×64G por 8 fibras. Sin "P" (2 fibras) = 1 lane dúplex.
+- **Gen 9 (256GFC)** ya logra 256G en **2 fibras** → mismo ancho de banda que 7P pero con la cuarta parte de fibras (menos fibras por puerto, más densidad).
+- **Compatibilidad hacia atrás:** cada velocidad mantiene compatibilidad con **al menos las dos generaciones anteriores** (ej. 32GFC es compatible con 16GFC y 8GFC).
+- `*` Fechas futuras estimadas. Generaciones marcadas en rojo en la lámina: 6P y 7P (los "paralelos").
+
 ### Tecnologías de alta velocidad (Infiniband, RoCE, DAC, AEC, ACC, AOC)
 | Sigla | Qué es | Notas |
 |---|---|---|
