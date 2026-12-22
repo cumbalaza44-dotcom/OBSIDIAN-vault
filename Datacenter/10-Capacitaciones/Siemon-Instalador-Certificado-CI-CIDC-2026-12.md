@@ -771,7 +771,7 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 
 - **5.27:** fibra horizontal de 2 y 4 hilos/núcleo → radio mínimo **25 mm** en condiciones sin carga; bajo carga de tracción máxima de **222 N (50 lbf)** el radio mínimo sube a **50 mm**.
 - **5.28:** fibra troncal de edificio/campus → el radio que recomiende el **fabricante**; si no lo da, **10× el diámetro exterior** sin carga y **20×** bajo tracción hasta la clasificación del cable, **generalmente 2670 N (600 lbf)**. `[?]` la lámina tapa parte de la cifra; confirmar 600 lbf con el instructor.
-- Práctica: la regla del "radio = 10×/20× Ø" también aplica a cobre (≥ 4× Ø como guía general); al jalar, medir con dinamómetro y no exceder la tracción — una fibra estirada no vuelve a su atenuación original. `[criterio]`
+- **Cobre: radio de curvatura mínimo = 4 × su diámetro** `[V: tip de examen — el instructor lo remarcó]`. Fibra: 25 mm horiz. / 10×Ø troncal. Al jalar, medir con dinamómetro y no exceder la tracción — una fibra estirada no vuelve a su atenuación original.
 
 ### Pisos de concreto — recomendaciones `[V: diapositiva, día 2]`
 
@@ -1078,7 +1078,7 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Polaridad de la fibra (método A):** cada par dúplex (1-2, 3-4, 5-6) **invertido entre paneles**; pares alternados con llave A/B (key up/down) en el conector; colores invertidos por par en el panel B.
 - **Polaridad óptica (5-43):** reverse pair positioning — Odd (1 azul) / Even (2 naranja); colores TIA-598: azul, naranja, verde, café, pizarra, blanco, rojo, negro, amarillo, violeta, rosa, aqua (ciclo de 12).
 - **Jack blindado Cat 6A (día 2):** cuerpo zamak con alas, bloque IDC de 8 posiciones, placa metálica central entre pares, drenaje del cable al cuerpo → continuidad a tierra.
-- **Radio de curvatura / tracción (5.27–5.28):** fibra horizontal 25 mm sin carga / 50 mm a 222 N; troncal 10×Ø / 20×Ø, tracción máx. ~2670 N (600 lbf).
+- **Radio de curvatura / tracción (5.27–5.28):** fibra horizontal 25 mm sin carga / 50 mm a 222 N; **cobre: 4× su diámetro** `[V: tip de examen]`; troncal 10×Ø / 20×Ø, tracción máx. ~2670 N (600 lbf).
 - **Pisos de concreto (5-16):** nunca cable directo sobre losa que pueda humedecerse (degradación por interacción térmica); bandeja/soporte elevado o cable interior/exterior.
 - **Requisitos de autorización (5-4):** bastidores/gabinetes con los espacios libres que exijan códigos; distancia de servicio **≥ 1,2 m (4 ft)** para acceso de personas y equipos.
 
