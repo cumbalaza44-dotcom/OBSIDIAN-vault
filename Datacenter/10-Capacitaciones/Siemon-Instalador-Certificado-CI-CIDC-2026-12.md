@@ -912,6 +912,21 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **Cada vez** que se desconecta y reconecta: limpiar de nuevo antes de conectar.
 - Gold tip: en proyectos, limpiar **y documentar** con scope antes de pruebas; la falla de "IL de 1 dB fantasma" suele ser suciedad, no fibra. `[criterio]`
 
+### Conjuntos de cables troncales — medición de la longitud `[V: diapositiva, día 2]`
+
+![[fotos/dia2-14-conjuntos-cables-troncales.png]]
+
+- Un **trunk (conjunto troncal)** es un cable prefabricado **MPO/MTP** de varios hilos (en la imagen: fibra amarilla SM con conectores verdes **APC**) que interconecta dos gabinetes/paneles (Side A ↔ Side B) desde fábrica, con terminaciones probadas.
+- **Cómo se mide la longitud (lectura del diagrama):**
+  - **A-1 / B-1** = altura de la trayectoria dentro del gabinete, desde el punto de conexión del panel hasta la salida/base.
+  - **A-2 / B-2** = tramo horizontal dentro del gabinete (del panel hasta la bajada por la pared/lateral).
+  - **A-3 / B-3** = curva/paso por la **canalización del piso** o bandeja inferior.
+  - **X** = distancia horizontal entre gabinetes (eje de los dos racks).
+- **Regla práctica:** la longitud del trunk se pide por la **ruta completa instalada**, no por la distancia en línea recta: **A-1 + A-2 + A-3 + X + B-3 + B-2 + B-1**, más margen de servicio (no tirado "exacto", el MPO no se puede alargar). `[criterio]`
+- **Consecuencia de la Ley de Murphy:** un troncal 10 cm corto es un troncal perdido — se mide la ruta con guía/cinta antes de pedir, considerando radios de curvatura y holguras de bandeja.
+- **Limpieza antes de conectar** (5-46, lámina anterior): todo MTP se limpia con bastoncillo antiestático antes de acoplar; los conectores del trunk vienen con tapa y se mantienen tapados hasta la instalación. `[V: diapositiva 5-46]`
+- Lectura del esquema: cables azules dentro del gabinete = cordones/troncales de fibra entre el panel y la base; la etiqueta roja sobre Side B marca el extremo con conectores MPO.
+
 ### Notas sueltas
 - 
 
@@ -958,6 +973,7 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **RoCE:** RDMA sobre Ethernet convergente — mueve datos memoria-a-memoria con el NIC/controlador, sin copias TCP/IP; latencia < 1 µs; todas las velocidades de Ethernet.
 - **Canalizaciones (día 2):** fill ratio **≤ 50 %** del área; cielos falsos 75 mm sobre cielo falso / 150 mm apilamiento / 300 mm al techo; ubicaciones húmedas = losa a nivel, ducto enterrado → nada de riser/plenum/LSOH.
 - **Seguridad con fibra:** gafas con protección lateral, nunca mirar el extremo (salvo certeza de que no hay señal), trozos de fibra en contenedor seguro y marcado, no comer/beber/fumar en el área.
+- **Trunks MPO (día 2):** longitud = ruta instalada completa A-1+A-2+A-3+X+B-3+B-2+B-1 + margen; medir antes de pedir (no se estira).
 - **Limpieza (5-44/5-45):** tapas en puertos no usados y en extremos terminados; limpiar conector **y** adaptador antes de conectar (one-click / alcohol isopropílico 99 % + paño sin pelusa); inspeccionar con scope.
 - **Polaridad de la fibra (método A):** cada par dúplex (1-2, 3-4, 5-6) **invertido entre paneles**; pares alternados con llave A/B (key up/down) en el conector; colores invertidos por par en el panel B.
 - **Polaridad óptica (5-43):** reverse pair positioning — Odd (1 azul) / Even (2 naranja); colores TIA-598: azul, naranja, verde, café, pizarra, blanco, rojo, negro, amarillo, violeta, rosa, aqua (ciclo de 12).
