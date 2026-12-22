@@ -770,6 +770,16 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **300 mm de espacio libre** de la parte superior al **techo estructural** (ceiling).
 - Lectura: 50 % de área + holguras de 75/150/300 mm → ventilación, expansión y acceso para mantenimiento.
 
+### Seguridad al trabajar con fibra óptica `[V: diapositiva, día 2]`
+
+![[fotos/dia2-03-seguridad-trabajo-fibra-optica.png]]
+
+- **Gafas de seguridad con protección lateral** siempre; deben cumplir los requisitos y normativas pertinentes.
+- **Nunca mirar directamente al extremo de la fibra** salvo que se tenga certeza de que no hay señal peligrosa (láser invisible: 850/1310/1550 nm).
+- **Trozos de fibra desnuda** (pelusa/vidrio del corte y empalme) → desechar en **contenedor seguro y marcado**, según regulaciones locales (no a la basura común).
+- **No comer, beber ni fumar** cerca del área de trabajo: las partículas de fibra pueden ser dañinas si se ingieren.
+- Foto: técnica con gafas y kit de trabajo (cortadora, limpiadores, alcohol).
+
 ### Notas sueltas
 - 
 
