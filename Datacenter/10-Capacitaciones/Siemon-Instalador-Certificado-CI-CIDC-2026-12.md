@@ -1223,6 +1223,20 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Lectura:** un puerto **800G-DR8** (8 hilos paralelos en MTP-16) se parte en **dos enlaces 400G-DR4** (4 hilos cada uno, MTP-8) usando el troncal **Base-8 existente** — así el cliente reutiliza su red Base-8 sin recablear todo.
 - `[criterio]` Este es el "1 × Base-16 a 2 × Base-8 + jumper" de la diapositiva anterior, dibujado con los transceptores reales.
 
+### VSFF | Conectores 2F `[V: diapositiva, día 2]`
+
+![[fotos/dia2-41-vsff-conectores-2f.png]]
+
+- **VSFF = Very Small Form Factor** (factor de forma muy pequeño) para conectores **2F** (2 fibras, dúplex).
+  - **Factor de forma muy pequeño** (la mitad de un LC aproximadamente → dobla la densidad en el faceplate).
+  - **Permite breakouts de 4 puntas** (4 conectores dúplex en el espacio de un QSFP-DD).
+  - **Listado en todos los MSA** (Multi-Source Agreements).
+- **Familias y puertos (diagrama):**
+  - **SFP-DD Interfaces:** **SN-Dual** (2 puertos: 1 Tx/Rx, 2 Tx/Rx) y **MDC-Dual** (2 puertos).
+  - **QSFP-DD Interfaces:** **SN-Quad** y **MDC-Quad** (4 puertos: 1..4, cada uno Tx/Rx).
+- Fotos: conectores azules **SN** (doble férula) y **MDC** (con lengüeta azul, cuerpo compacto) con sus boots.
+- `[criterio]` SN (Senko) y MDC (US Conec) son los dos estándares VSFF competidores; para elegir módulo/transceptor hay que mirar qué interfaz trae el NIC/switch (SN o MDC) — no son intercambiables entre sí. `[?]` confirmar si el instructor nombró fabricantes y la referencia de transceptores 1.6T/800G que usan VSFF.
+
 ### Notas sueltas
 - 
 
@@ -1278,6 +1292,7 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Instalación troncal (5-48/5-49):** igual a cable típico pero cuidando conectores; vías con espacio para agarre de tracción; longitud A→B + holgura mínima (exceso = problema de almacenaje).
 - **Trunks MPO (día 2):** longitud = ruta instalada completa A-1+A-2+A-3+X+B-3+B-2+B-1 + margen; medir antes de pedir (no se estira).
 - **Módulos UHD (día 2):** ULL + polaridad universal + shutters LC + unpinned; 8/12 MTP→LC OM4/OS2 (refs LSF8-…/LSF12-…).
+- **VSFF 2F (día 2):** conectores muy pequeños (≈½ LC), breakouts de 4 puntas, listados en todos los MSA; SN-Dual/MDC-Dual para SFP-DD, SN-Quad/MDC-Quad para QSFP-DD.
 - **MTP16 jumpers (día 2):** conector MTP16/APC con guía de desplazamiento; 400/800G 16F; OM4 estándar/ULL (aqua o Erika Violet), OS2 estándar amarillo.
 - **MTP16 cordones de conversión:** 1×MTP-16 → 2×MTP-8 bajo pedido (largo total y largo de fibras terminales); plenum/LS0H; APC OS2/OM4, PC en Base-8 OM4; aplicación 800G-DR8 → 2×400G-DR4 sobre Base-8.
 - **Soluciones Base-16 (día 2):** 400/800G; jumper directo Base-16 o aprovechar troncal Base-8 con 1×Base-16 → 2×Base-8 + jumper.
