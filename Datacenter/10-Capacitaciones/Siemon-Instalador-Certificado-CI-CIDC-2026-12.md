@@ -943,6 +943,17 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **Cada vez** que se desconecta y reconecta: limpiar de nuevo antes de conectar.
 - Gold tip: en proyectos, limpiar **y documentar** con scope antes de pruebas; la falla de "IL de 1 dB fantasma" suele ser suciedad, no fibra. `[criterio]`
 
+### Limpieza de la fibra óptica (8.24–8.25) `[V: diapositiva, día 2]`
+
+![[fotos/dia2-26-limpieza-fibra-optica-8-24-8-25.png]]
+
+- **8.24:** los métodos de **limpieza en seco** deben usar **bastoncillos que minimicen la estática**, especialmente diseñados para limpiar las **caras de los extremos** de fibra, disponibles para conectores **LC, SC y también MPO/MTP**.
+- **8.25:** para terminales **muy contaminadas** se utilizan métodos con **solventes "húmedos"**: sus propiedades **estáticas de ruptura de enlace** no dejan residuos → herramienta ideal para contaminación persistente.
+- **Nota de la lámina:**
+  - Antes de **probar o utilizar** los conectores, asegurarse de que las **caras de la fibra** en los conectores estén limpias.
+  - Si se usan solventes "húmedos", **terminar con el método de limpieza "en seco"** — un proceso **"húmedo" → "seco"** es el más efectivo.
+- Foto: limpiador one-click (arriba) y bastones azules de limpieza; kit con solventes y paños.
+
 ### Conjuntos de cables troncales — medición de la longitud `[V: diapositiva, día 2]`
 
 ![[fotos/dia2-14-conjuntos-cables-troncales.png]]
@@ -1143,6 +1154,7 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Tierra día 2 (TIA-607):** SBB por piso → TBB (columna) → PBB en TER → TBC → electrodo de tierra; BBC = bonding del troncal.
 - **Instalación troncal (5-48/5-49):** igual a cable típico pero cuidando conectores; vías con espacio para agarre de tracción; longitud A→B + holgura mínima (exceso = problema de almacenaje).
 - **Trunks MPO (día 2):** longitud = ruta instalada completa A-1+A-2+A-3+X+B-3+B-2+B-1 + margen; medir antes de pedir (no se estira).
+- **Limpieza fibra (8.24/8.25):** en seco con bastoncillos antiestáticos (LC/SC/MPO/MTP); muy sucio → solvente húmedo y **siempre terminar en seco**; limpio antes de probar o usar.
 - **Limpieza (5-44/5-45):** tapas en puertos no usados y en extremos terminados; limpiar conector **y** adaptador antes de conectar (one-click / alcohol isopropílico 99 % + paño sin pelusa); inspeccionar con scope.
 - **Gabinetes (7.2/7.4/7.5):** pasillo frío/caliente ≥ **1,2 m**; gabinete **1200 mm (48 in) de fondo**; ancho > **600 mm (24 in)** para no encerrar cables tras los escapes de aire.
 - **Prueba de canal de cobre (8.12):** resultados con configuración **Canal** en el certificador (incluye patch leads + horizontal + outlets).
