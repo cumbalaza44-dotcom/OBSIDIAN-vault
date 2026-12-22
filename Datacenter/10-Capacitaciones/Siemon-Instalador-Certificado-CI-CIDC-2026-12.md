@@ -970,6 +970,16 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **Por qué** `[V: dictado del instructor]`: la canalización metálica se aterriza para que, si **una fase entra en contacto** con la bandeja o tubería, la corriente tenga camino a tierra y **dispare el breaker** (protección) en vez de quedar la canalización energizada y matar a quien la toque o dañar el cableado.
 - `[criterio]` La continuidad no es opcional: cada tramo, curva y unión de bandeja cuenta (el puente entre secciones mantiene la conductividad); medir continuidad ≤ 5 Ω por el sistema y no confiar en que el tornillo de montaje hace contacto eléctrico.
 
+#### Unión adecuada de los conductores de puesta a tierra `[V: diapositiva, día 2]`
+
+![[fotos/dia2-18-uniones-puesta-tierra-exotermica-crimpado.png]]
+
+Dos métodos aceptados (TIA-607/NEC):
+- **Soldadura exotérmica** (*exothermic welding*, "por fundición"): unión molecular de los conductores de cobre mediante reacción química en molde. Es **permanente, imposible de aflojar** y de baja resistencia; requiere molde, cartucho y permiso de trabajo en caliente. Ideal en **enterrado, externo y puntos críticos (electrodos, TBB)**.
+- **Crimpado mecánico** (*mechanical crimp*, "a presión"): conector de compresión tipo **C** (o perno partido) con matriz y prensa; el esquema muestra **dos conductores de cobre** unidos con la pieza de compresión (marcaje **UL 467**). Rápido, sin fuego, reparable/desmontable; exige **torque/herramienta calibrada**, apriete periódico y verificación de continuidad. Ideal en **cuartos y bandejas**, no enterrado.
+- `[criterio]` No usar soldadura blanda (estaño) ni conectores sueltos: se aflojan/oxidan y abren el circuito de tierra. Cualquiera de los dos métodos debe quedar accesible para inspección y medido (≤ 5 Ω).
+- Foto: unión exotérmica de 3 vías (arriba) y conector de compresión tipo C con dos conductores (abajo).
+
 ### Notas sueltas
 - 
 
@@ -1016,6 +1026,7 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 - **RoCE:** RDMA sobre Ethernet convergente — mueve datos memoria-a-memoria con el NIC/controlador, sin copias TCP/IP; latencia < 1 µs; todas las velocidades de Ethernet.
 - **Canalizaciones (día 2):** fill ratio **≤ 50 %** del área; cielos falsos 75 mm sobre cielo falso / 150 mm apilamiento / 300 mm al techo; ubicaciones húmedas = losa a nivel, ducto enterrado → nada de riser/plenum/LSOH.
 - **Seguridad con fibra:** gafas con protección lateral, nunca mirar el extremo (salvo certeza de que no hay señal), trozos de fibra en contenedor seguro y marcado, no comer/beber/fumar en el área.
+- **Uniones de tierra (día 2):** soldadura exotérmica (fundición, permanente, enterrado/crítico) vs crimpado mecánico (a presión, tipo C, UL 467, torque calibrado, cuartos).
 - **Canalizaciones metálicas (6.6/6.8/6.9):** cada cuarto con SBB; toda canalización y cada sección de bandeja unida a SBB/PBB con puentes de bonding → si una fase toca la bandeja, dispara el breaker.
 - **Tierra día 2 (TIA-607):** SBB por piso → TBB (columna) → PBB en TER → TBC → electrodo de tierra; BBC = bonding del troncal.
 - **Instalación troncal (5-48/5-49):** igual a cable típico pero cuidando conectores; vías con espacio para agarre de tracción; longitud A→B + holgura mínima (exceso = problema de almacenaje).
