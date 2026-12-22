@@ -658,6 +658,8 @@ Cierra el bloque del día 1 sobre lanes/velocidad por carril (diapositivas 12–
 
 Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
 
+- **GFC = Gigabit Fibre Channel** (velocidad de la generación en Gb/s): **8GFC = 8 Gb/s**, **16GFC = 16 Gb/s**, **32GFC = 32 Gb/s**, 64GFC, 128GFC, 256GFC. En el nombre del producto se escribe con la velocidad en Mbps/Gbps: `800` = 8GFC, `1600` = 16GFC, `3200` = 32GFC. `[?]` confirmar si el instructor definió también **ISL** (Inter-Switch Link) e **ISL2** de la fila 10GFC (ISL2).
+
 **1) Velocidad de aplicación**
 - **3200** = 32GFC · **1600** = 16GFC · **800** = 8GFC
 
