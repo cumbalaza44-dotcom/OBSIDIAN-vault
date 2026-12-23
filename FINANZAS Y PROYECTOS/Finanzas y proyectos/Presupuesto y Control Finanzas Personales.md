@@ -144,48 +144,48 @@ Semáforo: 🟢 <90% · 🟡 90–100% · 🔴 >100%
 
 ### Dic 1–22
 
-| Fecha | Concepto | Categoría | Monto |
-|---|---|---|---:|
-| 01/12 | Casco de seguridad | Variables | $40.000 |
-| 01/12 | Comida calle | Variables | $17.000 |
-| 02/12 | Comida calle | Variables | $6.000 |
-| 03/12 | Barbería | Barbería | $25.000 |
-| 03/12 | Mantenimiento moto | Variables | $100.000 |
-| 03/12 | Comida calle | Variables | $67.000 |
-| 04/12 | Mercado | Alimentación | $300.000 |
-| 06/12 | Comida calle | Variables | $16.000 |
-| 07/12 | Comida calle | Variables | $8.000 |
-| 09/12 | OpenRouter modelos IA | Hetzner + OpenRouter | $21.000 |
-| 09/12 | Comida calle | Variables | $21.000 |
-| 09/12 | Casco nuevo (reposición) | Colchón $315.000 + Semillas $315.000 | $630.000 |
-| 09/12 | Casco nuevo — saldos restantes de bolsillos | Semillas $345.000 + Colchón $85.000 + Buffer $46.000 | $476.000 |
-| 10/12 | Impuesto gobierno | Servicios | $2.000 |
-| 10/12 | Internet hogar | Servicios | $60.000 |
-| 10/12 | Tienda | Variables | $10.000 |
-| 11/12 | Restaurante | Variables | $4.000 |
-| 11/12 | Comida calle | Variables | $48.000 |
-| 12/12 | Preservativos | Variables | $12.000 |
-| 12/12 | Comida panadería | Variables | $12.000 |
-| 12/12 | Buñuelos | Variables | $10.000 |
-| 12/12 | Gimnasio | Gym | $80.000 |
-| 13/12 | Repuesto cauchos de campana | Variables | $24.000 |
-| 13/12 | Kit de rastra moto (sin montar) | Variables | $120.000 |
-| 15/12 | Mano de obra mecánico (cauchos campana + vainera) | Variables | $40.000 |
-| 15/12 | Jugos | Variables | $15.000 |
-| 15/12 | Arriendo | Arriendo | $550.000 |
-| 15/12 | Jabón | Variables | $10.200 |
-| 15/12 | Impuesto gobierno | Servicios | $5.000 |
-| 16/12 | Combustible | Combustible | $60.000 |
-| 16/12 | Domicilio medicamentos | Variables | $15.000 |
-| 18/12 | Pizza con compañeros | Variables | $95.000 |
-| 18/12 | Parqueadero | Variables | $20.000 |
-| 19/12 | Almuerzo con hermano | Variables | $36.000 |
-| 19/12 | Extensión + broca (mejoras hogar, TV) | Buffer hogar | $19.000 |
-| 20/12 | Comida calle | Variables | $21.000 |
-| 20/12 | Conectividad / redes | Telefonía móvil | $12.000 |
-| 20/12 | Pago de servicios | Servicios | $110.000 |
-| 20/12 | Barbería | Barbería | $25.000 |
-| 22/12 | Parqueadero (exámenes médicos) | Variables | $10.000 |
+| Fecha | Concepto                                          | Categoría                                            |    Monto |
+| ----- | ------------------------------------------------- | ---------------------------------------------------- | -------: |
+| 01/12 | Casco de seguridad                                | Variables                                            |  $40.000 |
+| 01/12 | Comida calle                                      | Variables                                            |  $17.000 |
+| 02/12 | Comida calle                                      | Variables                                            |   $6.000 |
+| 03/12 | Barbería                                          | Barbería                                             |  $25.000 |
+| 03/12 | Mantenimiento moto                                | Variables                                            | $100.000 |
+| 03/12 | Comida calle                                      | Variables                                            |  $67.000 |
+| 04/12 | Mercado                                           | Alimentación                                         | $300.000 |
+| 06/12 | Comida calle                                      | Variables                                            |  $16.000 |
+| 07/12 | Comida calle                                      | Variables                                            |   $8.000 |
+| 09/12 | OpenRouter modelos IA                             | Hetzner + OpenRouter                                 |  $21.000 |
+| 09/12 | Comida calle                                      | Variables                                            |  $21.000 |
+| 09/12 | Casco nuevo (reposición)                          | Colchón $315.000 + Semillas $315.000                 | $630.000 |
+| 09/12 | Casco nuevo — saldos restantes de bolsillos       | Semillas $345.000 + Colchón $85.000 + Buffer $46.000 | $476.000 |
+| 10/12 | Impuesto gobierno                                 | Servicios                                            |   $2.000 |
+| 10/12 | Internet hogar                                    | Servicios                                            |  $60.000 |
+| 10/12 | Tienda                                            | Variables                                            |  $10.000 |
+| 11/12 | Restaurante                                       | Variables                                            |   $4.000 |
+| 11/12 | Comida calle                                      | Variables                                            |  $48.000 |
+| 12/12 | Preservativos                                     | Variables                                            |  $12.000 |
+| 12/12 | Comida panadería                                  | Variables                                            |  $12.000 |
+| 12/12 | Buñuelos                                          | Variables                                            |  $10.000 |
+| 12/12 | Gimnasio                                          | Gym                                                  |  $80.000 |
+| 13/12 | Repuesto cauchos de campana                       | Variables                                            |  $24.000 |
+| 13/12 | Kit de rastra moto (sin montar)                   | Variables                                            | $120.000 |
+| 15/12 | Mano de obra mecánico (cauchos campana + vainera) | Variables                                            |  $40.000 |
+| 15/12 | Jugos                                             | Variables                                            |  $15.000 |
+| 15/12 | Arriendo                                          | Arriendo                                             | $550.000 |
+| 15/12 | Jabón                                             | Variables                                            |  $10.200 |
+| 15/12 | Impuesto gobierno                                 | Servicios                                            |   $5.000 |
+| 16/12 | Combustible                                       | Combustible                                          |  $60.000 |
+| 16/12 | Domicilio medicamentos                            | Variables                                            |  $15.000 |
+| 18/12 | Pizza con compañeros                              | Variables                                            |  $95.000 |
+| 18/12 | Parqueadero                                       | Variables                                            |  $20.000 |
+| 19/12 | Almuerzo con hermano                              | Variables                                            |  $36.000 |
+| 19/12 | Extensión + broca (mejoras hogar, TV)             | Buffer hogar                                         |  $19.000 |
+| 20/12 | Comida calle                                      | Variables                                            |  $21.000 |
+| 20/12 | Conectividad / redes                              | Telefonía móvil                                      |  $12.000 |
+| 20/12 | Pago de servicios                                 | Servicios                                            | $110.000 |
+| 20/12 | Barbería                                          | Barbería                                             |  $25.000 |
+| 22/12 | Parqueadero (exámenes médicos)                    | Variables                                            |  $10.000 |
 
 **Total del ciclo: $4.213.600** · Nov 25–30: $1.061.400 · Dic 1–22: $3.152.200
 
