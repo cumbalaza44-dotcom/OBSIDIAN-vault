@@ -48,6 +48,8 @@ Reglas del CP en oficina abierta: **FD/HC → CP mínimo 15 m** y **CP → salid
 Un canal puede tener hasta **4 conexiones**: patch cord (TO), patch panel o CP… y también `90 m + 2 patch cords` de 5 m. Más de 4 conexiones ya no cumple el modelo de canal de TIA y hay que justificarlo por atenuación.
 
 ### 10. Frecuencia máxima de Cat 6A → **D) 500 MHz** ✅
+
+mD.KJADSNF-ER
 - Cat 5e: 100 MHz · Cat 6: 250 MHz · **Cat 6A: 500 MHz** (hasta 10GBASE-T a 100 m).
 - "1000 MHz" no corresponde a ninguna categoría de cobre de este estándar.
 
