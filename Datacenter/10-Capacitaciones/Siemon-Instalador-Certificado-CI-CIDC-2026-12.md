@@ -59,6 +59,53 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 ### Terminaciones de cobre
 - *(Sin láminas propias en el día 1; el tema 2 del programa se desarrolla en el día 2: jack blindado Cat 6A, MPTL, Z-PLUG, limpieza y pruebas.)*
 
+### Diapositivas 2–5 — bloque intermedio sin captura (reconstruido) `[D: deck fuente — no fotografiado en clase]`
+
+> No se tomaron fotos de las láminas 2–5 entre la introducción (1) y la energía por bastidor (6). Se reconstruye su contenido con la **misma presentación del instructor**: «Cómo actualizar su Data Center para interconexión de equipos de IA», Nelson Farfán, Siemon (deck BICSI CALA 2025). `[?]` El orden exacto y los números de lámina pueden variar respecto al salón.
+
+#### Terminología en IA
+
+- **GPU** = unidad de procesamiento de gráficos (el acelerador; en Gaudi 3 hay 8 por nodo).
+- **Nodo** = servidor con **varias GPU** instaladas.
+- **HCA** = *Host Channel Adapter* — la «NIC» del servidor que acepta transceptores o conexiones DAC/AOC (InfiniBand).
+- **CPU / TPU / ALU** — procesador general / unidad de tensor / unidad aritmético-lógica.
+- **IBTA / UEC** — InfiniBand Trade Association / Ultra Ethernet Consortium (dos consorcios que empujan los protocolos de la red de cómputo).
+- **RDMA / RoCE** — acceso directo a memoria remota / RDMA sobre Ethernet convergente.
+- **NPU / SoC** — unidad de procesamiento neuronal / sistema en chip.
+- `[criterio]` Para el cableado lo que importa: la **HCA** es quien «ve» el transceptor; si el HCA es IB, el DAC/AOC debe ser **IBTA**; si es Ethernet, RDMA (RoCE).
+
+#### InfiniBand — protocolos y velocidades
+
+| Nombre de la aplicación | Nombre de la tasa | Velocidad por lane | Enlace 4× |
+|---|---|---|---|
+| Single Data Rate | **SDR** | 2.5 Gb/s | 10 Gb/s |
+| Double Data Rate | **DDR** | 5 Gb/s | 20 Gb/s |
+| Quad Data Rate | **QDR** | 10 Gb/s | 40 Gb/s |
+| Fourteen Data Rate | **FDR** | 14 Gb/s | 56 Gb/s |
+| Enhanced Data Rate | **EDR** | 25 Gb/s | 100 Gb/s |
+| Higher Data Rate | **HDR** | 50 Gb/s | 200 Gb/s |
+| Next Data Rate | **NDR** | 100 Gb/s | 400 Gb/s |
+| Extended Data Rate | **XDR** | 200 Gb/s | 800 Gb/s |
+| Global Data Rate | **GDR** | 400 Gb/s | 1.6 Tb/s |
+
+- Nota de la lámina: también existe **enlace 2×** (p. ej. HDR 100G, NDR 200G).
+- `[criterio]` La columna «4×» es el puerto típico de cómputo (4 lanes por enlace); el **XDR 4× = 800G** es el mismo 800G que aparece en Gaudi 3 con **OSFP 800GbE** → el cableado de fibra es el mismo entre InfiniBand y Ethernet.
+
+#### Estándares dedicados a Data Center
+
+- **ANSI/TIA-942-C** — infraestructura de telecomunicaciones para data centers (tiers I–IV).
+- **ISO/IEC 24764** — cableado genérico para instalaciones de data centers.
+- **ISO 22237 (2018/2021, 7 secciones)** — instalaciones e infraestructuras del data center.
+- **ICREA-131-2023** (rev. 2025) — norma internacional para la construcción de centros de proceso de datos.
+- **ANSI/BICSI-002** — mejores prácticas de diseño e implementación del data center (ed. 2024).
+- **ANSI/TIA-5017** — *Telecommunications Physical Network Security Standard*.
+- También se menciona el **Ethernet Alliance Roadmap** (hoja de ruta de velocidades Ethernet) y la velocidad creciente de los servidores de IA.
+
+#### Cableado de datos y distribución eléctrica
+
+- El cableado se puede instalar **por la parte superior** (bandejas, facilita el acceso) o **bajo piso** (facilita la operación).
+- `[criterio]` En IA manda la **distribución eléctrica**: cada gabinete pasa de 5–10 kW clásicos a 40–100+ kW con refrigeración líquida; de ahí que la lámina anterior (6) hable de **KW máx. por bastidor** y de más EoR/MoR.
+
 ### Energía y refrigeración — KW máx. por bastidor (chips NVIDIA) `[V: diapositiva 6, día 1]`
 
 ![[fotos/dia1-02-kw-max-por-bastidor-nvidia.png]]
@@ -1331,6 +1378,7 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Tiers TIA-942:** I Basic (1 ruta, sin redundancia) · II Redundant (N+1, 1 ruta) · III Concurrently Maintainable (2 rutas, mantiene sin parar) · IV Fault Tolerant (2 rutas activas independientes).
 - **BICSI 002:** 5 clases de disponibilidad **Class 0–4** (0 ruta única incompleta · 1 ruta única sin redundancia · 2 redundante N+1 · 3 concurrently maintainable · 4 fault tolerant); Class 1–4 ≈ Tier I–IV · y confiabilidad **F0–F4**.
 - **Tierras (TIA-607):** cada rack con **rack bonding conductor** (cobre verde, ~6 AWG) a la barra (TGB/TMGB), nunca en cadena; **≤5 Ω** entre puntos del sistema; todo equipo y rack aterrizados.
+- **InfiniBand (2–5):** SDR 10G · DDR 20G · QDR 40G · FDR 56G · EDR 100G · HDR 200G · NDR 400G · XDR 800G · GDR 1.6T (enlace 4×; por lane: 2.5→400 Gb/s).
 - **Transceptores:** SFP 1× (hasta 25G) · **SFP DD 2×** (50/100G) · QSFP 4× · **QSFP-DD 8×** en jaula QSFP (400/800G) · **OSFP 8×**, más grande y térmico (800G/1.6T 8×200G). La jaula del puerto manda.
 - **Fibre Channel:** Gen 3–9 (10GFC→256GFC), P = paralelo 8 fibras (6P 128G / 7P 256G); nomenclatura `800-SM-LC-S` = velocidad-medio-transceiver-distancia; Brocade X7 hasta 512 puertos 64G.
 - **RoCE:** RDMA sobre Ethernet convergente — mueve datos memoria-a-memoria con el NIC/controlador, sin copias TCP/IP; latencia < 1 µs; todas las velocidades de Ethernet.
