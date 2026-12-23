@@ -65,4 +65,5 @@ tags: [datacenter, siemon, certificacion, examen, evaluacion]
 - **MPTL** (sección del Día 2) y **Z-PLUG 45°/90°** (diapositiva de muestras del Día 2).
 
 ## Relacionadas
+- [[Siemon-Evaluacion-35-preguntas-explicadas]] — cada pregunta desarrollada con su porqué y distractores
 - [[Siemon-Instalador-Certificado-CI-CIDC-2026-12]]
