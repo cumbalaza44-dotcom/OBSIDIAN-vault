@@ -29,7 +29,7 @@ tags: [finanzas, presupuesto, bolsillos]
 
 ## 📊 Estado del ciclo
 
-**22/12 · ciclo 25 Nov – 25 Dic (faltan 3 días)**
+**23/12 · ciclo 25 Nov – 25 Dic (faltan 2 días)**
 
 | Concepto | Valor |
 |---|---:|
@@ -41,8 +41,8 @@ tags: [finanzas, presupuesto, bolsillos]
 | Diferencia por explicar | $503.600 ⚠️ |
 
 - **Ingresos:** salario base $3.300.000 + prima laboral $1.390.000 (11/12).
-- **Sobregiros:** brutos $1.055.600 (Variables $1.007.100 + Servicios $48.500) − $142.000 sin usar (gym $50.000 · móvil $3.000 · hetzner $39.000 · formación $50.000) = **faltante neto $913.600**, cubierto por la prima y el saldo.
-- **🔴 Bolsillos pasados:** Variables $1.207.100 / $200.000 (604%) · Servicios $178.500 / $130.000 (137%).
+- **Sobregiros:** brutos $1.055.600 (Variables $827.100 + Servicios $48.500 + Deuda $180.000) − $142.000 sin usar (gym $50.000 · móvil $3.000 · hetzner $39.000 · formación $50.000) = **faltante neto $913.600**, cubierto por la prima y el saldo.
+- **🔴 Bolsillos pasados:** Variables $1.027.100 / $200.000 (514%) · Deuda $630.000 / $450.000 (140%) · Servicios $178.500 / $130.000 (137%).
 - **Por confirmar:** Hetzner ($50.000 dicho vs $39.000 libro) · saldo reportado $980.000 vs $476.400 del libro.
 
 > [!warning] Cuadre pendiente (20/12)
@@ -82,12 +82,12 @@ Semáforo: 🟢 <90% · 🟡 90–100% · 🔴 >100%
 | Alimentación | $400.000 | $400.000 | $0 | 100% | 🟡 |
 | Servicios | $130.000 | $178.500 | −$48.500 | 137% | 🔴 |
 | Combustible | $120.000 | $120.000 | $0 | 100% | 🟡 |
-| Deuda | $450.000 | $450.000 | $0 | 100% | 🟡 |
+| Deuda | $450.000 | $630.000 | −$180.000 | 140% | 🔴 |
 | Gym | $130.000 | $80.000 | $50.000 | 62% | 🟢 |
 | Telefonía móvil | $35.000 | $32.000 | $3.000 | 91% | 🟡 |
 | Hetzner + OpenRouter | $60.000 | $21.000 | $39.000 | 35% | 🟢 |
 | Barbería | $50.000 | $50.000 | $0 | 100% | 🟡 |
-| **Subtotal fijos** | **$1.925.000** | **$1.881.500** | **$43.500** | **98%** | 🟡 |
+| **Subtotal fijos** | **$1.925.000** | **$2.061.500** | **−$136.500** | **107%** | 🔴 |
 
 ### 🌱 Crecimiento — $1.375.000
 
@@ -95,10 +95,10 @@ Semáforo: 🟢 <90% · 🟡 90–100% · 🔴 >100%
 |---|---:|---:|---:|---:|:--:|
 | Semillas | $660.000 | $660.000 | $0 | 100% | 🟡 |
 | Colchón (aporte) | $400.000 | $400.000 | $0 | 100% | 🟡 |
-| Variables | $200.000 | $1.207.100 | −$1.007.100 | 604% | 🔴 |
+| Variables | $200.000 | $1.027.100 | −$827.100 | 514% | 🔴 |
 | Buffer hogar | $65.000 | $65.000 | $0 | 100% | 🟡 |
 | Formación | $50.000 | $0 | $50.000 | 0% | 🟢 |
-| **Subtotal crecimiento** | **$1.375.000** | **$2.332.100** | **−$957.100** | **170%** | 🔴 |
+| **Subtotal crecimiento** | **$1.375.000** | **$2.152.100** | **−$777.100** | **157%** | 🔴 |
 
 ### Total del ciclo
 
@@ -129,7 +129,7 @@ Semáforo: 🟢 <90% · 🟡 90–100% · 🔴 >100%
 | 26/11 | Pago deuda madre | Deuda | $150.000 |
 | 27/11 | Pago moto | Deuda | $300.000 |
 | 27/11 | Comida calle | Variables | $10.000 |
-| 27/11 | Pago Don Iván | Variables | $180.000 |
+| 27/11 | Pago Don Iván (préstamo devuelto) | Deuda | $180.000 |
 | 27/11 | Impresión 3D | Variables | $20.000 |
 | 28/11 | Comida calle | Variables | $5.000 |
 | 28/11 | Cable | Variables | $40.000 |
@@ -210,9 +210,9 @@ Semáforo: 🟢 <90% · 🟡 90–100% · 🔴 >100%
 ### La foto
 
 - Gasto **$4.213.600** contra ingreso base **$3.300.000** = **128%**. El ciclo solo cerró en positivo por la **prima ($1.390.000)**. Sin prima, el déficit era **−$913.600**: más de lo que había en cuenta. **La prima tapó la hemorragia, no la curó.**
-- **Variables: $1.207.100 contra un tope de $200.000 = 604%.** Es el desfase central. Desglose: **comida fuera $476.900 (40%)** · **moto $324.000 (27%)** · casa/salud/otros $216.200 (18%) · préstamo a Don Iván $180.000 (15%, debe retornar).
+- **Variables: $1.027.100 contra un tope de $200.000 = 514%.** Es el desfase central. Desglose: **comida fuera $476.900 (46%)** · **moto $324.000 (32%)** · casa/salud/otros $226.200 (22%).
 - **Servicios 137%** ($178.500 / $130.000): solo internet ($60.000) + pago de servicios ($110.000) ya suman $170.000 → **el tope nace mal calibrado**, no es un exceso de consumo.
-- **Fijos al 98%**: la estructura se come casi todo el ingreso (Arriendo 100%, Alimentación 100%, Deuda 100%, Barbería 100%, Combustible 100%, Móvil 91%).
+- **Fijos al 107%**: la estructura se come casi todo el ingreso (Deuda 140%, Arriendo 100%, Alimentación 100%, Barbería 100%, Combustible 100%, Móvil 91%).
 - **Semillas $660.000 y Colchón $400.000: consumidos al 100% en el casco** (junto con el Buffer): el capital de crecimiento terminó subsidiando la vida diaria. Se rompió la regla "Semillas no se toca".
 - **Casco = $1.106.000 efectivos:** los $630.000 anotados + $476.000 de saldos restantes de Semillas, Colchón y Buffer que también se tomaron para reponerlo. Nada queda allí.
 - **Fuga de Hetzner:** hay $50.000 en el bolsillo y el libro dice $39.000 → ~$11.000 sin explicar = registro incompleto.
@@ -303,7 +303,7 @@ El ciclo 25 Nov–25 Dic fue un mes de **gasto pagado con la prima**: 128% del p
 
 ## 🏦 Seguimiento de deuda y acumulados
 
-- **Deuda:** cuota $450.000/mes · pagado este ciclo $450.000 (madre $150.000 + moto $300.000) · cuotas restantes ~24 (por confirmar) · saldo y tasa por confirmar.
+- **Deuda:** cuota $450.000/mes · pagado este ciclo $630.000 (madre $150.000 + moto $300.000 + Don Iván $180.000 — préstamo devuelto, fuera de cuota) · cuotas restantes ~24 (por confirmar) · saldo y tasa por confirmar.
 - **Colchón:** meta $1.925.000 · apartado $0 · aporte $400.000/mes · este ciclo se usó $400.000 (casco).
 - **Semillas:** aporte $660.000/mes · este ciclo se usó $660.000 (casco) · acumulado sin registro aún.
 - **Cámara:** $3.500.000 · acumulado $0 (nace 20/12).
@@ -312,6 +312,7 @@ El ciclo 25 Nov–25 Dic fue un mes de **gasto pagado con la prima**: 128% del p
 
 ## 📚 Historial de cruces
 
+- **23/12:** reclasificación — Pago Don Iván $180.000 pasó de Variables a Deuda (fue devolución de un préstamo que Don Iván le hizo a Mr. Jair, no un gasto). Variables $1.027.100 (514%) · Deuda $630.000 (140%) · totales sin cambio ($4.213.600)
 - **22/12:** ingreso total $4.690.000 − gasto $4.213.600 = **$476.400** vs dictado $980.000 ($830.000 cuenta + $150.000 bolsillos) → faltan $503.600 por identificar
 - **20/12:** ingreso total $4.690.000 − gasto $4.203.600 = **$486.400** vs dictado $980.000 → faltaban $493.600 por identificar
 - **06/12:** saldo real en cuenta $1.707.000 verificado · gasto registrado $1.603.400 · diferencia +$10.400 (0,6%) ✅
