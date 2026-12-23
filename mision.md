@@ -25,10 +25,8 @@ source: "Mr. Jair — iOS / Telegram"
 ### 🔁 ARRASTRES (Mar 22/12)
 - [>] 22/12 💰 Presupuesto — cerrar bolsillo del TV + registrar pizzas y moto
 - [>] 22/12 🗂️ Notas Fabricato — los 5 pendientes de [[tarjetas-fabricato]] (con planos al frente)
-- [>] 22/12 📢 Nicho Fitness — decisión final o archivar Fase 1
 
 ### 📦 PRIORIDAD DEL DÍA
-- [ ] 🔬 Prototipo X — decidir sensor o pausar formal
 - [ ] 📱 SIM Card — gestión y comparación de operadores (prepago, cobertura, velocidad): evaluar Tigo, Claro, Movistar vs. alternativas y elegir la que más convenga
 
 ---
@@ -38,7 +36,6 @@ source: "Mr. Jair — iOS / Telegram"
 > Jueves 24/12 — Arrastres de Miércoles 23 + prioridad del día.
 
 ### 🔁 ARRASTRES (Mié 23/12)
-- [>] 22/12 📢 Nicho Fitness — decisión final o archivar Fase 1
 
 ### 📦 PRIORIDAD DEL DÍA
 - [ ] 📱 SIM Card — gestión y comparación de operadores (prepago, cobertura, velocidad): evaluar Tigo, Claro, Movistar vs. alternativas y elegir la que más convenga *(si no cierra hoy)*
@@ -77,12 +74,13 @@ _ (sin registros — arranca 9/12)_
 |---|-----------|-----|----------|--------|
 | 1 | 💰 Presupuesto — cerrar bolsillo TV + registrar pizzas y moto | Lun 21 | Admin/Hogar | [>] 22/12 arrastra a 23/12 |
 | 2 | 🗂️ Notas Fabricato — 5 pendientes tarjetas-fabricato | Lun 21 | Datacenter | [>] 22/12 arrastra a 23/12 |
-| 3 | 📢 Meta Ads — Nicho Fitness: decisión final o archivar | Mar 22 | Meta Ads | [>] 22/12 arrastra a 23/12 |
-| 4 | 🔬 Prototipo X — decidir sensor o pausar formal | Mié 23 | Prototipo X | ⏳ pendiente |
+| 3 | 📢 Meta Ads — Nicho Fitness: decisión final o archivar | Mar 22 | Meta Ads | 📦 archivada 23/12 — ya archivada 18/12 y reapareció; se archiva definitivamente |
+| 4 | 🔬 Prototipo X — decidir sensor o pausar formal | Mié 23 | Prototipo X | 📦 archivada 23/12 — ya archivada 18/12; pausa formal |
 | 5 | 🏋️📚💊 Hábitos — Gimnasio + Lectura + Creatina | Vie 25 | Hábitos | ⏳ pendiente |
 | 6 | 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 | Sáb 26 | General | ⏳ pendiente |
 
-> 💡 Máximo 1 tarea nueva por proyecto. Si Lunes–Martes no cierra Presupuesto/Fabricato/nicho, se archivan y se libera carga.
+> 💡 Máximo 1 tarea nueva por proyecto. Si Lunes–Martes no cierra Presupuesto/Fabricato, se archivan y se libera carga.
+> 📦 23/12: **Nicho Fitness** y **Prototipo X** ya estaban archivadas (18/12) y reaparecieron en S9 → **archivadas definitivamente**. Regla: una prioridad archivada no vuelve sin decisión explícita.
 
 ---
 
@@ -274,7 +272,7 @@ _ (sin registros — arranca 9/12)_
 
 - [x] Balancear ingresos
 - [ ] Ajustar proyecciones si es necesario
-- [ ] Distribuir $1.050.000 restantes
+- [x] Distribuir $1.050.000 restantes (1/12)
 
 ### 🛒 E-Commerce & Marketing
 
@@ -300,8 +298,8 @@ _ (sin registros — arranca 9/12)_
 ### 🏠 Hogar
 - [x] Organizar habitación
 - [x] Organizar y limpiar hogar
-- [ ] Lavar prendas
-- [ ] Comprar aceite de coco
+- [x] Lavar prendas (18/12)
+- [x] Comprar aceite de coco (18/12)
 - [ ] Ciclo de trabajo
 - [ ] Rediseño para plan de mejora
 
