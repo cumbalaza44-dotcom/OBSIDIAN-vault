@@ -1023,6 +1023,18 @@ Formato: **`800-SM-LC-S`** = Velocidad – Medio – Transceiver – Distancia.
   - Si se usan solventes "húmedos", **terminar con el método de limpieza "en seco"** — un proceso **"húmedo" → "seco"** es el más efectivo.
 - Foto: limpiador one-click (arriba) y bastones azules de limpieza; kit con solventes y paños.
 
+#### Contaminación cruzada y qué limpiar cuando falla la prueba `[V: dictado + práctica, día 2]` `[criterio]`
+
+- **¿Un conector MPO sucio ensucia el puerto?** **Sí.** Al acoplar, el polvo/aceite de la cara del conector **se transfiere al adaptador y al otro conector** (y de ahí a todo lo que se conecte después) — la contaminación es reversible en ambos sentidos. Por eso nunca se acopla sin inspeccionar/limpiar, y tras una prueba fallida **no se re-acopla el mismo conector sucio** contra el puerto limpio.
+- **Si la prueba falla: ¿limpiar uno o ambos?** **Ambos**, siempre: los **dos extremos** del enlace (o de los cordones de prueba) **y** el adaptador/puerto. La pérdida alta puede venir de cualquiera de las dos caras, y si limpia una sola, la sucia vuelve a contaminar a la otra al acoplar.
+- **Secuencia recomendada:**
+  1. Retirar cordones de prueba y limpiar **extremo del enlace A y B** (húmedo→seco si hay contaminación persistente, 8.24/8.25).
+  2. Limpiar **ambos cordones de prueba** (los del certificador también se contaminan y dan falsos fallos en todos los hilos siguientes).
+  3. Limpiar el **adaptador/puerto** con limpiador MPO específico (bastoncillo de anchо correcto; no reutilizar).
+  4. **Inspeccionar** con videomicroscopio (IEC 61300-3-35) y solo entonces **re-probar**.
+  5. Si sigue fallando tras limpiar ambos y el adaptador → sospechar **férula dañada, polaridad/tipo equivocado o presupuesto de atenuación**, no seguir limpiando.
+- **Regla rápida de piso:** *"un conector sucio ensucia todo lo que toca"* → limpiar **antes de cada acople**, y tras cada **falla** limpiar **los dos lados + el adaptador**.
+
 ### Conjuntos de cables troncales — medición de la longitud `[V: diapositiva, día 2]`
 
 ![[fotos/dia2-14-conjuntos-cables-troncales.png]]
