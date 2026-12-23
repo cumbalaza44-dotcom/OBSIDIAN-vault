@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `22 Dic 2026 — 01:00 (Rolloque Silencioso H.E.L.E.N.)`
+### Última actualización: `23 Dic 2026 — 01:00 (Rolloque Silencioso H.E.L.E.N.)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
@@ -19,25 +19,29 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Martes 22/12
-> Martes 22/12 — Meta Ads: nicho Fitness decisión final.
+## 🔥 HOY — Miércoles 23/12
+> Miércoles 23/12 — Arrastres de Martes 22 + prioridad del día.
 
-### 📢 META ADS
-- [ ] 📢 Nicho Fitness — decisión final o archivar Fase 1
-
----
-
-## 📅 MAÑANA — Miércoles 23/12
-
-> Miércoles 23/12 — Arrastres de Lunes 21 + prioridad del día.
-
-### 🔁 ARRASTRES (Lun 21/12)
-- [>] 21/12 💰 Presupuesto — cerrar bolsillo del TV + registrar pizzas y moto
-- [>] 21/12 🗂️ Notas Fabricato — los 5 pendientes de [[tarjetas-fabricato]] (con planos al frente)
+### 🔁 ARRASTRES (Mar 22/12)
+- [>] 22/12 💰 Presupuesto — cerrar bolsillo del TV + registrar pizzas y moto
+- [>] 22/12 🗂️ Notas Fabricato — los 5 pendientes de [[tarjetas-fabricato]] (con planos al frente)
+- [>] 22/12 📢 Nicho Fitness — decisión final o archivar Fase 1
 
 ### 📦 PRIORIDAD DEL DÍA
 - [ ] 🔬 Prototipo X — decidir sensor o pausar formal
 - [ ] 📱 SIM Card — gestión y comparación de operadores (prepago, cobertura, velocidad): evaluar Tigo, Claro, Movistar vs. alternativas y elegir la que más convenga
+
+---
+
+## 📅 MAÑANA — Jueves 24/12
+
+> Jueves 24/12 — Arrastres de Miércoles 23 + prioridad del día.
+
+### 🔁 ARRASTRES (Mié 23/12)
+- [>] 22/12 📢 Nicho Fitness — decisión final o archivar Fase 1
+
+### 📦 PRIORIDAD DEL DÍA
+- [ ] 📱 SIM Card — gestión y comparación de operadores (prepago, cobertura, velocidad): evaluar Tigo, Claro, Movistar vs. alternativas y elegir la que más convenga *(si no cierra hoy)*
 
 ---
 
@@ -71,9 +75,9 @@ _ (sin registros — arranca 9/12)_
 
 | # | Prioridad | Día | Proyecto | Estado |
 |---|-----------|-----|----------|--------|
-| 1 | 💰 Presupuesto — cerrar bolsillo TV + registrar pizzas y moto | Lun 21 | Admin/Hogar | [>] 21/12 arrastra a 22/12 |
-| 2 | 🗂️ Notas Fabricato — 5 pendientes tarjetas-fabricato | Lun 21 | Datacenter | [>] 21/12 arrastra a 22/12 |
-| 3 | 📢 Meta Ads — Nicho Fitness: decisión final o archivar | Mar 22 | Meta Ads | ⏳ hoy 22/12 |
+| 1 | 💰 Presupuesto — cerrar bolsillo TV + registrar pizzas y moto | Lun 21 | Admin/Hogar | [>] 22/12 arrastra a 23/12 |
+| 2 | 🗂️ Notas Fabricato — 5 pendientes tarjetas-fabricato | Lun 21 | Datacenter | [>] 22/12 arrastra a 23/12 |
+| 3 | 📢 Meta Ads — Nicho Fitness: decisión final o archivar | Mar 22 | Meta Ads | [>] 22/12 arrastra a 23/12 |
 | 4 | 🔬 Prototipo X — decidir sensor o pausar formal | Mié 23 | Prototipo X | ⏳ pendiente |
 | 5 | 🏋️📚💊 Hábitos — Gimnasio + Lectura + Creatina | Vie 25 | Hábitos | ⏳ pendiente |
 | 6 | 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 | Sáb 26 | General | ⏳ pendiente |
