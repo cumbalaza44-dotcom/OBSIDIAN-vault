@@ -61,7 +61,7 @@ tags: [datacenter, capacitacion, siemon, cableado-estructurado, certificacion]
 
 ### Diapositivas 2–5 — bloque intermedio sin captura (reconstruido) `[D: deck fuente — no fotografiado en clase]`
 
-> No se tomaron fotos de las láminas 2–5 entre la introducción (1) y la energía por bastidor (6). Se reconstruye su contenido con la **misma presentación del instructor**: «Cómo actualizar su Data Center para interconexión de equipos de IA», Nelson Farfán, Siemon (deck BICSI CALA 2025). `[?]` El orden exacto y los números de lámina pueden variar respecto al salón.
+> No se tomaron fotos de las láminas 2–5 entre la introducción (1) y la energía por bastidor (6). Se reconstruye su contenido con la **misma presentación del instructor**: «Cómo actualizar su Data Center para interconexión de equipos de IA», Nelson Farfán, Siemon (deck BICSI CALA 2025, https://bicsi-cala.org/wp-content/uploads/2025/11/4_SIEMON_Como-Actualizar-su-Data-Center-para-interconexion-de-equipos-de-AI.pdf). `[?]` El orden exacto y los números de lámina pueden variar respecto al salón.
 
 #### Terminología en IA
 
