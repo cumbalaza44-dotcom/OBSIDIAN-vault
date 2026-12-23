@@ -495,6 +495,23 @@ Fuente: *NVIDIA Interconnect Cabling Requirements for InfiniBand NDR/XDR and 400
 - Diagrama: **TR (Telecommunication Room)**: FD/HC → *Horizontal Cross-connect* → cable horizontal (**H**) → **MUTOA** → *Work Area Cables* (**W**) → equipos; **C** = largo del work area cable, **máx. 20 m** en el MUTOA (etiqueta "20m Max").
 - Idea: en oficina abierta los outlets se agrupan en un MUTOA (punto multiusuario) y los work area cords llegan a los puestos; por eso se etiqueta el máximo y se ubica en sitio fijo accesible.
 
+### Punto de consolidación (CP) — qué se conecta y qué no `[D: norma — ANSI/TIA-568.1-E / TIA-569]`
+
+- **Qué es:** un **conector fijo opcional** dentro del subsistema horizontal (Subsystem 1), **pasivo**, que sirve un racimo de áreas de trabajo (máx. **12 work areas**).
+- **Sí se puede:**
+  - Terminar el **cable horizontal** (par trenzado balanceado; fibra según TIA-568.3) en **jacks, panel de parcheo o bloque de conexión** (conector tipo **hembra** de interconexión).
+  - Conectar **interconexión** aguas abajo hacia el **MUTOA / EO / TO** del área de trabajo (cable horizontal CP→TO, **mín. 5 m**) con los componentes de TIA-568.2/568.3.
+  - Ubicarlo en **columna de edificio o muro permanente**, totalmente accesible (se admite en cielo falso o piso técnico si es registrable); opcionalmente en mobiliario **fijado** a la estructura.
+- **No se puede:**
+  - **Cross-connect / patch cords** dentro del CP: la conexión debe ser **interconexión**, no cruzada.
+  - **Equipo activo** (switches, extenders, inyectores PoE) ni conectar **dispositivos directamente** al conector del CP (CP → MUTOA/EO → equipo).
+  - **Más de un CP** en el mismo tramo horizontal (`no more than one CP connector in the same link`).
+  - Mezclar **CP + punto de transición (TP)** ni **CP + HCP** (cross-connect horizontal del TR) en el mismo enlace.
+  - **Cable backbone** ni derivar a otras áreas ajenas al racimo; no sirve de distribuidor.
+  - Ubicarlo en **mueble móvil**, áreas obstruidas o lugares sin acceso; **< 15 m** desde el FD/HC (distancia mínima para evitar NEXT/return loss por conexiones cercanas en cobre).
+- **Conteo de conexiones:** el CP es una de las **4 conexiones máx.** del canal (TO + CP + FD/panel …) y se prueba como enlace permanente; con MPTL no se usa CP.
+- **Regla de oro:** CP = **interconexión pasiva**, **un solo CP por enlace**, **≥15 m del distribuidor**, **≤12 áreas de trabajo**; si necesita flexibilidad de cambios frecuentes → MUTOA; si es reconfiguración ocasional → CP.
+
 ### Diseño de Fibra Óptica Centralizada `[V: diapositiva 31, día 1]`
 
 ![[fotos/dia1-28-diseno-fibra-optica-centralizada.png]]
@@ -1405,6 +1422,7 @@ Dos métodos aceptados (TIA-607/NEC):
 - **Conector metalizado (alta durabilidad):** cuerpo metálico en cordones de referencia Fluke (EF, OM3 50/125) — resiste ciclos de conectar/desconectar; los de campo son plásticos.
 - **Limpieza fibra (8.24/8.25):** en seco con bastoncillos antiestáticos (LC/SC/MPO/MTP); muy sucio → solvente húmedo y **siempre terminar en seco**; limpio antes de probar o usar.
 - **Limpieza (5-44/5-45):** tapas en puertos no usados y en extremos terminados; limpiar conector **y** adaptador antes de conectar (one-click / alcohol isopropílico 99 % + paño sin pelusa); inspeccionar con scope.
+- **CP (punto de consolidación):** pasivo, interconexión (sin cross-connect), 1 por enlace, ≥15 m del FD/HC, ≤12 áreas de trabajo; sin equipo activo; no se mezcla con TP ni HCP.
 - **Gabinetes (7.2/7.4/7.5):** pasillo frío/caliente ≥ **1,2 m**; gabinete **1200 mm (48 in) de fondo**; ancho > **600 mm (24 in)** para no encerrar cables tras los escapes de aire.
 - **Prueba de canal de cobre (8.12):** resultados con configuración **Canal** en el certificador (incluye patch leads + horizontal + outlets).
 - **Métodos de conexión A/B (día 2):** Método A dúplex = cordones de polaridad distinta en cada extremo + cable Type A (key up/key down en un lado); Método B dúplex = Type B + módulos de distinta polaridad en cada extremo; Método B paralelo = todos los componentes Type B, key up en todo.
