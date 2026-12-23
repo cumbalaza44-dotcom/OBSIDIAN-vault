@@ -1,6 +1,6 @@
 ---
 created: 2026-11-26
-updated: 2026-12-22
+updated: 2026-12-23
 type: proyecto
 proyecto: finanzas
 estado: activo
@@ -194,6 +194,12 @@ Semáforo: 🟢 <90% · 🟡 90–100% · 🔴 >100%
 
 > [!caution] Excluido
 > TV hogar $1.500.000 (18/12) — compra pagada por un tercero para beneficio común de la casa; no es plata de Mr. Jair y no entra en este presupuesto.
+
+> [!check] Verificado 23/12 — cierre del arrastre "bolsillo TV + pizzas y moto"
+> - **TV hogar:** excluido del ciclo (regla 11, pagado por tercero); no hay bolsillo que cerrar. El gasto asociado del hogar (extensión + broca $19.000) ya salió del **Buffer hogar** (100%).
+> - **Pizza 18/12:** registrada **$95.000** en Variables ✓
+> - **Moto:** registrado todo lo del período — 03/12 mantenimiento $100.000 · 13/12 repuesto campana $24.000 · 13/12 kit rastra $120.000 · 15/12 mano de obra $40.000 ✓
+> - Sin movimientos pendientes de registro al corte **22/12**.
 
 ---
 

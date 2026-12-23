@@ -23,7 +23,7 @@ source: "Mr. Jair — iOS / Telegram"
 > Miércoles 23/12 — Arrastres de Martes 22 + prioridad del día.
 
 ### 🔁 ARRASTRES (Mar 22/12)
-- [>] 22/12 💰 Presupuesto — cerrar bolsillo del TV + registrar pizzas y moto
+- [x] 22/12 💰 Presupuesto — bolsillo TV excluido (tercero) · pizza $95.000 y moto registrados · verificado 23/12
 - [>] 22/12 🗂️ Notas Fabricato — los 5 pendientes de [[tarjetas-fabricato]] (con planos al frente)
 
 ### 📦 PRIORIDAD DEL DÍA
