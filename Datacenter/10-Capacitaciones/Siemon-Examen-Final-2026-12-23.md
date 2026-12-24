@@ -133,6 +133,18 @@ tags: [datacenter, siemon, certificacion, examen, evaluacion]
 
 ---
 
+### Pregunta 23
+
+![[fotos/examen-08-pregunta-23.png]]
+
+| # | Pregunta | Respuesta correcta |
+|---:|---|---|
+| 23 | Cordones de par trenzado para conectar dispositivos con el SCP/HCP no deben exceder… | **5 m** |
+
+**Por qué:** el cordón de conexión del dispositivo al SCP/HCP se limita a **5 m** (salvo que se apliquen los factores de decremento del MUTOA). Es el mismo tope de 5 m del cordón de área de trabajo / patch cord.
+
+---
+
 ## Relacionadas
 - [[Siemon-Instalador-Certificado-CI-CIDC-2026-12]]
 - [[Siemon-Resumen-Evaluacion-35-preguntas]]
