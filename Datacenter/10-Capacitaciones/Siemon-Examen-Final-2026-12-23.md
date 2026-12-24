@@ -87,6 +87,18 @@ tags: [datacenter, siemon, certificacion, examen, evaluacion]
 
 ---
 
+### Pregunta 16
+
+![[fotos/examen-06-pregunta-16.png]]
+
+| # | Pregunta | Respuesta correcta |
+|---:|---|---|
+| 16 | Longitud máx. de los cordones/cables del área de trabajo (usuario individual) | **5 m** |
+
+**Por qué:** el cordón de equipo/área de trabajo (work area cord) no debe exceder **5 m**; es el mismo tope que el combinado de patch cords + cordón de equipo en el FD/HC (3.12). Opciones 1/3/7 m no corresponden.
+
+---
+
 ### Preguntas 17–19
 
 ![[fotos/examen-05-preguntas-17-19.png]]
