@@ -210,9 +210,11 @@ Semáforo: 🟢 <90% · 🟡 90–100% · 🔴 >100%
 ### La foto
 
 - Gasto **$4.213.600** contra ingreso base **$3.300.000** = **128%**. El ciclo solo cerró en positivo por la **prima ($1.390.000)**. Sin prima, el déficit era **−$913.600**: más de lo que había en cuenta. **La prima tapó la hemorragia, no la curó.**
-- **Variables: $1.027.100 contra un tope de $200.000 = 514%.** Es el desfase central. Desglose: **comida fuera $476.900 (46%)** · **moto $324.000 (32%)** · casa/salud/otros $226.200 (22%).
+- **Variables: $1.027.100 contra un tope de $200.000 = 514%.** Es el desfase central. Desglose: **comida fuera $476.900 (46%)** · **moto $284.000 (28%)** · casa/salud/otros $266.200 (26%).
+- **🔎 La fuga real (dictado Mr. Jair, 23/12): comida de afuera.** $476.900 en 25 compras (18 de "comida calle"), ticket promedio **$19.076**, **$17.032/día** en los 28 días del ciclo. Solo comida fuera = **119% del mercado de $400.000** (come dos veces), **238% de todo el tope de Variables** y **10,2% del ingreso total** del ciclo. Picos: pizza $95.000 (18/12), comida calle $67.000 (03/12), $48.000 (11/12), almuerzo $36.000 (19/12).
+- **Cálculo:** bajar comida fuera a $200.000/ciclo = ahorro **$276.900/mes ≈ $3,3M/año**. No resuelve los 300M por sí solo, pero cierra el 97% del faltante neto del ciclo ($286.000 de $913.600).
 - **Servicios 137%** ($178.500 / $130.000): solo internet ($60.000) + pago de servicios ($110.000) ya suman $170.000 → **el tope nace mal calibrado**, no es un exceso de consumo.
-- **Fijos al 107%**: la estructura se come casi todo el ingreso (Deuda 140%, Arriendo 100%, Alimentación 100%, Barbería 100%, Combustible 100%, Móvil 91%).
+- **Fijos al 107%** ($2.061.500 / $1.925.000): la estructura se come todo el ingreso (Deuda 140%, Servicios 137%, Arriendo 100%, Alimentación 100%, Barbería 100%, Combustible 100%, Móvil 91%).
 - **Semillas $660.000 y Colchón $400.000: consumidos al 100% en el casco** (junto con el Buffer): el capital de crecimiento terminó subsidiando la vida diaria. Se rompió la regla "Semillas no se toca".
 - **Casco = $1.106.000 efectivos:** los $630.000 anotados + $476.000 de saldos restantes de Semillas, Colchón y Buffer que también se tomaron para reponerlo. Nada queda allí.
 - **Fuga de Hetzner:** hay $50.000 en el bolsillo y el libro dice $39.000 → ~$11.000 sin explicar = registro incompleto.
