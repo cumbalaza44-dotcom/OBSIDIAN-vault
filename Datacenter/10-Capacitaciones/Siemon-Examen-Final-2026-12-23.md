@@ -196,6 +196,23 @@ tags: [datacenter, siemon, certificacion, examen, evaluacion]
 
 ---
 
+### Preguntas 33–35 (puesta a tierra / TIA-607)
+
+![[fotos/examen-12-preguntas-33-35.png]]
+
+| # | Pregunta | Respuesta correcta |
+|---:|---|---|
+| 33 | Equipos con partes metálicas y paneles de parcheo para cableado blindado → conductor de unión mínimo | **12 AWG** |
+| 34 | Gabinetes y racks metálicos a la malla/SBB/PBB → conductor mínimo | **6 AWG** |
+| 35 | Cada cuarto de telecomunicaciones contendrá un ___ | **SBB** |
+
+**Por qué:**
+- **33 — 12 AWG.** El **TEBC** (equipment bonding conductor) de cada equipo/panel de parcheo blindado al sistema de bonding es de **12 AWG** mínimo.
+- **34 — 6 AWG.** El **rack bonding conductor (RBC)** que une el gabinete/rack al SBB/PBB es de **6 AWG** mínimo (cobre verde, sin daisy-chain).
+- **35 — SBB.** 6.6: cada cuarto de telecomunicaciones debe contener su **Secondary Bonding Busbar (SBB)**.
+
+---
+
 ## Relacionadas
 - [[Siemon-Instalador-Certificado-CI-CIDC-2026-12]]
 - [[Siemon-Resumen-Evaluacion-35-preguntas]]
