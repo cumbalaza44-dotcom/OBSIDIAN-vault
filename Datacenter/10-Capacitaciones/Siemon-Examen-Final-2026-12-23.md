@@ -53,6 +53,23 @@ tags: [datacenter, siemon, certificacion, examen, evaluacion]
 
 ---
 
+### Preguntas 7–9
+
+![[fotos/examen-03-preguntas-7-9.png]]
+
+| # | Pregunta | Respuesta correcta |
+|---:|---|---|
+| 7 | Requisitos de gabinetes/armarios como espacios alternativos (TR/ER) | **Cumpla separación según reglamento, puerta con cerradura y montado en ubicación fija** |
+| 8 | Cableado centralizado de fibra óptica permite interconexión, empalme o pull-through en el cuarto de telecomunicaciones | **Cierto** |
+| 9 | Cada Área de Trabajo (WA) debe ser atendida por un FD/HC ubicado en: | **El mismo piso o en el piso adyacente** |
+
+**Por qué:**
+- **7 —** un gabinete/armario usado como espacio alternativo debe cumplir las **distancias de separación** del reglamento aplicable, tener **puerta con cerradura** y estar **montado en ubicación fija** (no reubicable, no abierto a cualquiera).
+- **8 — Cierto.** El diseño centralizado admite **interconexión, empalme o pull-through** en la TR entre el backbone intrabuilding y el horizontal (flexibilidad y migración a sistema distribuido).
+- **9 — Mismo piso o adyacente.** La topología en estrella exige que cada TO/WA llegue a su **FD/HC en el mismo piso o en el piso adyacente**.
+
+---
+
 ## Relacionadas
 - [[Siemon-Instalador-Certificado-CI-CIDC-2026-12]]
 - [[Siemon-Resumen-Evaluacion-35-preguntas]]
