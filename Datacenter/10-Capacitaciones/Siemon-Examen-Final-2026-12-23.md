@@ -213,6 +213,23 @@ tags: [datacenter, siemon, certificacion, examen, evaluacion]
 
 ---
 
+### Preguntas 36–38
+
+![[fotos/examen-13-preguntas-36-38.png]]
+
+| # | Pregunta | Respuesta correcta |
+|---:|---|---|
+| 36 | Método de polaridad MTP/MPO ideal para aplicaciones ópticas paralelas | **Método B** |
+| 37 | Clase/Categoría mínima de cableado balanceado en un centro de datos nuevo | **Clase EA / Categoría 6A** |
+| 38 | Longitud máxima de canal Cat 8 para 25GBASE-T o 40GBASE-T | **30 m** |
+
+**Por qué:**
+- **36 — Método B (paralelo).** Todos los componentes del canal con la **misma polaridad** (Type-B-1-1 en cable y cordones, key up en todos los acoples); la inversión ocurre una sola vez, en el cable Type B. Es el método para óptica paralela (MPO/MTP).
+- **37 — Clase EA / Cat 6A.** TIA-942 exige **Cat 6A (Clase EA)** como mínimo en un centro de datos nuevo.
+- **38 — 30 m.** Cat 8.1/8.2 (Clase I/II) tiene **canal máximo de 30 m** (soporta 25G/40GBASE-T).
+
+---
+
 ## Relacionadas
 - [[Siemon-Instalador-Certificado-CI-CIDC-2026-12]]
 - [[Siemon-Resumen-Evaluacion-35-preguntas]]
