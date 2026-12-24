@@ -145,6 +145,23 @@ tags: [datacenter, siemon, certificacion, examen, evaluacion]
 
 ---
 
+### Preguntas 24–26
+
+![[fotos/examen-09-preguntas-24-26.png]]
+
+| # | Pregunta | Respuesta correcta |
+|---:|---|---|
+| 24 | El hardware de conexión se puede colocar **sin fijarse** en paredes, pisos, muebles, racks… | **Falso** |
+| 25 | Soportes de cable no continuos (colgadores, ganchos) a intervalos ≤ 1.5 m (5 ft) | **Cierto** |
+| 26 | Bordes metálicos expuestos de canalizaciones se protegen con… | **Bushings/cojinetes** |
+
+**Por qué:**
+- **24 — Falso.** El hardware de conexión **debe fijarse** a superficies estables y accesibles (paredes, pisos, muebles modulares, racks, gabinetes, marcos). No puede quedar suelto.
+- **25 — Cierto.** Soportes discontinuos (J-hooks, ganchos, anillos) a **≤ 1.5 m** de separación; en vertical mínimo 2 soportes por piso.
+- **26 — Bushings/cojinetes.** Los bordes metálicos expuestos llevan **bushing/cojinete** (o protección equivalente) para que la cubierta del cable no se dañe al instalarlo.
+
+---
+
 ## Relacionadas
 - [[Siemon-Instalador-Certificado-CI-CIDC-2026-12]]
 - [[Siemon-Resumen-Evaluacion-35-preguntas]]
