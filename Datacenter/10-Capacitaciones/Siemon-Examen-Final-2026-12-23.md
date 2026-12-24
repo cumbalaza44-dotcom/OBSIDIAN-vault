@@ -230,6 +230,23 @@ tags: [datacenter, siemon, certificacion, examen, evaluacion]
 
 ---
 
+### Preguntas 41–43
+
+![[fotos/examen-14-preguntas-41-43.png]]
+
+| # | Pregunta | Respuesta correcta |
+|---:|---|---|
+| 41 | ¿Qué significan las siglas MPTL? | **Modular Plug Terminated Link** |
+| 42 | 100 % de enlaces horizontales y backbone de fibra se prueban en… | **Todas las anteriores** (longitud, atenuación, polaridad) |
+| 43 | ¿En qué formato se envían los resultados de pruebas a Siemon? | **Software provisto por el fabricante del equipo de pruebas** |
+
+**Por qué:**
+- **41 — Modular Plug Terminated Link.** Enlace permanente que termina con un plug de campo (Z-PLUG) directo al dispositivo; 90 m enlace permanente, 100 m canal, cordón ≤ 5 m.
+- **42 — Todas.** La fibra se prueba al 100 % en **longitud, atenuación y polaridad** (incluye trunk y ensambles MTP de Siemon).
+- **43 — Software del fabricante del equipo de pruebas.** Los resultados deben ir en el **formato nativo del tester** (no PDF/Excel); el software de Siemon no es el formato exigido.
+
+---
+
 ## Relacionadas
 - [[Siemon-Instalador-Certificado-CI-CIDC-2026-12]]
 - [[Siemon-Resumen-Evaluacion-35-preguntas]]
