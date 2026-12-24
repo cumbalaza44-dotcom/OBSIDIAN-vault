@@ -70,6 +70,23 @@ tags: [datacenter, siemon, certificacion, examen, evaluacion]
 
 ---
 
+### Preguntas 10–12
+
+![[fotos/examen-04-preguntas-10-12.png]]
+
+| # | Pregunta | Respuesta correcta |
+|---:|---|---|
+| 10 | Topología estrella se define como: | **Cada salida de telecomunicaciones se enlaza con un distribuidor de piso (FD)** |
+| 11 | Conectores de fibra dúplex con polaridad para cordones de equipo (Siemon) | **SC y LC** |
+| 12 | Máximo de subsistemas cross-connect/distribuidores en el backbone | **2** |
+
+**Por qué:**
+- **10 —** la topología en estrella (3.2) conecta cada **TO** directo a su **FD/HC**; no es punteo entre salidas (eso sería bus/malla) ni al distribuidor de edificio (BD/MC es backbone).
+- **11 — SC y LC.** La regla 3.32 exige cordones de equipo de fibra con **conectores dúplex con posicionador de polaridad**, en estilo **LC** y **SC**. MTP/M12 no son los de área de trabajo.
+- **12 — 2.** La jerarquía del backbone tiene como máximo **2 niveles** de cross-connect: **MC/BD** (main) y **HC/FD** (horizontal). Más niveles rompen la topología jerárquica en estrella.
+
+---
+
 ## Relacionadas
 - [[Siemon-Instalador-Certificado-CI-CIDC-2026-12]]
 - [[Siemon-Resumen-Evaluacion-35-preguntas]]
