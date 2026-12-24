@@ -116,6 +116,23 @@ tags: [datacenter, siemon, certificacion, examen, evaluacion]
 
 ---
 
+### Preguntas 20–22 (BAS / TIA-862-B)
+
+![[fotos/examen-07-preguntas-20-22.png]]
+
+| # | Pregunta | Respuesta correcta |
+|---:|---|---|
+| 20 | Área de cobertura por dispositivo en estacionamiento cubierto (sensores incendio, seguridad, CO, HVAC) | **50 m²** |
+| 21 | Sistemas BAS específicos con baluns, adaptadores o alimentación de energía son externos al SO/EO | **Cierto** |
+| 22 | Máximo de SCP/HCP en el enlace de cableado horizontal | **1** |
+
+**Por qué:**
+- **20 — 50 m².** ANSI/TIA-862-B da un área de cobertura estimada de **50 m² por dispositivo** para aplicaciones de estacionamiento cubierto (indoor parking). En oficinas/aulas/hospitales es 25 m².
+- **21 — Cierto.** Los sistemas de aplicación específica del BAS que usan **baluns, adaptadores o fuentes de alimentación** deben quedar **externos al SO/EO** (no dentro del outlet).
+- **22 — 1.** Un solo **SCP/HCP** por enlace horizontal — un segundo punto de concentración rompería la topología en estrella y el modelo de canal.
+
+---
+
 ## Relacionadas
 - [[Siemon-Instalador-Certificado-CI-CIDC-2026-12]]
 - [[Siemon-Resumen-Evaluacion-35-preguntas]]
