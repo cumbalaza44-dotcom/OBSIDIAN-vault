@@ -27,9 +27,7 @@ source: "Mr. Jair — iOS / Telegram"
 - [>] 22/12 🗂️ Notas Fabricato — los 5 pendientes de [[tarjetas-fabricato]] (con planos al frente)
 
 ### 📦 PRIORIDAD DEL DÍA
-- [ ] 📱 SIM Card — gestión y comparación de operadores (prepago, cobertura, velocidad): evaluar Tigo, Claro, Movistar vs. alternativas y elegir la que más convenga
-
----
+- [x] 📱 SIM Card — gestión y comparación de operadores (prepago, cobertura, velocidad): evaluar Tigo, Claro, Movistar vs. alternativas y elegir la que más convenga · cerrado 23/12
 
 ## 📅 MAÑANA — Jueves 24/12
 
@@ -38,7 +36,6 @@ source: "Mr. Jair — iOS / Telegram"
 ### 🔁 ARRASTRES (Mié 23/12)
 
 ### 📦 PRIORIDAD DEL DÍA
-- [ ] 📱 SIM Card — gestión y comparación de operadores (prepago, cobertura, velocidad): evaluar Tigo, Claro, Movistar vs. alternativas y elegir la que más convenga *(si no cierra hoy)*
 
 ---
 
