@@ -19,6 +19,7 @@ tags: [finanzas, presupuesto, bolsillos]
 - [[#📒 Movimientos]]
 - [[#🧭 Diagnóstico]]
 - [[#📐 Reglas de operación]]
+- [[#🔁 Hábitos propuestos — ciclo 25 Dic (derivados de la fuga)]]
 - [[#🔄 Protocolo de corte (día 25)]]
 - [[#🏦 Seguimiento de deuda y acumulados]]
 - [[#📚 Historial de cruces]]
@@ -291,6 +292,34 @@ El ciclo 25 Nov–25 Dic fue un mes de **gasto pagado con la prima**: 128% del p
 
 ---
 
+## 🔁 Hábitos propuestos — ciclo 25 Dic (derivados de la fuga)
+
+> `[criterio]` 23/12. La fuga real fue **comida fuera** ($476.900, 46% de Variables). Hábitos ordenados por impacto; arrancar con los 3 primeros.
+
+**Matemática de la meta (para no engañarse):** 300M/año = **$25M/mes**. Con el aporte actual a Semillas ($660.000/mes) haría falta un **~59% mensual** de retorno; a un 10% mensual son ~36 meses para 197M. Es decir: **el ahorro cierra la fuga, pero la meta la abre el ingreso/capital (negocio, ads, trading)**. El ahorro es el piso, no el motor.
+
+### Bloque A — Cerrar la fuga (base, se ejecuta ya)
+1. **Comida fuera con tope semanal:** $50.000/semana (≈$200.000/ciclo) — **1 salida social con tope $40.000** y el resto cocinado. Si se acaba el sobre, no se pide a otro bolsillo.
+2. **Meal prep domingo (2 h):** comprar con lista y dejar 2–3 días de comida lista → la causa raíz de "comida calle" es no tener comida lista, no la falta de voluntad.
+3. **Regla del ticket:** comida fuera > $20.000 = se planea (no se improvisa); > $50.000 = sale de "salidas" con orden explícita.
+4. **Cero domicilios de comida** (ni de noche ni en turno): queda para ocasión puntual con orden.
+5. **Registro en el momento:** reportar el gasto por Telegram el mismo día (ya es regla 1; convertirla en hábito) — el libro ya demostró que cuadra cuando se registra.
+
+### Bloque B — Proteger y multiplicar Semillas (el motor)
+6. **"Semillas primero, día 25":** transferir el aporte el mismo 25 antes de cualquier gasto, a una cuenta/bolsillo donde no se toque (§8-9 ya lo dicen; falta hacerlo hábito).
+7. **Bloque Semillas — 1 h/semana (domingo):** revisar ingreso/gasto/Semillas acumulado y el retorno real del capital; si no hay retorno, no hay meta.
+8. **1 experimento de ingreso por semana, documentado** (ads: un creativo/producto; Ghost: un backtest/paper test): 60 min, resultado en 1 línea. Sin experimento no hay aumento de ingreso.
+9. **Contador visible:** abrir el contador de avance de 300M (semanal, 1 línea) — hoy dice "sin contador".
+
+### Bloque C — Sostener (energía y disciplina)
+10. **Gym 3–4 sesiones/semana + creatina diaria** (ya hay ciclo): el ingreso doble (DC + emprendimiento) se cae si el cuerpo se cae. Turnos rotativos → sesión corta los días de turno, completa en descanso.
+11. **Lectura 20 min/día** (ya activa): técnica/finanzas, no ocio.
+12. **Cierre semanal domingo 20 min** (ya es regla 6): conciliar, reclasificar, semáforos, y marcar 1 cosa que se mató por la regla de la fuga.
+13. **No gastar con crédito** y **no tocar Semillas/Colchón** (ya es regla 4): la única excepción es emergencia real (casco).
+
+**Arranque recomendado (ciclo 25 dic–25 ene):** #1 (sobres comida) + #2 (meal prep) + #7/#8 (bloque Semillas 1 h/semana). Lo demás se suma cuando esos 3 lleven 2 semanas en pie.
+
+---
 ## 🔄 Protocolo de corte (día 25)
 
 1. **Congelar:** la tabla del ciclo no recibe más filas.
