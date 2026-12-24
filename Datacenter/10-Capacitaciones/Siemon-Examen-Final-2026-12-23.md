@@ -266,6 +266,25 @@ tags: [datacenter, siemon, certificacion, examen, evaluacion]
 
 ---
 
+### Preguntas 47–50
+
+![[fotos/examen-16-preguntas-47-50.png]]
+
+| # | Pregunta | Respuesta correcta |
+|---:|---|---|
+| 47 | Resultado que se envía al registro de garantía sin aprobación previa | **PASA** |
+| 48 | El Instalador Certificado debe **modificar** los ajustes de autoprueba del tester | **Falso** |
+| 49 | Método de ___ cordón(es) de referencia para ajustar fuente de luz y medidor de potencia | **1** |
+| 50 | Todos los canales y enlaces permanentes blindados se prueban para verificar continuidad del blindaje y el tester debe indicar PASA | **Cierto** |
+
+**Por qué:**
+- **47 — PASA.** El PASA limpio va directo; PASA\* (marginal) y FALLA requieren excepción previa.
+- **48 — Falso.** Los ajustes de autoprueba **no se modifican**; son los provistos por el fabricante.
+- **49 — 1.** Método de referencia de **un cordón** para ajustar la fuente de luz y el medidor de potencia (OLTS).
+- **50 — Cierto.** El blindaje exige prueba de **continuidad del blindaje** y resultado PASA.
+
+---
+
 ## Relacionadas
 - [[Siemon-Instalador-Certificado-CI-CIDC-2026-12]]
 - [[Siemon-Resumen-Evaluacion-35-preguntas]]
