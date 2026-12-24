@@ -320,6 +320,51 @@ El ciclo 25 Nov–25 Dic fue un mes de **gasto pagado con la prima**: 128% del p
 **Arranque recomendado (ciclo 25 dic–25 ene):** #1 (sobres comida) + #2 (meal prep) + #7/#8 (bloque Semillas 1 h/semana). Lo demás se suma cuando esos 3 lleven 2 semanas en pie.
 
 ---
+
+### 🧰 Ejemplos prácticos (funcionales, para copiar tal cual)
+
+**1) Los 4 sobres de Variables ($50.000 c/u) — cómo se ve la semana**
+- Sobre 1 (Lun–Mié): $50.000 · Sobre 2 (Jue–Dom): $50.000 (el ciclo son ~4 semanas → $200.000/mes).
+- Ejemplo semana: 1 almuerzo con compañeros $35.000 (sale del sobre 2) + 2 tintos $5.000 + 1 empanada $3.000 = $43.000 → sobran $7.000 y no se recargan.
+- Si un día se pasa: el sobre siguiente arranca corto; **no se toma del bolsillo de mercar ni de Semillas**.
+
+**2) Meal prep domingo 2 h — con plata de la compra semanal ($100.000)**
+- Compra base estimada (Medellín, ajustar a precio real): pollo 1 kg ~$15.000 · arroz 1 kg ~$5.000 · lentejas 500 g ~$6.000 · huevos 30 ~$17.000 · pasta 500 g ~$4.500 · plátano 5 ~$6.000 · verduras (tomate, cebolla, zanahoria) ~$12.000 · aceite/sal ~$8.000 → **~$73.500**.
+- Rinde: 12–14 porciones (pollo 6, lentejas 6, pasta/arroz) → **~$5.500–6.000/porción** vs **$19.076 de ticket promedio de comida fuera** (3× más caro).
+- Una pizza de $95.000 = **16 porciones caseras**.
+- Regla de porciones: cocinar lo de 2–3 días (no la semana entera, se cansa) · congelar 2 porciones de toque · dejar 2 huevos duros y fruta lista para el turno.
+
+**3) Turnos rotativos — cuándo se cocina**
+- Turno mañana (06–14): cocinar **17:00–18:00** al llegar; deja almuerzo del día siguiente.
+- Turno tarde (14–22): cocinar **10:00–11:00** antes de salir; el desayuno-almuerzo es en casa.
+- Turno noche (22–06): cocinar **18:00–19:00** y llevar la vianda; al salir a las 06:00 desayuno en casa, no en tienda.
+- **Kit de emergencia en la mochila:** arepa + fruta + maní → nunca "toca" tienda por no haber comido.
+
+**4) La regla del 1+1 (para comida fuera)**
+- Solo se come fuera si se cumple **1 de 2**: (a) es **social** (viene alguien) o (b) llevo **≥3 h fuera de casa** sin haber comido.
+- **Nunca** por pereza ni por no haber descongelado. Si pasa, se anota como **"error de plan"** y se corrige al domingo.
+
+**5) Mensajes de registro — plantilla exacta**
+- `gasto 18000 comida calle hoy` → se anota en Variables el mismo día.
+- `gasto 12000 mercado` → Alimentación.
+- `gasto 50000 semilla` → Semillas (no es gasto, es capital).
+- Al cierre semanal: `cierre semana: comida fuera $X, variables $Y, sobraron $Z de sobres`.
+
+**6) Bloque Semillas — plantilla dominguera (30–45 min)**
+- 3 preguntas escritas en una línea cada una: **¿cuánto hay en Semillas?** · **¿cuánto retornó esta semana?** · **¿qué experimento va la próxima?**
+- Ejemplos de experimento (uno por semana, 60 min):
+  - **Meta Ads:** 1 producto nuevo / 1 creativo nuevo / 1 público nuevo con $3–5 USD/día × 3 días → medir CTR, CPM, CPA; si ROAS ≥1, sigue; si no, se mata y se anota.
+  - **Ghost Trader:** 1 hipótesis ("el filtro X mejora el drawdown") → 1 backtest en 20 pares, 6 meses → resultado anotado.
+  - **Skills DC:** 1 certificación o 1 runbook nuevo → valor hora/mercado (es ingreso futuro del sueldo).
+- **Regla de la caja fuerte:** el aporte del día 25 se transfiere **antes** de la primera compra del día a una cuenta distinta (o queda en efectivo separado) y no se toca para nada que no sea reinversión con retorno documentado.
+
+**7) Cierre dominical 20 min — checklist de 5**
+1. Sumar comida fuera de la semana vs $50.000.
+2. Revisar sobres sobrantes → arrastre o recorte.
+3. Actualizar contador de 300M (semanal: acumulado + retorno).
+4. Anotar 1 error de plan y 1 acierto.
+5. Escribir el experimento de la semana que entra.
+
 ## 🔄 Protocolo de corte (día 25)
 
 1. **Congelar:** la tabla del ciclo no recibe más filas.
