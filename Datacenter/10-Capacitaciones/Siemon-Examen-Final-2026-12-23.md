@@ -36,6 +36,23 @@ tags: [datacenter, siemon, certificacion, examen, evaluacion]
 
 ---
 
+### Preguntas 13–15
+
+![[fotos/examen-02-preguntas-13-15.png]]
+
+| # | Pregunta | Respuesta correcta |
+|---:|---|---|
+| 13 | Longitud máx. del enlace permanente horizontal y del canal horizontal | **90 m (295 ft) y 100 m (328 ft)** |
+| 14 | Los cuartos de telecomunicaciones deben… | **Todas las anteriores** |
+| 15 | Distancia mínima CP→Salida (TO) y CP→FD/HC | **5 m y 15 m** |
+
+**Por qué:**
+- **13 — 90 m / 100 m.** Enlace permanente horizontal ≤ **90 m**; canal horizontal (incluye patch cords + cordón de equipo) ≤ **100 m**. La opción 1 invierte los valores.
+- **14 — Todas.** El cuarto de telecomunicaciones debe estar dedicado a telecomunicaciones, con acceso restringido solo a personal autorizado, y no usarse para mantenimiento del edificio.
+- **15 — 5 m y 15 m.** CP→TO mínimo **5 m**; CP→FD/HC mínimo **15 m** (50 ft).
+
+---
+
 ## Relacionadas
 - [[Siemon-Instalador-Certificado-CI-CIDC-2026-12]]
 - [[Siemon-Resumen-Evaluacion-35-preguntas]]
