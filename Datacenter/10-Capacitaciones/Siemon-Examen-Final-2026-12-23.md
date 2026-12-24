@@ -14,8 +14,22 @@ tags: [datacenter, siemon, certificacion, examen, evaluacion]
 ## Estado
 
 - **Fecha:** Miércoles 23/12/2026 (Día 3 del curso, Itagüí)
-- **Avance:** 6 de 50 respondidas al momento de la captura
-- **Resultado:** *(pendiente de cerrar)*
+- **Resultado:** ✅ **APROBADO — 96/100 (96 %)** · Grade: Pass · Duración: 01h:23m:14s
+- **Aspirante:** Jair Armando Cumbalaza Bolivar · Somos Internet · jair.cumbalaza@somosinternet.co
+- **Certificado:** pendiente de envío por Siemon
+
+### Resultado final
+
+![[fotos/examen-17-resultado-final.png]]
+
+| Campo | Valor |
+|---|---|
+| Result | **Pass** |
+| Score | **96/100 (96 %)** |
+| Grade | Pass |
+| Duration | 01h:23m:14s |
+
+**Nota mínima 80 % (40/50) → 48/50.**
 
 ## Capturas
 
