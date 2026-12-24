@@ -179,6 +179,23 @@ tags: [datacenter, siemon, certificacion, examen, evaluacion]
 
 ---
 
+### Preguntas 30–32
+
+![[fotos/examen-11-preguntas-30-32.png]]
+
+| # | Pregunta | Respuesta correcta |
+|---:|---|---|
+| 30 | Fibra de tubo apretado interior/exterior en conductos exteriores con humedad/agua de forma… | **Temporal** |
+| 31 | No deben colocarse cables directamente sobre suelo de concreto mojado/húmedo | **Cierto** |
+| 32 | Capacidad máxima de la canalización (charola/escalerilla) a máx. 150 mm de profundidad | **50 %** |
+
+**Por qué:**
+- **30 — Temporal.** 5-20: el cable tight-buffer interior/exterior puede ir en conductos exteriores con humedad o agua **temporal**, siempre que cumpla la clasificación interior.
+- **31 — Cierto.** Nunca cable directo sobre losa que esté o pueda estar mojada/húmeda; va en bandeja/soporte elevado.
+- **32 — 50 %.** Bandeja/charola: fill máximo **50 %** y apilamiento ≤ 150 mm (6 in).
+
+---
+
 ## Relacionadas
 - [[Siemon-Instalador-Certificado-CI-CIDC-2026-12]]
 - [[Siemon-Resumen-Evaluacion-35-preguntas]]
