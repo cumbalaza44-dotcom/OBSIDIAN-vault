@@ -1388,7 +1388,7 @@ Dos métodos aceptados (TIA-607/NEC):
 
 ### Cierre / examen / certificado
 - **Examen final en línea (FlexiQuiz):** 50 preguntas · nota mínima 80 % (40/50) → documentado en [[Siemon-Examen-Final-2026-12-23]]
-- *(Pendiente — resultado y certificado)*
+- ✅ **APROBADO 23/12: 96/100 (96 %)** · Pass · 1h23m · certificado pendiente de envío por Siemon
 
 ### ❓ Preguntas — Día 3
 > Se nutre con cada diapositiva agregada. Marcar con ✅ cuando se responda.
