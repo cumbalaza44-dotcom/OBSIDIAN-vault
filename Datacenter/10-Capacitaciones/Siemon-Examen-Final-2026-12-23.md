@@ -87,6 +87,23 @@ tags: [datacenter, siemon, certificacion, examen, evaluacion]
 
 ---
 
+### Preguntas 17–19
+
+![[fotos/examen-05-preguntas-17-19.png]]
+
+| # | Pregunta | Respuesta correcta |
+|---:|---|---|
+| 17 | Medio de backbone NO permitido en Siemon para voz y datos | **Coaxial de 150 Ω** |
+| 18 | Empalmes de fibra en horizontal permitidos (2–4) para acomodar: | **Todas las anteriores** |
+| 19 | MUTOA ventajoso en oficinas abiertas con movimiento/reconfiguración frecuente | **Cierto** |
+
+**Por qué:**
+- **17 — Coaxial de 150 Ω.** Los medios de backbone Siemon son par trenzado 100 Ω 4 pares, multipar UTP 100 Ω (**solo voz**), fibra MM OM3/OM4/OM5 y SM OS1/OS2. El coaxial de 150 Ω (Twinax) no está en la lista para voz y datos.
+- **18 — Todas.** 3.9 permite hasta 4 empalmes de fibra en horizontal cuando hay CP, para cambios de cableado, terminaciones con pigtails y conectores de factor de forma reducida (VSFF).
+- **19 — Cierto.** El MUTOA agrupa las salidas en oficinas abiertas con puestos que se mueven/reconfiguran con frecuencia; se etiqueta con la distancia máxima del cordón (20 m).
+
+---
+
 ## Relacionadas
 - [[Siemon-Instalador-Certificado-CI-CIDC-2026-12]]
 - [[Siemon-Resumen-Evaluacion-35-preguntas]]
