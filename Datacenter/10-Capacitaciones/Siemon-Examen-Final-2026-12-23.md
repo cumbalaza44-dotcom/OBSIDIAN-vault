@@ -162,6 +162,23 @@ tags: [datacenter, siemon, certificacion, examen, evaluacion]
 
 ---
 
+### Preguntas 27–29
+
+![[fotos/examen-10-preguntas-27-29.png]]
+
+| # | Pregunta | Respuesta correcta |
+|---:|---|---|
+| 27 | Caras finales muy contaminadas → métodos "secos" (ruptura de enlace estática) | **Falso** |
+| 28 | Radio de curvatura mínimo sin carga, par trenzado 4 pares | **4** (veces el diámetro) |
+| 29 | Capacidad máxima de canaleta perimetral y de mobiliario (fill) | **60 %** |
+
+**Por qué:**
+- **27 — Falso.** Para contaminación **pesada/persistente** se usan métodos **"húmedos"** (solventes); sus propiedades de ruptura de enlace estática no dejan residuos. El método seco es para limpieza rutinaria (y luego se termina en seco: húmedo→seco).
+- **28 — 4.** Cobre: radio de curvatura mínimo **4 × el diámetro** del cable (sin carga). Fibra: 25 mm horizontal / 10×Ø troncal.
+- **29 — 60 %.** TIA-569: planificación al **40 %**, con máximo permitido de **60 %** para canaleta perimetral y de mobiliario (adiciones no planificadas).
+
+---
+
 ## Relacionadas
 - [[Siemon-Instalador-Certificado-CI-CIDC-2026-12]]
 - [[Siemon-Resumen-Evaluacion-35-preguntas]]
