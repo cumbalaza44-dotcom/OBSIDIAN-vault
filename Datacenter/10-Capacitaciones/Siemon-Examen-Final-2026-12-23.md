@@ -247,6 +247,25 @@ tags: [datacenter, siemon, certificacion, examen, evaluacion]
 
 ---
 
+### Preguntas 44–47 (pruebas y garantía)
+
+![[fotos/examen-15-preguntas-44-47.png]]
+
+| # | Pregunta | Respuesta correcta |
+|---:|---|---|
+| 44 | Todos los probadores de campo deben tener la última versión del software | **Cierto** |
+| 45 | Configurar el NVP del cable da… | **Resultados más precisos de Longitud** |
+| 46 | Excepciones a la normativa se envían a Siemon antes de instalar, vía Solicitud de excepción (siemon.com/ally) | **Cierto** |
+| 47 | Resultado que se envía al registro de garantía sin aprobación previa de excepción | **PASA** |
+
+**Por qué:**
+- **44 — Cierto.** Última versión del software del tester = parámetros y valores de prueba más precisos y actuales.
+- **45 — Longitud.** El **NVP** (nominal velocity of propagation) es la velocidad de propagación; con él el tester calcula la **longitud** del enlace. Mal NVP = longitud mal medida.
+- **46 — Cierto.** Las excepciones se solicitan **antes** del inicio de la instalación mediante la Solicitud de excepción del Centro de soporte para aliados (siemon.com/ally).
+- **47 — PASA.** Un **PASA** limpio se acepta directo; el **PASA\*** (marginal) o una **FALLA** requieren aprobación previa de excepción.
+
+---
+
 ## Relacionadas
 - [[Siemon-Instalador-Certificado-CI-CIDC-2026-12]]
 - [[Siemon-Resumen-Evaluacion-35-preguntas]]
