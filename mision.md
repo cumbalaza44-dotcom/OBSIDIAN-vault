@@ -1,6 +1,6 @@
 ---
 created: 2026-05-25
-updated: 2026-12-24
+updated: 2026-12-26
 source: "Mr. Jair — iOS / Telegram"
 ---
 
@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `24 Dic 2026 — 01:00 (Rolloque Silencioso H.E.L.E.N.)`
+### Última actualización: `26 Dic 2026 — 01:00 (Rolloque Silencioso H.E.L.E.N.)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
