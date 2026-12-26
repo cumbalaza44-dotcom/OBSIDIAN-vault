@@ -16,7 +16,7 @@
 - Sin fecha: certificado Siemon (por correo). Regla S9 vigente: lo que no cierre se archiva.
 
 ## Qué leer para retomar
-1. FABRICATO → `Datacenter/09-Entrega-Fabricato/tarjetas-fabricato.md` (§Checklist de campo + tarjetas 3 y 14).
+1. FABRICATO (cerrado 26/12) → `Datacenter/09-Entrega-Fabricato/tarjetas-fabricato.md` (14 tarjetas selladas + checklist como insumo).
 2. Presupuesto → `FINANZAS Y PROYECTOS/Finanzas y proyectos/Presupuesto y Control Finanzas Personales.md` (§🔄 Protocolo de corte + §⏭️ Pendientes + §📚 Historial de cruces).
 3. Curso → `Datacenter/10-Capacitaciones/Siemon-Instalador-Certificado-CI-CIDC-2026-12.md` (§📝 Día 3 + §🎯 Notas para el examen) · `Siemon-Examen-Final-2026-12-23.md`.
 4. Gym → `HABITOS Y DESARROLLO AVANZADO/Yo y pendientes personales/GYM/Control-de-Progreso-y-Gimnasio.md` (§Punto cero + §📝 Sesiones).
