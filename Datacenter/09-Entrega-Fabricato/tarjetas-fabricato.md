@@ -2,6 +2,7 @@
 > Fuente: fotos corte 10-12-2026 (68 archivos) + Fabricato_Rack_Layout_3SU.xlsx (corte 30/10/2026) + notas de sitio.
 > Marcas: [V] visto en foto · [D] documento/plano · [?] por confirmar en sitio.
 > Este .md es el borrador: aquí se itera rápido, la presentación sale de aquí al final.
+> ✅ **CERRADO 26/12/2026 — informe entregado.** Tarjetas selladas; los pendientes de campo quedan como insumo para el próximo informe (sin fecha confirmada por el cliente).
 
 ## Formato de ubicación (obligatorio en cada tarjeta)
 `SU / Fábrica o White space / Fila-Rack / U / Nivel / Cuarto` — lo que no se sepa va con [?].
@@ -15,7 +16,7 @@
 - Regla: tapones puestos hasta insertar — polvo/grasa en férula = atenuación y retrabajo 
 - Pendiente: formato exacto conector, ODF/bandeja destino [?].
 
-## Tarjeta 2 — Rack en montaje, reserva vs troncal [BORRADOR]
+## Tarjeta 2 — Rack en montaje, reserva vs troncal [SELLADA]
 - Ubicación: SU1 / Fábrica 1 / F01/R03–R04? / — / Nivel 1
 - Foto: IMG_6303 (+ IMG_6304 misma zona, rack vacío con troncal embolsada en techo). Hipótesis: rack de fila F (fábrica), posible F01/R03–R04.
 - Ver también: tarjeta 11 (cómo se etiquetan las troncales de fábrica — el plan de lo que va dentro de estos chasis vacíos).
@@ -49,7 +50,7 @@
   - "Químico interno" = el agua helada lleva tratamiento (inhibidores/biocidas, a veces glicol); por eso perforarla contamina y corroe además de inundar.
 
 
-## Tarjeta 4 — In-Row CRAH: trasera + frontal + ficha [BORRADOR]
+## Tarjeta 4 — In-Row CRAH: trasera + frontal + ficha [SELLADA]
 - Ubicación: [?] / fábrica [?] — gabinetes por entrar (fotos 30/11) + unidad instalada en fila R46-01 (foto 6279). R46 = numeración de replanteo de obra (no está en los Excel); falta mapear contra ID de layout.
 - Fotos: IMG_6193 (techo eléctrico en commissioning), IMG_6194 (trasera hidráulica), IMG_6279 (frontal en fila R46, girar 90°).
 ![[fotos/IMG_6193.jpg]]
@@ -73,7 +74,7 @@
 - Quién responde: Clima/Facilities = agua, presión, setpoints; tú = reporte temprano (fuga, ruido anormal de fan, alarma en display, condensado).
 - Alarmas que te importan: fuga de agua, alta temp impulsión, fan fallado, válvula 100% abierta permanente (pide más frío del que hay).
 
-## Tarjeta 5 — Rack alta densidad en staging (trasera) [BORRADOR]
+## Tarjeta 5 — Rack alta densidad en staging (trasera) [SELLADA]
 - Ubicación: [?] — zona de staging/almacén, no sala final (confirmar con Mr. Jair).
 - Ver también: tarjeta 10 (etiquetado de troncales en fábrica F02).
 - Foto: IMG_6196 (30/11). Trasera de rack de alta densidad con refrigeración líquida, aún embalado en film.
@@ -89,7 +90,7 @@
 - Nuevos documentos 11/12: `APD_Fabricato_Rack_Layout` (Network_Room01/02 con ODFs a MMR1/2/3 + matriz de conexiones edge RTR/FW/ETB en 100G) + `Cierre_3SU` (BOM V12: cantidades pedidas vs requeridas).
 - [?] Falta: placa del rack (P/N, kW), ubicación final, foto frontal.
 
-## Tarjeta 6 — Bloque 07/12: fase mecánica FÁBRICA 2 [BORRADOR]
+## Tarjeta 6 — Bloque 07/12: fase mecánica FÁBRICA 2 [SELLADA]
 - Ubicación: SU2 / Fábrica 2 / filas B (NET-R-B01…B12 s/plano) / Nivel 1. Corrección Mr. Jair 11/12: es fábrica 2, NO área blanca.
 - Fotos: IMG_6222 (plano FAB 02 Sala B en pared) → 6229 (tendido azul sin peinar).
 ![[fotos/IMG_6222.jpg]]
@@ -113,7 +114,7 @@
 ![[fotos/IMG_6232.jpg]]
 ![[fotos/IMG_6233.jpg]]
 
-## Tarjeta 7 — Red contra incendios frena el despliegue [BORRADOR]
+## Tarjeta 7 — Red contra incendios frena el despliegue [SELLADA]
 - Ubicación: SU1 / Fábrica 1 / pasillo F01/R05 48U [V etiqueta] / Nivel 1.
 - Foto: IMG_6230.
 ![[fotos/IMG_6230.jpg]]
@@ -122,7 +123,7 @@
 - [V] Seguridad: técnicos en el último peldaño de la tijera (violación de altura), pasillo bloqueado sin ruta de evacuación.
 - Para el deck: titular corto — "Sin cabezas, sin detección, sin gas: la sala no tiene protección operativa".
 
-## Tarjeta 8 — Galería eléctrica + PDU extremo rack [BORRADOR]
+## Tarjeta 8 — Galería eléctrica + PDU extremo rack [SELLADA]
 - Ubicación: área blanca / galería de potencia / piso técnico 600×600 / [?] fila.
 - Fotos: IMG_6242 (techo: PCI en montaje), IMG_6243 (fila de armarios Legrand), IMG_6237/6238/6239 (PDU extremo rack, tres encuadres, sala por confirmar).
 
@@ -144,7 +145,7 @@
 - [V] Rack 19" vacío 0U ocupadas + 1× PDU vertical 0U Raritan iX7 (PX3/PX4): C13 10 A + C19 16 A, breakers 16 A por rama, display apagado, ETH/sensores vacíos.
 - Cierre de la cadena: RPP (esta tarjeta) → whips → PDU A/B del rack → fuentes de los equipos. Esta PDU es la evidencia de campo del extremo final.
 
-## Tarjeta 9 — Estación de fusión en Network Room 1 [BORRADOR]
+## Tarjeta 9 — Estación de fusión en Network Room 1 [SELLADA]
 - Ubicación: Network Room 1, cuadrante 1 / rack ODF bajo bajada amarilla / Nivel [?] (confirmar).
 - Foto: IMG_6247.
 ![[fotos/IMG_6247.jpg]]
@@ -155,7 +156,7 @@
 - Pendiente: certificar OTDR, etiquetar TIA-606, sellar pasamuros, retirar plásticos.
 - Seguridad: recortes de fibra = vidrio; contenedor anti-pinchazos, gafas, nunca soplar.
 
-## Tarjeta 10 — Chuleta de instalación F02-R12: TR193/TR194 [BORRADOR]
+## Tarjeta 10 — Chuleta de instalación F02-R12: TR193/TR194 [SELLADA]
 - Ubicación: SU[?] / Fábrica F02 / FAR / rack R12 / ODF U47. Rack aún embalado — lo de la hoja es planificado, NO verificado en físico.
 - Foto: IMG_6273 (hoja bajo film, girar 90° para leer).
 ![[fotos/IMG_6273.jpg]]
@@ -167,7 +168,7 @@
 - Para verificar en campo: buscar TR193/TR194 físicas saliendo del ODF U47 del R12 y cotejar letra por letra.
 - Estado físico (ver tarjeta 2): los racks de fábrica llegan así — chasis ODF vacíos sin conectores + reserva embolsada en el techo esperando fusión. La chuleta es lo que va DENTRO cuando se vistan: troncales TR + cordones por la bajante derecha. Antes (T2) → plan (T11) → verificación física letra por letra.
 
-## Tarjeta 11 — Área Blanca 2: estado actual y enchaquetado [BORRADOR]
+## Tarjeta 11 — Área Blanca 2: estado actual y enchaquetado [SELLADA]
 - Ubicación: Área Blanca 2 / piso técnico 600×600 / Nivel 1.
 - Foto: IMG_6282.
 ![[fotos/IMG_6282.jpg]]
@@ -181,7 +182,7 @@
 ![[fotos/IMG_6285.jpg]]
 - HALLAZGO: cartón como tapa provisional (prohibido en área blanca), basura/herramientas alrededor, sin delimitación. El tubo está bien; el entorno lo pone en riesgo (polvo a la cavidad, daño mecánico, barrera de vapor no verificable). Acción: delimitar → retirar cartón/basura → QA al jacket → limpieza profunda → tapa sanitaria definitiva. Sin eso, área blanca NO liberada.
 
-## Tarjeta 12 — Fan-coil DX: serpentín y filtro (interior) [BORRADOR]
+## Tarjeta 12 — Fan-coil DX: serpentín y filtro (interior) [SELLADA]
 - Ubicación: [?] — interior de equipo, sin contexto de sala (foto cerrada con flash).
 - Foto: IMG_6290.
 ![[fotos/IMG_6290.jpg]]
@@ -189,7 +190,7 @@
 - Matiz importante: esto es clima de CONFORT (fan-coil DX), no de precisión de sala TI. Va al informe como evidencia de HVAC general, no como refrigeración de racks.
 - [?] Falta: a qué zona sirve, refrigerante, placa, estado de bandeja de condensados.
 
-## Tarjeta 13 — Baterías de litio AMPACE para UPS [BORRADOR]
+## Tarjeta 13 — Baterías de litio AMPACE para UPS [SELLADA]
 - Ubicación: sala eléctrica / cuarto UPS [?] (confirmar: BTR).
 - Fotos: IMG_6292 (interior: 11 módulos + control), IMG_6294 (gabinete Ampace, cables en pulling).
 ![[fotos/IMG_6292.jpg]]
@@ -200,7 +201,7 @@
 - Ante falla: estos strings sostienen la carga en milisegundos hasta que entran los gensets del FSR.
 - Pendiente: terminaciones + torque + Megger + BMS + firmware + pruebas + limpieza + etiquetado arc-flash.
 
-## Tarjeta 14 — Troncales MPO atestadas en Fábrica 2 [BORRADOR]
+## Tarjeta 14 — Troncales MPO atestadas en Fábrica 2 [SELLADA]
 - Ubicación: SU[?] / Fábrica 2 / rack [?] / U [?] / Nivel [?] — sin confirmar en sitio.
 - Fotos: [PENDIENTE — no llegaron con el mensaje 17/12; reenviar]
 - [D Mr. Jair 17/12]: documentación casual del día. Troncales MPO **atestadas** (terminadas) en Fábrica 2. No recuerda: número de rack, número de ramificaciones/hilos de la troncal MPO, ni destino.
@@ -215,7 +216,8 @@
 4. **Fotos que faltan (macro):** etiqueta legible · U exacta del ODF origen · contador de hilos · destino visible.
 
 ## Pendientes generales
-## Checklist de campo — próxima visita (una sola ida cierra todo)
+## Checklist de campo — CERRADO 26/12 (informe entregado)
+> No bloquea: el informe ya se entregó. Si llega un nuevo informe, esta lista es el arranque (una sola ida a sitio cierra todo).
 - [ ] Confirmar modelo ODF físico vs CommScope 760252003 del layout.
 - [ ] Nomenclatura de campo: la chuleta usa F02-R12 / N01-N02 / R01 (F=fábrica, N=network). Falta mapear contra GR/NR/NW del XIO.
 - [ ] Filas Fabric = red (chuleta: ODF U47 + troncales LC a NET1/NET2). Falta: qué equipo con agua va en el rack de la 6196.
