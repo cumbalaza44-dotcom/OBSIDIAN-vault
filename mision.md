@@ -69,7 +69,7 @@ _ (sin registros — arranca 9/12)_
 | # | Prioridad | Día | Proyecto | Estado |
 |---|-----------|-----|----------|--------|
 | 1 | 💰 Presupuesto — cerrar bolsillo TV + registrar pizzas y moto | Lun 21 | Admin/Hogar | ✅ cerrada 23/12 |
-| 2 | 🗂️ Notas Fabricato — 5 pendientes tarjetas-fabricato | Lun 21 | Datacenter | [>] 23/12 arrastra a 24/12 |
+| 2 | 🗂️ Notas Fabricato — 5 pendientes tarjetas-fabricato | Lun 21 | Datacenter | [>] 25/12 arrastra a 26/12 |
 | 3 | 📢 Meta Ads — Nicho Fitness: decisión final o archivar | Mar 22 | Meta Ads | 📦 archivada 23/12 — ya archivada 18/12 y reapareció; se archiva definitivamente |
 | 4 | 🔬 Prototipo X — decidir sensor o pausar formal | Mié 23 | Prototipo X | 📦 archivada 23/12 — ya archivada 18/12; pausa formal |
 | 5 | 🏋️📚💊 Hábitos — Gimnasio + Lectura + Creatina | Vie 25 | Hábitos | ⏳ pendiente |
