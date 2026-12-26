@@ -22,19 +22,19 @@ source: "Mr. Jair — iOS / Telegram"
 ## 🔥 HOY — Sábado 26/12
 > Sábado 26/12 — Arrastres de Viernes 25 + prioridad del día.
 
-### 🔁 ARRASTRES (Mié 23/12)
+### 🔁 ARRASTRES (Vie 25/12)
+[>] 25/12 🗂️ Notas Fabricato — los 5 pendientes de [[tarjetas-fabricato]] (con planos al frente)
+[>] 25/12 🏋️📚💊 Hábitos — Gimnasio + Lectura + Creatina
 
 ### 📦 PRIORIDAD DEL DÍA
 
-## 📅 MAÑANA — Viernes 25/12
+## 📅 MAÑANA — Domingo 27/12
 
-> Viernes 25/12 — Arrastres de Jueves 24 + prioridad del día.
+> Domingo 27/12 — Arrastres de Sábado 26 + prioridad del día.
 
-### 🔁 ARRASTRES (Jue 24/12)
-[>] 23/12 🗂️ Notas Fabricato — los 5 pendientes de [[tarjetas-fabricato]] (con planos al frente)
+### 🔁 ARRASTRES (Sáb 26/12)
 
 ### 📦 PRIORIDAD DEL DÍA
-- [ ] 🏋️📚💊 Hábitos — Gimnasio + Lectura + Creatina
 
 ---
 
