@@ -20,7 +20,7 @@ source: "Mr. Jair — iOS / Telegram"
 ---
 
 ## 🔥 HOY — Sábado 26/12
-> Jueves 24/12 — Arrastres de Miércoles 23 + prioridad del día.
+> Sábado 26/12 — Arrastres de Viernes 25 + prioridad del día.
 
 ### 🔁 ARRASTRES (Mié 23/12)
 
