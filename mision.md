@@ -27,6 +27,7 @@ source: "Mr. Jair — iOS / Telegram"
 [>] 25/12 🏋️📚💊 Hábitos — Gimnasio + Lectura + Creatina
 
 ### 📦 PRIORIDAD DEL DÍA
+- [ ] 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 (S9 #6, programada para hoy)
 
 ## 📅 MAÑANA — Domingo 27/12
 
