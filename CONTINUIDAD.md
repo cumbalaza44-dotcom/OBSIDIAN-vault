@@ -1,9 +1,9 @@
-# CONTINUIDAD — 25/12/2026 22:00 (Semana 9, día 5)
+# CONTINUIDAD — 26/12/2026 15:30 (Semana 9, día 6)
 > Máx 30 líneas. 1 línea por hilo. Para retomar sin re-leer todo.
-> Último cambio en el vault: 24/12 08:34. mision.md sigue con "HOY = Jue 24/12" (desfasado 1 día).
+> Último cambio en el vault: 26/12 15:30. mision.md HOY = Sáb 26/12 (al día).
 
 ## Hilos abiertos
-1. 🧱 FABRICATO — 14 tarjetas (1 [SELLADA]: T1 troncal MPO · 12 [BORRADOR] · T3 sin marca); 6 pendientes de campo abiertos; sin tocar desde 17/12; una visita a sitio cierra todo.
+1. 🧱 FABRICATO — ✅ CERRADO 26/12: 14 tarjetas selladas, informe entregado. Checklist de campo queda como insumo (no bloquea); próximo informe sin fecha confirmada por el cliente.
 2. 💰 Presupuesto — cierre de ciclo 25→25 VENCÍA HOY y no se ejecutó (protocolo de corte); cruce sigue en $503.600 sin identificar.
 3. 🎓 Curso Siemon CI|CIDC — APROBADO 96/100 el 23/12; falta volcar Día 3 (3 secciones aún "Pendiente") y esperar envío del certificado.
 4. 💪 Gym — Sem 2 (21–27/12) sin registros; último dato real Pierna A 14/12 (prensa 15/lado, ext 40, femoral 45); punto cero (peso/cinta/fotos) nunca medido.
