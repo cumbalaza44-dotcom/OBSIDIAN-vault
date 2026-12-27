@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `26 Dic 2026 — 01:00 (Rolloque Silencioso H.E.L.E.N.)`
+### Última actualización: `27 Dic 2026 — 01:00 (Rollo Silencioso H.E.L.E.N.)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
@@ -19,21 +19,19 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Sábado 26/12
-> Sábado 26/12 — Arrastres de Viernes 25 + prioridad del día.
-
-### 🔁 ARRASTRES (Vie 25/12)
-[>] 25/12 🏋️📚💊 Hábitos — Gimnasio + Lectura + Creatina
-
-### 📦 PRIORIDAD DEL DÍA
-- [x] 🗂️ Notas Fabricato — tarjetas cerradas y selladas · cerrado 26/12 (informe entregado; próximo informe sin confirmar)
-- [ ] 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 (S9 #6, programada para hoy)
-
-## 📅 MAÑANA — Domingo 27/12
-
+## 🔥 HOY — Domingo 27/12
 > Domingo 27/12 — Arrastres de Sábado 26 + prioridad del día.
 
 ### 🔁 ARRASTRES (Sáb 26/12)
+[>] 26/12 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 (S9 #6, pendiente desde Sáb 26/12)
+
+### 📦 PRIORIDAD DEL DÍA
+
+## 📅 MAÑANA — Lunes 28/12
+
+> Lunes 28/12 — Arrastres de Domingo 27 + prioridad del día.
+
+### 🔁 ARRASTRES (Dom 27/12)
 
 ### 📦 PRIORIDAD DEL DÍA
 
