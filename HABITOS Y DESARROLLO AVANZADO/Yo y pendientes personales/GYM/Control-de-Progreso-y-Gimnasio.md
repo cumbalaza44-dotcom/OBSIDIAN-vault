@@ -12,6 +12,12 @@ frecuencia: 4x Lun/Mar/Jue/Vie (semana normal) · 3x Full-Body Lun/Mié/Vie (sem
 > Objetivo: **+2 a 3 kg**. Sem 1 test · Sem 2–7 volumen · Sem 8 deload · Sem 9–12 pico.
 > **Regla de oro:** 2 frecuencias por músculo + sobrecarga progresiva. Técnica > peso. RIR 1-2.
 
+> [!warning] Estado real al 26/12 (Sem 2 cerrando)
+> - **Hecho:** 13/12 Torso libre (sin registro) · 14/12 Pierna A test (prensa 15 kg/lado 4x10 · ext 40 kg 4x10 · femoral 45 kg 4x10).
+> - **Faltó:** Torso A (15/12) · Pierna B (17/12) · Torso B (18/12) · **punto cero nunca medido** (peso, cinta, fotos) · Sem 2 (21–27/12) **sin registros**.
+> - **Sem 1 quedó al 2/5 y la Sem 2 en blanco** → el ciclo de 12 semanas está desfasado 2 semanas: **re-anclar arranque al Lun 29/12** (Sem 1 real) o correr el ciclo.
+
+
 ## 📊 Punto cero (medir antes del Mié 16/12)
 
 | Medida | Valor |
