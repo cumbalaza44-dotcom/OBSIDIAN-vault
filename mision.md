@@ -8,32 +8,34 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `27 Dic 2026 — 01:00 (Rollo Silencioso H.E.L.E.N.)`
+### Última actualización: `27 Dic 2026 — 23:10 (Rollo Nocturno H.E.L.E.N.)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
 
-**⚠️ Horario laboral real (malla Nov 2026–Ene 2027):** turnos 7x24 — M 06:00–14:00 · T 14:00–22:00 · N 22:00–06:00. Semana actual: Tardes 11–17/11, libre 18/11, descanso 19–20/11, noches 21–25/11 aprox.
+**⚠️ Horario laboral real (malla Nov 2026–Ene 2027):** turnos 7x24 — M 06:00–14:00 · T 14:00–22:00 · N 22:00–06:00. Semana actual: noches 26/12–01/01 (22:00–06:00).
 **Ventanas de estudio:** según turno — en tardes: mañanas libres (bloque estudio AM) | en noches: tardes libres | descansos: bloque completo
 
 
 ---
 
-## 🔥 HOY — Domingo 27/12
-> Domingo 27/12 — Arrastres de Sábado 26 + prioridad del día.
-
-### 🔁 ARRASTRES (Sáb 26/12)
-[>] 26/12 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 (S9 #6, pendiente desde Sáb 26/12)
-
-### 📦 PRIORIDAD DEL DÍA
-
-## 📅 MAÑANA — Lunes 28/12
-
-> Lunes 28/12 — Arrastres de Domingo 27 + prioridad del día.
+## 🔥 HOY — Lunes 28/12
+> Lunes 28/12 — Arrastre de Domingo 27 + arranque Semana 10.
 
 ### 🔁 ARRASTRES (Dom 27/12)
+[>] 27/12 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 (S9 #6, pendiente desde Sáb 26/12)
 
 ### 📦 PRIORIDAD DEL DÍA
+- 🎯 Definir prioridades Semana 10 (MIT: decisión semanal)
+
+## 📅 MAÑANA — Martes 29/12
+
+> Martes 29/12 — Cerrar o archivar por regla Lun–Mar.
+
+### 🔁 ARRASTRES (Lun 28/12)
+
+### 📦 PRIORIDAD DEL DÍA
+- 🎯 Cierre de lo abierto Lun–Mar o archivo (MIT: decisión finalizada)
 
 ---
 
@@ -61,6 +63,22 @@ _ (sin registros — arranca 9/12)_
 > 💡 Patrón: 5 semanas arrastrando CLI/runbooks/nicho/sensor sin cerrar. Semana 8 no suma nada nuevo: 1 DC + 1 decisión + 1 build + hábitos + 1 rápida. CLI intermedio y runbooks otros equipos se archivan salvo que Lun los cierre.
 >
 > ✅ 15/12: Runbooks hard terminados. Runbooks Fabricato en elaboración — no se suben hasta que llegue el momento (en revisión doc hard).
+
+## 📋 PRIORIDADES SEMANA 10 (28 Dic–3 Ene) — CIERRE DE AÑO + ARRANQUE LIMPIO
+> Semana 9 cerró 5/6 (Presupuesto ✅, Notas Fabricato ✅, Nicho 📦, Prototipo X 📦, Hábitos 📦; Organizar proyectos arrastra). Regla: lo que no cierre Lun–Mar se archiva.
+
+| # | Prioridad | Día | Proyecto | Estado |
+|---|-----------|-----|----------|--------|
+| 1 | 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 (arrastre S9) | Lun 28 | General | ⏳ |
+| 2 | 🎯 Decisión semanal: cerrar o archivar lo abierto Lun–Mar | Lun 28–Mar 29 | General | ⏳ |
+| 3 | 🖥️ Operaciones DC según turno (noches 22:00–06:00) | Mié 30 | Datacenter | ⏳ |
+| 4 | 📊 Revisión semanal / cierre de año | Jue 31 | General | ⏳ |
+| 5 | 🛋️ Descanso + planificación Semana 11 | Vie 1–Sáb 2 | General | 📅 |
+| 6 | 🛋️ Descanso | Dom 3 | General | 📅 |
+
+> 💡 Semana de cierre de año: máximo 1 tarea abierta (Organizar proyectos). Lo que no cierre Lun–Mar se archiva.
+
+---
 
 ## 📋 PRIORIDADES SEMANA 9 (21–27 Dic) — CIERRE ARRASTRES + SIN NUEVAS CARGAS
 > Semana 8 cerró 4/6 (FABRICATO ✅, Nicho 📦, Ghost 📦, Prototipo X 📦, Hogar ✅, Hábitos 🟡 parcial). Regla: lo que no cierre Lun–Mar se archiva.
