@@ -26,6 +26,7 @@ source: "Mr. Jair — iOS / Telegram"
 [>] 27/12 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 (S9 #6, pendiente desde Sáb 26/12)
 
 ### 📦 PRIORIDAD DEL DÍA
+- 🔥 **[IMPORTANTE] Matrón mental superior** — encontrar la relación de mentalidad en las lecturas de noviembre y diciembre, y crear un matrón mental superior con todo el conocimiento adquirido en nuestras prácticas y experimentación (pedido 27/12)
 - 🎯 Definir prioridades Semana 10 (MIT: decisión semanal)
 
 ## 📅 MAÑANA — Martes 29/12
