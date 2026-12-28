@@ -91,7 +91,7 @@ _ (sin registros — arranca 9/12)_
 | 3 | 📢 Meta Ads — Nicho Fitness: decisión final o archivar | Mar 22 | Meta Ads | 📦 archivada 23/12 — ya archivada 18/12 y reapareció; se archiva definitivamente |
 | 4 | 🔬 Prototipo X — decidir sensor o pausar formal | Mié 23 | Prototipo X | 📦 archivada 23/12 — ya archivada 18/12; pausa formal |
 | 5 | 🏋️📚💊 Hábitos — Gimnasio + Lectura + Creatina | Vie 25 | Hábitos | 📦 archivada 27/12 — no cerró Semana 9 |
-| 6 | 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 | Sáb 26 | General | 📦 archivada 27/12 — no cerró Semana 9, arrastra a HOY 27/12 |
+| 6 | 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 | Sáb 26 | General | ⏳ carry-over Semana 10 — activo HOY 28/12 |
 
 > 💡 Máximo 1 tarea nueva por proyecto. Si Lunes–Martes no cierra Presupuesto/Fabricato, se archivan y se libera carga.
 > 📦 23/12: **Nicho Fitness** y **Prototipo X** ya estaban archivadas (18/12) y reaparecieron en S9 → **archivadas definitivamente**. Regla: una prioridad archivada no vuelve sin decisión explícita.
