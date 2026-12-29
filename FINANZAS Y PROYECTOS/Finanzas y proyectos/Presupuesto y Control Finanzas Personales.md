@@ -1,6 +1,6 @@
 ---
 created: 2026-11-26
-updated: 2026-12-23
+updated: 2026-12-28
 type: proyecto
 proyecto: finanzas
 estado: activo
@@ -10,7 +10,8 @@ tags: [finanzas, presupuesto, bolsillos]
 # 💰 Presupuesto y Control — Finanzas Personales
 
 > [!abstract] En una línea
-> Ciclo **25 Nov – 25 Dic** · Ingresos **$4.690.000** · Gastado **$4.213.600 (128%)** · Saldo teórico **$476.400** · ⚠️ diferencia por cuadrar **$503.600**
+> Ciclo **25 Dic – 25 Ene** · Tope **$3.300.000** · Gastado **$0 (0%)** · Día 4 · Bolsillos **por llenar (se define 29/12)**
+
 
 **Índice**
 - [[#📊 Estado del ciclo]]
@@ -30,28 +31,23 @@ tags: [finanzas, presupuesto, bolsillos]
 
 ## 📊 Estado del ciclo
 
-**23/12 · ciclo 25 Nov – 25 Dic (faltan 2 días)**
+**28/12 · ciclo 25 Dic 2026 – 25 Ene 2027 · día 4** — ciclo nuevo, abre en cero.
 
 | Concepto | Valor |
 |---|---:|
-| Ingresos del ciclo | $4.690.000 |
-| Gastado | $4.213.600 |
-| % del presupuesto base | 128% 🔴 |
-| Saldo teórico | $476.400 |
-| Saldo reportado (20/12) | $980.000 |
-| Diferencia por explicar | $503.600 ⚠️ |
+| Ingresos del ciclo | $0 registrados (base esperada $3.300.000) |
+| Gastado | $0 |
+| % del presupuesto base | 0% 🟢 |
+| Tope vigente | $3.300.000 |
+| Semillas aporte | $0 / $660.000 ⏳ |
+| Colchón aporte | $0 / $400.000 ⏳ |
 
-- **Ingresos:** salario base $3.300.000 + prima laboral $1.390.000 (11/12).
-- **Sobregiros:** brutos $1.055.600 (Variables $827.100 + Servicios $48.500 + Deuda $180.000) − $142.000 sin usar (gym $50.000 · móvil $3.000 · hetzner $39.000 · formación $50.000) = **faltante neto $913.600**, cubierto por la prima y el saldo.
-- **🔴 Bolsillos pasados:** Variables $1.027.100 / $200.000 (514%) · Deuda $630.000 / $450.000 (140%) · Servicios $178.500 / $130.000 (137%).
-- **Por confirmar:** Hetzner ($50.000 dicho vs $39.000 libro) · saldo reportado $980.000 vs $476.400 del libro.
+- **Cierre anterior (25 Nov–25 Dic):** gastado $4.213.600 (128%) · ingresos $4.690.000 · saldo teórico $476.400 · ⚠️ diferencia por explicar $503.600 → detalle en [[#🗄️ Ciclos cerrados]].
+- **Bolsillos del ciclo nuevo:** topes vigentes se mantienen (regla 7); **los montos se llenan el 29/12** — ahí se decide cuánto va en cada uno y si hay cambios (ver pendiente).
+- **Regla del día 25:** apartar Semillas ($660.000) antes del primer gasto del ciclo.
 
-> [!warning] Cuadre pendiente (20/12)
-> Mr. Jair reporta **$980.000** ($830.000 en cuenta + $150.000 en bolsillos: 50 gym · 50 formación · 50 hetzner). El libro da **$476.400** → diferencia **$503.600**.
-> **Cómo cerrarlo:** verificar el saldo real de la cuenta en el banco. Si es ≈$334.400, el libro cuadra; si es $830.000, los $476.000 del casco no salieron de la plata real → revertir el ajuste del casco.
-
-> [!note] Nota única
-> Mr. Jair reporta gasto → se anota el mismo día en [[#📒 Movimientos]]. Corte **25–25**. Todo peso y activo se orienta a las metas.
+> [!tip] Corte hecho el 28/12 (con 3 días de atraso)
+> El libro del ciclo 25 Nov–25 Dic se congeló (último registro: 22/12) y se archivó abajo. **No hay gastos registrados del 23 al 28/12**: si existieron, se anotan al ciclo nuevo o al cierre según la fecha.
 
 ---
 
@@ -71,7 +67,7 @@ tags: [finanzas, presupuesto, bolsillos]
 
 ## 🗂️ Bolsillos
 
-**Ciclo 25 Nov – 25 Dic** · Presupuesto base **$3.300.000** (Fijos 58,3% · Crecimiento 41,7%) · Ingreso total **$4.690.000**
+**Ciclo 25 Dic – 25 Ene** · Presupuesto base **$3.300.000** (Fijos 58,3% · Crecimiento 41,7%) · Ingreso total registrado **$0**
 
 Semáforo: 🟢 <90% · 🟡 90–100% · 🔴 >100%
 
@@ -79,134 +75,56 @@ Semáforo: 🟢 <90% · 🟡 90–100% · 🔴 >100%
 
 | Bolsillo | Tope | Gastado | Diferencia | % | |
 |---|---:|---:|---:|---:|:--:|
-| Arriendo | $550.000 | $550.000 | $0 | 100% | 🟡 |
-| Alimentación | $400.000 | $400.000 | $0 | 100% | 🟡 |
-| Servicios | $130.000 | $178.500 | −$48.500 | 137% | 🔴 |
-| Combustible | $120.000 | $120.000 | $0 | 100% | 🟡 |
-| Deuda | $450.000 | $630.000 | −$180.000 | 140% | 🔴 |
-| Gym | $130.000 | $80.000 | $50.000 | 62% | 🟢 |
-| Telefonía móvil | $35.000 | $32.000 | $3.000 | 91% | 🟡 |
-| Hetzner + OpenRouter | $60.000 | $21.000 | $39.000 | 35% | 🟢 |
-| Barbería | $50.000 | $50.000 | $0 | 100% | 🟡 |
-| **Subtotal fijos** | **$1.925.000** | **$2.061.500** | **−$136.500** | **107%** | 🔴 |
+| Arriendo | $550.000 | $0 | $550.000 | 0% | 🟢 |
+| Alimentación | $400.000 | $0 | $400.000 | 0% | 🟢 |
+| Servicios | $130.000 | $0 | $130.000 | 0% | 🟢 |
+| Combustible | $120.000 | $0 | $120.000 | 0% | 🟢 |
+| Deuda | $450.000 | $0 | $450.000 | 0% | 🟢 |
+| Gym | $130.000 | $0 | $130.000 | 0% | 🟢 |
+| Telefonía móvil | $35.000 | $0 | $35.000 | 0% | 🟢 |
+| Hetzner + OpenRouter | $60.000 | $0 | $60.000 | 0% | 🟢 |
+| Barbería | $50.000 | $0 | $50.000 | 0% | 🟢 |
+| **Subtotal fijos** | **$1.925.000** | **$0** | **$1.925.000** | **0%** | 🟢 |
 
 ### 🌱 Crecimiento — $1.375.000
 
 | Bolsillo | Tope | Gastado | Diferencia | % | |
 |---|---:|---:|---:|---:|:--:|
-| Semillas | $660.000 | $660.000 | $0 | 100% | 🟡 |
-| Colchón (aporte) | $400.000 | $400.000 | $0 | 100% | 🟡 |
-| Variables | $200.000 | $1.027.100 | −$827.100 | 514% | 🔴 |
-| Buffer hogar | $65.000 | $65.000 | $0 | 100% | 🟡 |
+| Semillas | $660.000 | $0 | $660.000 | 0% | 🟢 |
+| Colchón (aporte) | $400.000 | $0 | $400.000 | 0% | 🟢 |
+| Variables | $200.000 | $0 | $200.000 | 0% | 🟢 |
+| Buffer hogar | $65.000 | $0 | $65.000 | 0% | 🟢 |
 | Formación | $50.000 | $0 | $50.000 | 0% | 🟢 |
-| **Subtotal crecimiento** | **$1.375.000** | **$2.152.100** | **−$777.100** | **157%** | 🔴 |
+| **Subtotal crecimiento** | **$1.375.000** | **$0** | **$1.375.000** | **0%** | 🟢 |
 
 ### Total del ciclo
 
 | Tope | Gastado | Diferencia | % |
 |---:|---:|---:|---:|
-| **$3.300.000** | **$4.213.600** | **−$913.600** | **128% 🔴** |
+| **$3.300.000** | **$0** | **$3.300.000** | **0% 🟢** |
 
-> [!warning] Casco — ajuste 20/12
-> Los saldos que quedaban en Semillas ($345.000), Colchón ($85.000) y Buffer hogar ($46.000) se consumieron en el casco: **$1.106.000** en total ($630.000 + $476.000). Nada queda en esos bolsillos.
-
-> [!info] La prima
-> La prima ($1.390.000) cubre el faltante de −$913.600 y deja **$476.400** de saldo teórico (dictado: $980.000 · diferencia $503.600).
+> [!note] Llenado de bolsillos — 29/12
+> Los topes quedan como están (regla 7). El **29/12** se define el monto real de cada bolsillo y si hay cambios (recalibración propuesta el 23/12: Servicios $180.000 · bolsillo "Impuestos y banco" $15.000 · partir Variables en Comida fuera / Moto / Casa-salud — sin aplicar hasta orden).
 
 ---
 
 ## 📒 Movimientos
 
-### Nov 25–30
+### Dic 25 – Ene 25
 
 | Fecha | Concepto | Categoría | Monto |
 |---|---|---|---:|
-| 25/11 | Spotify | Variables | $19.000 |
-| 25/11 | Comida calle | Variables | $8.000 |
-| 26/11 | Comida calle | Variables | $4.000 |
-| 26/11 | Carnes | Alimentación | $100.000 |
-| 26/11 | Combustible | Combustible | $60.000 |
-| 26/11 | Comida calle | Variables | $10.000 |
-| 26/11 | Pago deuda madre | Deuda | $150.000 |
-| 27/11 | Pago moto | Deuda | $300.000 |
-| 27/11 | Comida calle | Variables | $10.000 |
-| 27/11 | Pago Don Iván (préstamo devuelto) | Deuda | $180.000 |
-| 27/11 | Impresión 3D | Variables | $20.000 |
-| 28/11 | Comida calle | Variables | $5.000 |
-| 28/11 | Cable | Variables | $40.000 |
-| 28/11 | Comida calle | Variables | $15.000 |
-| 28/11 | Comida calle | Variables | $12.000 |
-| 29/11 | Comida calle | Variables | $10.000 |
-| 29/11 | Ducha eléctrica | Variables | $80.000 |
-| 29/11 | Telefonía | Telefonía móvil | $20.000 |
-| 25–29/11 | Impuesto 4x1000 | Servicios | $1.500 |
-| 30/11 | Comida calle | Variables | $9.000 |
-| 30/11 | Comida calle | Variables | $7.900 |
+| — | _sin movimientos registrados todavía_ | | |
 
-### Dic 1–22
+**Total del ciclo: $0**
 
-| Fecha | Concepto                                          | Categoría                                            |    Monto |
-| ----- | ------------------------------------------------- | ---------------------------------------------------- | -------: |
-| 01/12 | Casco de seguridad                                | Variables                                            |  $40.000 |
-| 01/12 | Comida calle                                      | Variables                                            |  $17.000 |
-| 02/12 | Comida calle                                      | Variables                                            |   $6.000 |
-| 03/12 | Barbería                                          | Barbería                                             |  $25.000 |
-| 03/12 | Mantenimiento moto                                | Variables                                            | $100.000 |
-| 03/12 | Comida calle                                      | Variables                                            |  $67.000 |
-| 04/12 | Mercado                                           | Alimentación                                         | $300.000 |
-| 06/12 | Comida calle                                      | Variables                                            |  $16.000 |
-| 07/12 | Comida calle                                      | Variables                                            |   $8.000 |
-| 09/12 | OpenRouter modelos IA                             | Hetzner + OpenRouter                                 |  $21.000 |
-| 09/12 | Comida calle                                      | Variables                                            |  $21.000 |
-| 09/12 | Casco nuevo (reposición)                          | Colchón $315.000 + Semillas $315.000                 | $630.000 |
-| 09/12 | Casco nuevo — saldos restantes de bolsillos       | Semillas $345.000 + Colchón $85.000 + Buffer $46.000 | $476.000 |
-| 10/12 | Impuesto gobierno                                 | Servicios                                            |   $2.000 |
-| 10/12 | Internet hogar                                    | Servicios                                            |  $60.000 |
-| 10/12 | Tienda                                            | Variables                                            |  $10.000 |
-| 11/12 | Restaurante                                       | Variables                                            |   $4.000 |
-| 11/12 | Comida calle                                      | Variables                                            |  $48.000 |
-| 12/12 | Preservativos                                     | Variables                                            |  $12.000 |
-| 12/12 | Comida panadería                                  | Variables                                            |  $12.000 |
-| 12/12 | Buñuelos                                          | Variables                                            |  $10.000 |
-| 12/12 | Gimnasio                                          | Gym                                                  |  $80.000 |
-| 13/12 | Repuesto cauchos de campana                       | Variables                                            |  $24.000 |
-| 13/12 | Kit de rastra moto (sin montar)                   | Variables                                            | $120.000 |
-| 15/12 | Mano de obra mecánico (cauchos campana + vainera) | Variables                                            |  $40.000 |
-| 15/12 | Jugos                                             | Variables                                            |  $15.000 |
-| 15/12 | Arriendo                                          | Arriendo                                             | $550.000 |
-| 15/12 | Jabón                                             | Variables                                            |  $10.200 |
-| 15/12 | Impuesto gobierno                                 | Servicios                                            |   $5.000 |
-| 16/12 | Combustible                                       | Combustible                                          |  $60.000 |
-| 16/12 | Domicilio medicamentos                            | Variables                                            |  $15.000 |
-| 18/12 | Pizza con compañeros                              | Variables                                            |  $95.000 |
-| 18/12 | Parqueadero                                       | Variables                                            |  $20.000 |
-| 19/12 | Almuerzo con hermano                              | Variables                                            |  $36.000 |
-| 19/12 | Extensión + broca (mejoras hogar, TV)             | Buffer hogar                                         |  $19.000 |
-| 20/12 | Comida calle                                      | Variables                                            |  $21.000 |
-| 20/12 | Conectividad / redes                              | Telefonía móvil                                      |  $12.000 |
-| 20/12 | Pago de servicios                                 | Servicios                                            | $110.000 |
-| 20/12 | Barbería                                          | Barbería                                             |  $25.000 |
-| 22/12 | Parqueadero (exámenes médicos)                    | Variables                                            |  $10.000 |
-
-**Total del ciclo: $4.213.600** · Nov 25–30: $1.061.400 · Dic 1–22: $3.152.200
-
-> [!note] Confirmado por Mr. Jair (20/12)
-> - Internet hogar $60.000 (10/12) · conectividad $12.000 → Telefonía móvil · barbería 2 × $25.000 = $50.000 · extensión + broca $19.000 → Buffer hogar (mejoras del hogar) · Semillas y Colchón se usaron para el casco y quedaron vacíos.
-
-> [!caution] Excluido
-> TV hogar $1.500.000 (18/12) — compra pagada por un tercero para beneficio común de la casa; no es plata de Mr. Jair y no entra en este presupuesto.
-
-> [!check] Verificado 23/12 — cierre del arrastre "bolsillo TV + pizzas y moto"
-> - **TV hogar:** excluido del ciclo (regla 11, pagado por tercero); no hay bolsillo que cerrar. El gasto asociado del hogar (extensión + broca $19.000) ya salió del **Buffer hogar** (100%).
-> - **Pizza 18/12:** registrada **$95.000** en Variables ✓
-> - **Moto:** registrado todo lo del período — 03/12 mantenimiento $100.000 · 13/12 repuesto campana $24.000 · 13/12 kit rastra $120.000 · 15/12 mano de obra $40.000 ✓
-> - Sin movimientos pendientes de registro al corte **22/12**.
+> [!note] Ciclo abierto 28/12 (corte con 3 días de atraso). El libro del ciclo cerrado 25 Nov–25 Dic está en [[#🗄️ Ciclos cerrados]]. Reportar cualquier gasto del 25–28/12 si existió.
 
 ---
 
 ## 🧭 Diagnóstico
 
-**Ciclo 25 Nov – 25 Dic · corte 20/12**
+**Ciclo 25 Nov – 25 Dic — CERRADO 25/12 · corte 20/12**
 
 ### La foto
 
@@ -388,6 +306,7 @@ El ciclo 25 Nov–25 Dic fue un mes de **gasto pagado con la prima**: 128% del p
 
 ## 📚 Historial de cruces
 
+- **25/12:** cierre formal del ciclo 25 Nov–25 Dic — gastado $4.213.600 (128% de $3.300.000) · ingresos $4.690.000 · saldo teórico $476.400 vs reportado $980.000 → **$503.600 por explicar** (verificación bancaria pendiente) · libro congelado; abre 25 Dic–25 Ene en $0
 - **23/12:** reclasificación — Pago Don Iván $180.000 pasó de Variables a Deuda (fue devolución de un préstamo que Don Iván le hizo a Mr. Jair, no un gasto). Variables $1.027.100 (514%) · Deuda $630.000 (140%) · totales sin cambio ($4.213.600)
 - **22/12:** ingreso total $4.690.000 − gasto $4.213.600 = **$476.400** vs dictado $980.000 ($830.000 cuenta + $150.000 bolsillos) → faltan $503.600 por identificar
 - **20/12:** ingreso total $4.690.000 − gasto $4.203.600 = **$486.400** vs dictado $980.000 → faltaban $493.600 por identificar
@@ -398,6 +317,8 @@ El ciclo 25 Nov–25 Dic fue un mes de **gasto pagado con la prima**: 128% del p
 
 ## ⏭️ Pendientes
 
+- [ ] **Llenar bolsillos ciclo 25 Dic–25 Ene (29/12):** definir monto por bolsillo y si hay cambios (recalibración Servicios $180.000 · Impuestos y banco $15.000 · partir Variables en Comida fuera / Moto / Casa-salud)
+- [ ] **Gastos 25–28/12:** no hay ninguno registrado en el libro; confirmar si existieron
 - [ ] **Verificar saldo real de la cuenta (banco):** libro $476.400 → $334.400 en cuenta + $142.000 en bolsillos · reporte de Mr. Jair: $830.000 en cuenta + $150.000 en bolsillos. Si el banco dice ≈$334.400 cuadra; si dice $830.000 hay $503.600 sin explicar
 - [ ] Hetzner: hay $50.000 en el bolsillo vs $39.000 del libro → fuga de ~$11.000 sin identificar; revisar movimientos
 - [ ] Confirmar cuotas restantes de la deuda + tasa
@@ -412,4 +333,107 @@ El ciclo 25 Nov–25 Dic fue un mes de **gasto pagado con la prima**: 128% del p
 
 ## 🗄️ Ciclos cerrados
 
-_(ninguno todavía — el primer cierre 25–25 es el 25/12/2026)_
+### 🔒 Ciclo 25 Nov 2026 – 25 Dic 2026 — cerrado 25/12
+
+| Concepto | Valor |
+|---|---:|
+| Tope base | $3.300.000 |
+| Ingresos | $4.690.000 (salario $3.300.000 + prima $1.390.000) |
+| Gastado | $4.213.600 · **128%** 🔴 |
+| Saldo teórico | $476.400 |
+| Saldo reportado (20/12) | $980.000 |
+| Diferencia por explicar | $503.600 ⚠️ |
+| Sobregiro neto | $913.600 (cubierto por la prima) |
+
+**Foto de bolsillos al cierre:** Fijos $2.061.500 / $1.925.000 (107% 🔴) · Crecimiento $2.152.100 / $1.375.000 (157% 🔴) · pasados: Variables $1.027.100 (514%) · Deuda $630.000 (140%) · Servicios $178.500 (137%) · Semillas y Colchón consumidos al 100% en el casco ($1.106.000).
+
+**Semáforo diagnóstico:** la fuga real fue comida fuera $476.900 (46% de Variables) · Variables 514% · el ciclo cerró en positivo solo por la prima.
+
+## 📒 Movimientos
+
+#### Nov 25–30
+
+| Fecha | Concepto | Categoría | Monto |
+|---|---|---|---:|
+| 25/11 | Spotify | Variables | $19.000 |
+| 25/11 | Comida calle | Variables | $8.000 |
+| 26/11 | Comida calle | Variables | $4.000 |
+| 26/11 | Carnes | Alimentación | $100.000 |
+| 26/11 | Combustible | Combustible | $60.000 |
+| 26/11 | Comida calle | Variables | $10.000 |
+| 26/11 | Pago deuda madre | Deuda | $150.000 |
+| 27/11 | Pago moto | Deuda | $300.000 |
+| 27/11 | Comida calle | Variables | $10.000 |
+| 27/11 | Pago Don Iván (préstamo devuelto) | Deuda | $180.000 |
+| 27/11 | Impresión 3D | Variables | $20.000 |
+| 28/11 | Comida calle | Variables | $5.000 |
+| 28/11 | Cable | Variables | $40.000 |
+| 28/11 | Comida calle | Variables | $15.000 |
+| 28/11 | Comida calle | Variables | $12.000 |
+| 29/11 | Comida calle | Variables | $10.000 |
+| 29/11 | Ducha eléctrica | Variables | $80.000 |
+| 29/11 | Telefonía | Telefonía móvil | $20.000 |
+| 25–29/11 | Impuesto 4x1000 | Servicios | $1.500 |
+| 30/11 | Comida calle | Variables | $9.000 |
+| 30/11 | Comida calle | Variables | $7.900 |
+
+#### Dic 1–22
+
+| Fecha | Concepto                                          | Categoría                                            |    Monto |
+| ----- | ------------------------------------------------- | ---------------------------------------------------- | -------: |
+| 01/12 | Casco de seguridad                                | Variables                                            |  $40.000 |
+| 01/12 | Comida calle                                      | Variables                                            |  $17.000 |
+| 02/12 | Comida calle                                      | Variables                                            |   $6.000 |
+| 03/12 | Barbería                                          | Barbería                                             |  $25.000 |
+| 03/12 | Mantenimiento moto                                | Variables                                            | $100.000 |
+| 03/12 | Comida calle                                      | Variables                                            |  $67.000 |
+| 04/12 | Mercado                                           | Alimentación                                         | $300.000 |
+| 06/12 | Comida calle                                      | Variables                                            |  $16.000 |
+| 07/12 | Comida calle                                      | Variables                                            |   $8.000 |
+| 09/12 | OpenRouter modelos IA                             | Hetzner + OpenRouter                                 |  $21.000 |
+| 09/12 | Comida calle                                      | Variables                                            |  $21.000 |
+| 09/12 | Casco nuevo (reposición)                          | Colchón $315.000 + Semillas $315.000                 | $630.000 |
+| 09/12 | Casco nuevo — saldos restantes de bolsillos       | Semillas $345.000 + Colchón $85.000 + Buffer $46.000 | $476.000 |
+| 10/12 | Impuesto gobierno                                 | Servicios                                            |   $2.000 |
+| 10/12 | Internet hogar                                    | Servicios                                            |  $60.000 |
+| 10/12 | Tienda                                            | Variables                                            |  $10.000 |
+| 11/12 | Restaurante                                       | Variables                                            |   $4.000 |
+| 11/12 | Comida calle                                      | Variables                                            |  $48.000 |
+| 12/12 | Preservativos                                     | Variables                                            |  $12.000 |
+| 12/12 | Comida panadería                                  | Variables                                            |  $12.000 |
+| 12/12 | Buñuelos                                          | Variables                                            |  $10.000 |
+| 12/12 | Gimnasio                                          | Gym                                                  |  $80.000 |
+| 13/12 | Repuesto cauchos de campana                       | Variables                                            |  $24.000 |
+| 13/12 | Kit de rastra moto (sin montar)                   | Variables                                            | $120.000 |
+| 15/12 | Mano de obra mecánico (cauchos campana + vainera) | Variables                                            |  $40.000 |
+| 15/12 | Jugos                                             | Variables                                            |  $15.000 |
+| 15/12 | Arriendo                                          | Arriendo                                             | $550.000 |
+| 15/12 | Jabón                                             | Variables                                            |  $10.200 |
+| 15/12 | Impuesto gobierno                                 | Servicios                                            |   $5.000 |
+| 16/12 | Combustible                                       | Combustible                                          |  $60.000 |
+| 16/12 | Domicilio medicamentos                            | Variables                                            |  $15.000 |
+| 18/12 | Pizza con compañeros                              | Variables                                            |  $95.000 |
+| 18/12 | Parqueadero                                       | Variables                                            |  $20.000 |
+| 19/12 | Almuerzo con hermano                              | Variables                                            |  $36.000 |
+| 19/12 | Extensión + broca (mejoras hogar, TV)             | Buffer hogar                                         |  $19.000 |
+| 20/12 | Comida calle                                      | Variables                                            |  $21.000 |
+| 20/12 | Conectividad / redes                              | Telefonía móvil                                      |  $12.000 |
+| 20/12 | Pago de servicios                                 | Servicios                                            | $110.000 |
+| 20/12 | Barbería                                          | Barbería                                             |  $25.000 |
+| 22/12 | Parqueadero (exámenes médicos)                    | Variables                                            |  $10.000 |
+
+**Total del ciclo: $4.213.600** · Nov 25–30: $1.061.400 · Dic 1–22: $3.152.200
+
+> [!note] Confirmado por Mr. Jair (20/12)
+> - Internet hogar $60.000 (10/12) · conectividad $12.000 → Telefonía móvil · barbería 2 × $25.000 = $50.000 · extensión + broca $19.000 → Buffer hogar (mejoras del hogar) · Semillas y Colchón se usaron para el casco y quedaron vacíos.
+
+> [!caution] Excluido
+> TV hogar $1.500.000 (18/12) — compra pagada por un tercero para beneficio común de la casa; no es plata de Mr. Jair y no entra en este presupuesto.
+
+> [!check] Verificado 23/12 — cierre del arrastre "bolsillo TV + pizzas y moto"
+> - **TV hogar:** excluido del ciclo (regla 11, pagado por tercero); no hay bolsillo que cerrar. El gasto asociado del hogar (extensión + broca $19.000) ya salió del **Buffer hogar** (100%).
+> - **Pizza 18/12:** registrada **$95.000** en Variables ✓
+> - **Moto:** registrado todo lo del período — 03/12 mantenimiento $100.000 · 13/12 repuesto campana $24.000 · 13/12 kit rastra $120.000 · 15/12 mano de obra $40.000 ✓
+> - Sin movimientos pendientes de registro al corte **22/12**.
+
+---
