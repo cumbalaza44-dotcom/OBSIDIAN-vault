@@ -242,7 +242,7 @@ _ (sin registros — arranca 9/12)_
 
 | Hábito | Frecuencia | Último registro |
 |--------|------------|-----------------|
-| 📚 Lectura diaria | Diario | 28/12 ⏳ *(verificación matutina: streak bajo revisión)* |
+| 📚 Lectura diaria | Diario | 28/12 ✅ lectura hecha (confirmada por Mr. Jair) |
 | 💊 Creatina 3-5g | Diario (noche) | 28/12 ⏸️ pausada — sin retomar desde 19/12 |
 | 🏋️ Gym | ✅ COMPLETO | **28/12 ✅** — Torso 27/12 ✅ + Pierna 28/12 ✅ (Smith 40 kg 4×8 · ext. cuádriceps 40 kg 4×8 · pantorrilla 25 kg 4×8 · femoral acostado 48 kg 4×8 · femoral sentado 52 kg 4×8) · peso base 70 kg |
 | 🔬 Prototipo X | ⏸️ pausado | 28/12 Pausado — prioridad DC |
