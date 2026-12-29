@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `27 Dic 2026 — 23:10 (Rollo Nocturno H.E.L.E.N.)`
+### Última actualización: `29 Dic 2026 — 01:00 (Rollo automático)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
@@ -19,8 +19,8 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Lunes 28/12
-> Lunes 28/12 — Arrastre de Domingo 27 + arranque Semana 10.
+## 🔥 HOY — Martes 29/12
+> Martes 29/12 — Cierre de lo abierto Lun–Mar. Prioridad: arrastres pendientes + nuevo ciclo.
 
 ### 🔁 ARRASTRES (Dom 27/12)
 [>] 27/12 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 (S9 #6, pendiente desde Sáb 26/12)
