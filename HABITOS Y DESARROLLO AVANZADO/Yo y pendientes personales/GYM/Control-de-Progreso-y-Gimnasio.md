@@ -16,7 +16,7 @@ frecuencia: 4x Lun/Mar/Jue/Vie (semana normal) · 3x Full-Body Lun/Mié/Vie (sem
 
 | Medida | Valor |
 |---|---|
-| Peso ayunas | _pendiente_ |
+| Peso ayunas | **70 kg** (28/12, sin ropa, en gym — no en ayunas) |
 | Pecho | _pendiente_ |
 | Brazo relajado / flex | _pendiente_ |
 | Cintura (ombligo) | _pendiente_ |
@@ -114,7 +114,8 @@ frecuencia: 4x Lun/Mar/Jue/Vie (semana normal) · 3x Full-Body Lun/Mié/Vie (sem
 
 ### Reanudación (27–28/12)
 - Torso 27/12 (dom): sesión de torso — sin registro de pesos (reportado por Jair 28/12)
-- Pierna 28/12 (lun): **sentadilla Smith 40 kg ×8** · **extensión cuádriceps 40 kg ×8** · **pantorrilla 25 kg 4×8** · **curl femoral acostado 4×8 ≈ 48 kg** (pin 2 placas bajo la etiqueta 34 kg; placas ~15 lb) · **curl femoral sentado 4×8 ≈ 52 kg** (pin 3 placas sobre la etiqueta 160 lb/73 kg)
+- Pierna 28/12 (lun): **sentadilla Smith 40 kg 4×8** · **extensión cuádriceps 40 kg 4×8** · **pantorrilla 25 kg 4×8** · **curl femoral acostado 4×8 ≈ 48 kg** (pin 2 placas bajo la etiqueta 34 kg; placas ~15 lb) · **curl femoral sentado 4×8 ≈ 52 kg** (pin 3 placas sobre la etiqueta 160 lb/73 kg)
+- **Peso corporal 28/12: 70 kg exactos** (máquina del gym, sin ropa — no en ayunas; anotar como peso base)
 
 ---
 
