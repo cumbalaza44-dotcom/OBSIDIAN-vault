@@ -114,7 +114,7 @@ frecuencia: 4x Lun/Mar/Jue/Vie (semana normal) · 3x Full-Body Lun/Mié/Vie (sem
 
 ### Reanudación (27–28/12)
 - Torso 27/12 (dom): sesión de torso — sin registro de pesos (reportado por Jair 28/12)
-- Pierna 28/12 (lun): **sentadilla Smith 40 kg ×8** — resto de la sesión por registrar
+- Pierna 28/12 (lun): **sentadilla Smith 40 kg ×8** · **extensión cuádriceps 40 kg ×8** · **pantorrilla 25 kg 4×8** · **curl femoral acostado 4×8 ≈ 48 kg** (pin 2 placas bajo la etiqueta 34 kg; placas ~15 lb) · **curl femoral sentado 4×8 ≈ 52 kg** (pin 3 placas sobre la etiqueta 160 lb/73 kg)
 
 ---
 
