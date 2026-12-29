@@ -1,6 +1,6 @@
 ---
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-28
 tipo: rutina + control de progreso
 ciclo: Volumen 12 semanas (14/12/2026 → 08/03/2027)
 objetivo: +2 a 3 kg masa muscular
@@ -111,6 +111,10 @@ frecuencia: 4x Lun/Mar/Jue/Vie (semana normal) · 3x Full-Body Lun/Mié/Vie (sem
 - Torso A 15/12: _..._
 - Pierna B 17/12: _..._
 - Torso B 18/12: _..._
+
+### Reanudación (27–28/12)
+- Torso 27/12 (dom): sesión de torso — sin registro de pesos (reportado por Jair 28/12)
+- Pierna 28/12 (lun): **sentadilla Smith 40 kg ×8** — resto de la sesión por registrar
 
 ---
 
