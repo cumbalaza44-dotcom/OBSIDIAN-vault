@@ -36,6 +36,7 @@ source: "Mr. Jair — iOS / Telegram"
 ### 🔁 ARRASTRES (Lun 28/12)
 
 ### 📦 PRIORIDAD DEL DÍA
+- 💰 **Llenar bolsillos — ciclo 25 Dic–25 Ene** (continuación del corte 25/12): definir en el momento cuánto va en cada bolsillo y si hay cambios
 - 🎯 Cierre de lo abierto Lun–Mar o archivo (MIT: decisión finalizada)
 
 ---
@@ -243,7 +244,7 @@ _ (sin registros — arranca 9/12)_
 |--------|------------|-----------------|
 | 📚 Lectura diaria | Diario | 28/12 ⏳ *(verificación matutina: streak bajo revisión)* |
 | 💊 Creatina 3-5g | Diario (noche) | 28/12 ⏸️ pausada — sin retomar desde 19/12 |
-| 🏋️ Gym | ✅ retomado | Sesión Lun 14/12 ✅ + Mar 15/12 ✅ + Mié 16/12 ⏳ + Jue 17/12 ⏳ + Vie 18/12 ⏳ + Sáb 19/12 ⏳ + Lun 28/12 ⏳ |
+| 🏋️ Gym | ✅ COMPLETO | **28/12 ✅** — Torso 27/12 ✅ + Pierna 28/12 ✅ (Smith 40 kg 4×8 · ext. cuádriceps 40 kg 4×8 · pantorrilla 25 kg 4×8 · femoral acostado 48 kg 4×8 · femoral sentado 52 kg 4×8) · peso base 70 kg |
 | 🔬 Prototipo X | ⏸️ pausado | 28/12 Pausado — prioridad DC |
 
 ### 📊 En Progreso
