@@ -349,7 +349,7 @@ El ciclo 25 Nov–25 Dic fue un mes de **gasto pagado con la prima**: 128% del p
 
 **Semáforo diagnóstico:** la fuga real fue comida fuera $476.900 (46% de Variables) · Variables 514% · el ciclo cerró en positivo solo por la prima.
 
-## 📒 Movimientos
+#### 📒 Movimientos del ciclo cerrado
 
 #### Nov 25–30
 
