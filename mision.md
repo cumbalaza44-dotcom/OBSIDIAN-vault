@@ -1,6 +1,6 @@
 ---
 created: 2026-05-25
-updated: 2026-12-26
+updated: 2026-12-29
 source: "Mr. Jair — iOS / Telegram"
 ---
 
@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `29 Dic 2026 — 01:00 (Rollo automático)`
+### Última actualización: `30 Dic 2026 — 01:00 (Rollo automático)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
