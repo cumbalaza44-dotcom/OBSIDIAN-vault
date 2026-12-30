@@ -19,10 +19,13 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Martes 29/12
-> Martes 29/12 — Cierre de lo abierto Lun–Mar. Prioridad: arrastres pendientes + nuevo ciclo.
+## 🔥 HOY — Miércoles 30/12
+> Miércoles 30/12 — Cierre semanal + arrastres que queden del Martes.
 
-### 🔁 ARRASTRES (Dom 27/12)
+### 🔁 ARRASTRES (Lun 28/12)
+[>] 28/12 🔥 **[IMPORTANTE] Matrón mental superior** — encontrar la relación de mentalidad en las lecturas de noviembre y diciembre **y cruzar con la nota `Jueves 17 diciembre.md` (raíz del vault)**, y crear un matrón mental superior con todo el conocimiento adquirido en nuestras prácticas y experimentación (pedido 27/12)
+[>] 28/12 🎯 Definir prioridades Semana 10 (MIT: decisión semanal)
+[>] 27/12 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 (S9 #6, pendiente desde Sáb 26/12)
 
 ### 📦 PRIORIDAD DEL DÍA
 - 💰 **Llenar bolsillos — ciclo 25 Dic–25 Ene** (continuación del corte 25/12): definir en el momento cuánto va en cada bolsillo y si hay cambios
