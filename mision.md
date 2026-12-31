@@ -75,7 +75,7 @@ _ (sin registros — arranca 9/12)_
 
 | # | Prioridad | Día | Proyecto | Estado |
 |---|-----------|-----|----------|--------|
-| 1 | 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 (arrastre S9) | Lun 28 | General | ⏳ pendiente ([>] no hecho 29/12, arrastra a Mié 30) |
+| 1 | 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 (arrastre S9) | Lun 28 | General | ⏳ pendiente ([>] no hecho 30/12, arrastra a 1/1) |
 | 2 | 🎯 Decisión semanal: cerrar o archivar lo abierto Lun–Mar | Lun 28–Mar 29 | General | ⏳ |
 | 3 | 🖥️ Operaciones DC según turno (noches 22:00–06:00) | Mié 30 | Datacenter | ⏳ |
 | 4 | 📊 Revisión semanal / cierre de año | Jue 31 | General | ⏳ |
