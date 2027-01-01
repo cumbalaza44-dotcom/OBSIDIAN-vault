@@ -1,6 +1,6 @@
 ---
 created: 2026-05-25
-updated: 2026-12-31
+updated: 2027-01-01
 source: "Mr. Jair — iOS / Telegram"
 ---
 
@@ -8,7 +8,7 @@ source: "Mr. Jair — iOS / Telegram"
 
 # 📋 MISSIONS
 
-### Última actualización: `31 Dic 2026 — 01:00 (Rollo automático)`
+### Última actualización: `1 Ene 2027 — 01:00 (Rollo automático)`
 
 > **Regla de oro:** Editar aquí = editar la tarea.
 > Yo sincronizo los cambios con las notas originales.
@@ -19,29 +19,34 @@ source: "Mr. Jair — iOS / Telegram"
 
 ---
 
-## 🔥 HOY — Jueves 31/12
-> Jueves 31/12 — Revisión semanal / cierre de año.
+## 🔥 HOY — Viernes 1/1
+> Viernes 1/1 — Descanso + planificación Semana 11 + arrastres. Última noche del turno (22:00–06:00).
 
-### 🔁 ARRASTRES (arrastres pendientes del 29/12)
-[>] 29/12 💰 **Llenar bolsillos — ciclo 25 Dic–25 Ene** (continuación del corte 25/12): definir en el momento cuánto va en cada bolsillo y si hay cambios
-[>] 29/12 🎯 Cierre de lo abierto Lun–Mar o archivo (MIT: decisión finalizada)
-
-### 📦 PRIORIDAD DEL DÍA
-- 📊 Revisión semanal / cierre de año (Jue 31 — Estado: ⏳)
-
-## 📅 MAÑANA — Viernes 1/1
-
-> Viernes 1/1 — Descanso + planificación Semana 11 + arrastres.
-
-### 🔁 ARRASTRES (arrastres pendientes del 30/12 y antes)
-[>] 30/12 💰 **Llenar bolsillos — ciclo 25 Dic–25 Ene** (continuación del corte 25/12): definir en el momento cuánto va en cada bolsillo y si hay cambios
-[>] 30/12 🎯 Cierre de lo abierto Lun–Mar o archivo (MIT: decisión finalizada)
+### 🔁 ARRASTRES (arrastres pendientes del 31/12 y antes)
+[>] 31/12 💰 **Llenar bolsillos — ciclo 25 Dic–25 Ene** (continuación del corte 25/12): definir en el momento cuánto va en cada bolsillo y si hay cambios
+[>] 31/12 🎯 Cierre de lo abierto Lun–Mar o archivo (MIT: decisión finalizada)
+[>] 31/12 📊 Revisión semanal / cierre de año (movido de ayer — no hecho Jue 31)
 [>] 28/12 🔥 **[IMPORTANTE] Matrón mental superior** — encontrar la relación de mentalidad en las lecturas de noviembre y diciembre **y cruzar con la nota `Jueves 17 diciembre.md` (raíz del vault)**, y crear un matrón mental superior con todo el conocimiento adquirido en nuestras prácticas y experimentación (pedido 27/12)
 [>] 28/12 🎯 Definir prioridades Semana 10 (MIT: decisión semanal)
 [>] 27/12 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 (S9 #6, pendiente desde Sáb 26/12)
 
 ### 📦 PRIORIDAD DEL DÍA
 - 🛋️ Descanso + planificación Semana 11 (Vie 1 — Estado: 📅)
+
+## 📅 MAÑANA — Sábado 2/1
+
+> Sábado 2/1 — Descanso + planificación Semana 11 (continuación) + arrastres.
+
+### 🔁 ARRASTRES (arrastres pendientes del 31/12 y antes)
+[>] 31/12 💰 **Llenar bolsillos — ciclo 25 Dic–25 Ene** (continuación del corte 25/12): definir en el momento cuánto va en cada bolsillo y si hay cambios
+[>] 31/12 🎯 Cierre de lo abierto Lun–Mar o archivo (MIT: decisión finalizada)
+[>] 31/12 📊 Revisión semanal / cierre de año (movido de ayer — no hecho Jue 31)
+[>] 28/12 🔥 **[IMPORTANTE] Matrón mental superior** — encontrar la relación de mentalidad en las lecturas de noviembre y diciembre **y cruzar con la nota `Jueves 17 diciembre.md` (raíz del vault)**, y crear un matrón mental superior con todo el conocimiento adquirido en nuestras prácticas y experimentación (pedido 27/12)
+[>] 28/12 🎯 Definir prioridades Semana 10 (MIT: decisión semanal)
+[>] 27/12 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 (S9 #6, pendiente desde Sáb 26/12)
+
+### 📦 PRIORIDAD DEL DÍA
+- 🛋️ Descanso + planificación Semana 11 (Sáb 2 — Estado: 📅)
 
 ---
 
@@ -75,10 +80,10 @@ _ (sin registros — arranca 9/12)_
 
 | # | Prioridad | Día | Proyecto | Estado |
 |---|-----------|-----|----------|--------|
-| 1 | 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 (arrastre S9) | Lun 28 | General | ⏳ pendiente ([>] no hecho 30/12, arrastra a 1/1) |
+| 1 | 📁 Organizar proyectos — estado 1 línea + Ghost v3/v2.2 (arrastre S9) | Lun 28 | General | ⏳ pendiente ([>] no hecho 31/12, arrastra a 1/1) |
 | 2 | 🎯 Decisión semanal: cerrar o archivar lo abierto Lun–Mar | Lun 28–Mar 29 | General | ⏳ |
 | 3 | 🖥️ Operaciones DC según turno (noches 22:00–06:00) | Mié 30 | Datacenter | ⏳ |
-| 4 | 📊 Revisión semanal / cierre de año | Jue 31 | General | ⏳ |
+| 4 | 📊 Revisión semanal / cierre de año | Jue 31 | General | [>] no hecho 31/12, arrastra a 1/1 |
 | 5 | 🛋️ Descanso + planificación Semana 11 | Vie 1–Sáb 2 | General | 📅 |
 | 6 | 🛋️ Descanso | Dom 3 | General | 📅 |
 
